@@ -1,22 +1,23 @@
 ** Background
 
-The [[http://www.public.asu.edu/~jye02/Software/MALSAR/][MALSAR]] package implements several methods for multi-task learning, but is only available for MATLAB.
+The [[http://spams-devel.gforge.inria.fr/][spams]] package implements several convex optimization problem solvers that are useful for machine learning. However it is difficult to install, and could use improved documentation.
 
 ** Related work
 
-TODO: discuss other R packages that implement methods for multi-task learning. glmnet?
+The glmnet package implements solvers for some of the same problems (LASSO, L1-regularized logistic regression) but not others (e.g. trace-norm regularization).
 
 ** Details of your coding project
 
-- Convert the MATLAB code to an R package. TODO: details about which functions we want to focus on?
+- Get the spams package on github so that it installs with =devtools::install_github=.
+- Improve documentation and write some vignettes.
 
 ** Expected impact
 
-The R community will for the first time be able to solve a variety of multi-task learning problems.
+The R community will for the first time be able to solve a variety of sparse machine learning problems.
 
 ** Mentors
 
-Please contact XXXXX and YYYYY after solving at least one of the tests below.
+Please contact Pierre Neuvial and Julien Chiquet after solving at least one of the tests below.
 
 ** Tests
 
