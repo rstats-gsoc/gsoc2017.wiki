@@ -1,4 +1,14 @@
-Welcome to the gsoc2017 wiki, which will be the central hub of information about the R Project participation in the Google Summer of Code (GSoC) for 2017. Administrators are Toby Dylan Hocking, Brian Peterson, and Virgilio Gomez Rubio as a backup. Everyone who wants to participate in Google Summer of Code with R should join the low-traffic google group [[https://groups.google.com/forum/#!forum/gsoc-r][gsoc-r@googlegroups.com]] (when you sign up, make sure to mention for which project you want to be a mentor or student). Please read the [[R-GSOC-FAQ]] and the [[https://developers.google.com/open-source/gsoc/faq][Google FAQ]] before posting questions to the google group!
+Welcome to the gsoc2017 wiki, which will be the central hub of
+information about the R Project participation in the Google Summer of
+Code (GSoC) for 2017. Administrators are Toby Dylan Hocking
+<toby.hocking@r-project.org>, Brian Peterson
+<brian.peterson@r-project.org>, and Virgilio Gomez Rubio as a
+backup. Everyone who wants to participate in Google Summer of Code
+with R should join the low-traffic google group
+[[https://groups.google.com/forum/#!forum/gsoc-r][gsoc-r@googlegroups.com]] (when you sign up, make sure to mention for
+which project you want to be a mentor or student). Please read the
+[[R-GSOC-FAQ]] and the [[https://developers.google.com/open-source/gsoc/faq][Google FAQ]] before posting questions to the google
+group!
 
 ** Overview of GSOC
 
@@ -11,7 +21,7 @@ In short, each student will get paid $5500 to work on an R package for 3 months 
 - The GSOC-R administrators and mentors will rank projects in order of importance to the R project, and the top projects will be funded.
 - Students get paid $5500 for writing free/open-source R packages for 3 months during the summer.
 - Mentors get code written for their project, but no money.
- 
+  
 ** Proposed Projects 
 
 See: [[table of proposed coding projects]]
