@@ -90,8 +90,8 @@ Students, please complete as many tests as possible before emailing
 the mentors. If we do not find a student who can complete the Hard
 test, then we should not approve this GSOC project.
 
-- Easy: perform a side-by-side comparison of iregnet and glmnet for lasso problem with no censored data. Consider the `prostate` cancer data set, which has no censored data. Use the `microbenchmark` package to time the `iregnet` and `glmnet` functions. Do the two functions return the same result? Which is faster?
-- Medium: compare glmnet and iregnet using the `breastCancerNKI` data set. Use the microbenchmark package to time the `iregnet` and `glmnet` functions. Perform timings for subsets of features (200, 400, 600, 800, 1000, ...) and observations (50, 100, 150, 200, 250, 300). Make plots of times versus the number of features and observations. Which package is faster? What is the empirical time complexity in terms of features and observations?
+- Easy: perform a side-by-side comparison of iregnet and glmnet for lasso problem with no censored data. Consider the =prostate= cancer data set, which has no censored data. Use the =microbenchmark= package to time the =iregnet= and =glmnet= functions. Do the two functions return the same result? Which is faster?
+- Medium: compare glmnet and iregnet using the =breastCancerNKI= data set. Use the microbenchmark package to time the =iregnet= and =glmnet= functions. Perform timings for subsets of features (200, 400, 600, 800, 1000, ...) and observations (50, 100, 150, 200, 250, 300). Make plots of times versus the number of features and observations. Which package is faster? What is the empirical time complexity in terms of features and observations?
 - Hard: demonstrate that you know how to do code profiling of C++ code. Run a code profiler on the iregnet R package and explain which parts of the code are taking the most time.
 
 ** Solutions of tests
