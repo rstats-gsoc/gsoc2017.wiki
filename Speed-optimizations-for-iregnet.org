@@ -1,0 +1,99 @@
+** Background
+
+Interval regression is a class of machine learning models which is
+useful when predicted values should be real numbers, but outputs in
+the training data set may be partially observed. A common example is
+[[https://en.wikipedia.org/wiki/Survival_analysis][survival analysis]], in which data are patient survival times. 
+
+For example, say that Alice and Bob came into the hospital and were
+treated for cancer on the same day in 2000. Now we are in 2016 and we
+would like to study the treatment efficacy. Say Alice died in 2010,
+and Bob is still alive. The survival time for Alice is 10 years, and
+although we do not know Bob's survival time, we know it is in the
+interval (16, Infinity).
+
+Say that we also measured some covariates (input variables) for Alice
+and Bob (age, sex, gene expression). We can fit an [[https://en.wikipedia.org/wiki/Accelerated_failure_time_model][Accelerated Failure Time (AFT) model]] which takes those input variables and outputs a
+predicted survival time. L1 regularized AFT models are of interest
+when there are many input variables and we would like the model to
+automatically ignore those which are un-informative (do not help
+predicting survival time). Several papers describe L1 regularized AFT
+models
+
+- [[http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.80.9351&rep=rep1&type=pdf][L1 regularization for an AFT model with a weighted square loss function, Huang et al 2005]] jian-huang@uiowa.edu writes "The AFT model is really just a linear regression model, except that the response is a transformation of the survival time (usually a log transform) and the response is usually subject to censoring. Given the values of the predictors, the output is just (transformed) survival time. So it can be used for predicting survival times."
+- [[http://www.ncbi.nlm.nih.gov/pmc/articles/PMC3073158/][L1 regularization for an AFT model with a pairwise loss function, Cai et al 2011]] tcai.hsph@gmail.com writes "we only provide regression coefficients and do not provide actual predicted survival although it could be derived from the model by first estimating the residual distribution as in the standard AFT model."
+
+Interval regression (or interval censoring) is a generalization in
+which any kind of interval is an acceptable output in the training
+data. Any real-valued or positive-valued probability distribution may be used to model the outputs (e.g. normal or logistic if output is real-valued, log-normal or log-logistic if output is positive-valued like a survival time). For more details read [[https://github.com/tdhock/aft-poster][this 1-page explanation of un-regularized parametric AFT models]].
+
+| output           | interval       | likelihood                       | censoring |
+|------------------+----------------+----------------------------------+-----------|
+| exactly 10       | (10, 10)       | density function                 | none      |
+| at least 16      | (16, Infinity) | cumulative distribution function | right     |
+| at most 3        | (-Infinity, 3) | cumulative distribution function | left      |
+| between -4 and 5 | (-4, 5)        | cumulative distribution function | interval  |
+
+Another application of interval regression is in learning penalty
+functions for detecting [[http://jmlr.org/proceedings/papers/v28/hocking13.html][change-points]] and [[http://jmlr.org/proceedings/papers/v37/hocking15.html][peaks]] in genomic data
+([[http://bl.ocks.org/tdhock/raw/10f27e4ace80bffa10a0/][data viz]]).
+
+** Related R packages
+
+- [[http://www.inside-r.org/node/220831][AdapEnetClass::WEnetCC.aft]] ([[http://arxiv.org/abs/1312.2079][arXiv paper]]) fits two different models, both with AFT weighted square loss and elastic net regularization.
+- [[https://cran.r-project.org/web/packages/glmnet/index.html][glmnet]] fits models for elastic net regularization with several loss
+  functions, but neither AFT nor interval regression losses are
+  supported.
+- [[https://cran.r-project.org/web/packages/interval/index.html][interval::icfit]] and [[https://stat.ethz.ch/R-manual/R-devel/library/survival/html/survreg.html][survival::survreg]] provide solvers for
+  non-regularized interval regression models.
+- The [[https://github.com/tdhock/PeakSegDP][PeakSegDP]] package contains [[https://github.com/tdhock/PeakSegDP/blob/master/R/fista.R][a solver which uses the FISTA
+  algorithm]] to fit an L1 regularized model for general interval output
+  data. However, there are two issues: (1) it is not as fast as the
+  coordinate descent algorithm implmented in glmnet, and (2) it does
+  not support L2-regularization.
+
+** Coding project: speed optimizations for the iregnet package
+
+The iregnet package was coded in GSOC2016 by @anujkhare. It is the first R package to support
+- general interval output data (including left and interval censoring; not just observed and right-censored data typical of survival analysis), 
+- elastic net (L1 + L2) regularization, and
+- a fast glmnet-like coordinate descent solver.
+
+| function/pkg   | censoring                   | regularization | loss                      | algorithm          |
+|----------------+-----------------------------+----------------+---------------------------+--------------------|
+| glmnet         | none, right                 | L1 + L2        | Cox                       | coordinate descent |
+| glmnet         | none                        | L1 + L2        | normal, logistic          | coordinate descent |
+| AdapEnetClass  | none, right                 | L1 + L2        | normal                    | LARS               |
+| coxph          | none, right, left, interval | none           | Cox                       | ?                  |
+| survreg        | none, right, left, interval | none           | normal, logistic, Weibull | Newton-Raphson                  |
+| PeakSegDP      | left, right, interval       | L1             | squared hinge, log        | FISTA              |
+| iregnet | none, right, left, interval | L1 + L2        | normal, logistic, Weibull | coordinate descent |
+
+The coordinate descent solver was coded in C++ by following the mathematics of [[http://www.jstatsoft.org/article/view/v039i05][Simon et al (JSS)]]. However, it is not as fast as the glmnet package.
+
+The goal of this GSOC project is to optimize the speed if the iregnet package, so that it is as fast as the glmnet package. The project should start by profiling the C++ code to find the slow parts, then re-coding those parts. If time permits it would be nice to have a vignette or a blog post with speed comparisons (before and after optimization, glmnet and iregnet).
+  
+** Expected impact
+
+The iregnet package is already useful for making predictions in
+data sets with possibly censored observations. After this GSOC project, its model fitting code will be even faster.
+
+** Mentors
+
+- Toby Dylan Hocking <tdhock5@gmail.com> proposed this project, would be a user of this package, and could mentor. 
+- Jelle Goeman <j.j.goeman@lumc.nl> maintains the penalized package and can co-mentor.
+- Anuj Khare?
+
+** Tests
+
+Students, please complete as many tests as possible before emailing
+the mentors. If we do not find a student who can complete the Hard
+test, then we should not approve this GSOC project.
+
+- Easy: perform a side-by-side comparison of iregnet and glmnet for lasso problem with no censored data. Consider the `prostate` cancer data set, which has no censored data. Use the `microbenchmark` package to time the `iregnet` and `glmnet` functions. Do the two functions return the same result? Which is faster?
+- Medium: compare glmnet and iregnet using the `breastCancerNKI` data set. Use the microbenchmark package to time the `iregnet` and `glmnet` functions. Perform timings for subsets of features (200, 400, 600, 800, 1000, ...) and observations (50, 100, 150, 200, 250, 300). Make plots of times versus the number of features and observations. Which package is faster? What is the empirical time complexity in terms of features and observations?
+- Hard: demonstrate that you know how to do code profiling of C++ code. Run a code profiler on the iregnet R package and explain which parts of the code are taking the most time.
+
+** Solutions of tests
+
+Students, please post a link to your test results here.
