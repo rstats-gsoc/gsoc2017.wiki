@@ -80,9 +80,8 @@ data sets with possibly censored observations. After this GSOC project, its mode
 
 ** Mentors
 
-- Toby Dylan Hocking <tdhock5@gmail.com> proposed this project, would be a user of this package, and could mentor. 
-- Jelle Goeman <j.j.goeman@lumc.nl> maintains the penalized package and can co-mentor.
-- Anuj Khare?
+- Toby Dylan Hocking <tdhock5@gmail.com> proposed this project and can mentor. 
+- Anuj Khare <khareanuj18@gmail.com> coded iregnet in GSOC2016 and can mentor.
 
 ** Tests
 
