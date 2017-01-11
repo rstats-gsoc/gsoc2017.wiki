@@ -38,6 +38,13 @@ Another application of interval regression is in learning penalty
 functions for detecting [[http://jmlr.org/proceedings/papers/v28/hocking13.html][change-points]] and [[http://jmlr.org/proceedings/papers/v37/hocking15.html][peaks]] in genomic data
 ([[http://bl.ocks.org/tdhock/raw/10f27e4ace80bffa10a0/][data viz]]).
 
+The iregnet package was coded in GSOC2016 by @anujkhare. It is the first R package to support
+- general interval output data (including left and interval censoring; not just observed and right-censored data typical of survival analysis), 
+- elastic net (L1 + L2) regularization, and
+- a fast glmnet-like coordinate descent solver.
+
+The coordinate descent solver was coded in C++ by following the mathematics of [[http://www.jstatsoft.org/article/view/v039i05][Simon et al (JSS)]]. However, it is not as fast as the glmnet package. The main goal of this GSOC project will be to make iregnet as fast as glmnet.
+
 ** Related R packages
 
 - [[http://www.inside-r.org/node/220831][AdapEnetClass::WEnetCC.aft]] ([[http://arxiv.org/abs/1312.2079][arXiv paper]]) fits two different models, both with AFT weighted square loss and elastic net regularization.
@@ -52,13 +59,6 @@ functions for detecting [[http://jmlr.org/proceedings/papers/v28/hocking13.html]
   coordinate descent algorithm implmented in glmnet, and (2) it does
   not support L2-regularization.
 
-** Coding project: speed optimizations for the iregnet package
-
-The iregnet package was coded in GSOC2016 by @anujkhare. It is the first R package to support
-- general interval output data (including left and interval censoring; not just observed and right-censored data typical of survival analysis), 
-- elastic net (L1 + L2) regularization, and
-- a fast glmnet-like coordinate descent solver.
-
 | function/pkg   | censoring                   | regularization | loss                      | algorithm          |
 |----------------+-----------------------------+----------------+---------------------------+--------------------|
 | glmnet         | none, right                 | L1 + L2        | Cox                       | coordinate descent |
@@ -69,9 +69,9 @@ The iregnet package was coded in GSOC2016 by @anujkhare. It is the first R packa
 | PeakSegDP      | left, right, interval       | L1             | squared hinge, log        | FISTA              |
 | iregnet | none, right, left, interval | L1 + L2        | normal, logistic, Weibull | coordinate descent |
 
-The coordinate descent solver was coded in C++ by following the mathematics of [[http://www.jstatsoft.org/article/view/v039i05][Simon et al (JSS)]]. However, it is not as fast as the glmnet package.
+** Coding project: speed optimizations for the iregnet package
 
-The goal of this GSOC project is to optimize the speed if the iregnet package, so that it is as fast as the glmnet package. The project should start by profiling the C++ code to find the slow parts, then re-coding those parts. If time permits it would be nice to have a vignette or a blog post with speed comparisons (before and after optimization, glmnet and iregnet).
+The main goal of this GSOC project is to optimize the speed if the iregnet package, so that it is as fast as the glmnet package. The project should start by setting up https://github.com/analyticalmonk/Rperform for iregnet, then profiling the iregnet C++ code to find the slow parts, then re-coding those parts. If time permits it would be nice to have a vignette or a blog post with speed comparisons (before and after optimization, glmnet and iregnet).
   
 ** Expected impact
 
