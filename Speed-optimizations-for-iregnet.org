@@ -71,7 +71,7 @@ The coordinate descent solver was coded in C++ by following the mathematics of [
 
 ** Coding project: speed optimizations for the iregnet package
 
-The main goal of this GSOC project is to optimize the speed if the iregnet package, so that it is as fast as the glmnet package. The project should start by setting up https://github.com/analyticalmonk/Rperform for iregnet, then profiling the iregnet C++ code to find the slow parts, then re-coding those parts. If time permits it would be nice to have a vignette or a blog post with speed comparisons (before and after optimization, glmnet and iregnet).
+The main goal of this GSOC project is to optimize the speed if the iregnet package, so that it is as fast as the glmnet package. The project should start by setting up [[https://github.com/analyticalmonk/Rperform][Rperform]] for iregnet, then profiling the iregnet C++ code to find the slow parts, then re-coding those parts. If time permits it would be nice to have a vignette or a blog post with speed comparisons (before and after optimization, glmnet and iregnet).
   
 ** Expected impact
 
@@ -91,7 +91,7 @@ the mentors. If we do not find a student who can complete the Hard
 test, then we should not approve this GSOC project.
 
 - Easy: perform a side-by-side comparison of iregnet and glmnet for a lasso problem with no censored data. Consider the =prostate= cancer data set, which has no censored data. Use the =microbenchmark= package to time the =iregnet= and =glmnet= functions. Do the two functions return the same result? Which is faster?
-- Medium: set up https://github.com/analyticalmonk/Rperform for iregnet. @anujkhare has already implemented some optimizations in the branch called `optimize`. Use `Rperform::plot_branchmetrics` to compare timings for the commits on the `optimize` branch against the `master` branch. Does the `optimize` branch result in speed improvements? For which tests?
+- Medium: set up [[https://github.com/analyticalmonk/Rperform][Rperform]] for iregnet. @anujkhare has already implemented some optimizations in the branch called `optimize`. Use `Rperform::plot_branchmetrics` to compare timings for the commits on the `optimize` branch against the `master` branch. Does the `optimize` branch result in speed improvements? For which tests?
 - Hard: demonstrate that you know how to do code profiling of C++ code. Run a code profiler on the iregnet R package and explain which parts of the code are taking the most time.
 
 ** Solutions of tests
