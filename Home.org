@@ -28,7 +28,16 @@ See: [[table of proposed coding projects]]
 
 ** Status and Timeline
 
-Selected events from TODO link to official timeline when it is posted.
+Selected events from the [[https://developers.google.com/open-source/gsoc/timeline][official timeline]]:
+
+| When            | What                  |
+|-----------------+-----------------------|
+| 19 Jan - 9 Feb  | Org applications      |
+| 20 Mar - 3 Apr  | Student applications  |
+| 30 May - 29 Aug | Student coding period |
+| 30 June         | Phase 1 evals         |
+| 24 July         | Phase 2 evals         |
+| 29 Aug - 5 Sep  | Final evals           |
 
 ** Previous GSOC ideas and projects 
 
