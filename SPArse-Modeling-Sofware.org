@@ -17,7 +17,7 @@ The R community will for the first time be able to solve a variety of sparse mac
 
 ** Mentors
 
-Please contact Pierre Neuvial and Julien Chiquet after solving at least one of the tests below.
+No mentors have been found for this project. Possible mentors: Julien Chiquet, Julien Mairal?
 
 ** Tests
 
