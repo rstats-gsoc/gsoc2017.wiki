@@ -1,7 +1,8 @@
 ** Background
 
-Explain the motivation for your coding project. What problem would it
-solve?
+Applying traditional modeling approaches alone to data is problematic because models are replete with assumptions that they alone cannot call into question. Fortunately, effective visualization techniques enable analysts to see things they may not have seen with traditional modeling. By plotting the data, analysts can determine whether or not the applied models are sensible; they can work between visualizations and modeling, enhancing the models based on feedback from the visuals. In sum, graphics are essential for analysts to check the quality of the data, assess the model diagnostics, and compare results from different methods.
+
+Large multivariate datasets are becoming increasingly common across numerous disciplinary fields. Unfortunately, in many cases, the popular and accepted data visualization techniques in these fields are inadequate, if not misleading, if not entirely disregarded. In this project, we aim to develop more useful and meaningful visualization techniques for large datasets, in particular with the use of interactivity. We have been exploring these new interactive visualization techniques on large RNA-sequencing datasets, and plan to explore them further using large multivariate datasets from additional fields of study.
 
 ** Related work
 
