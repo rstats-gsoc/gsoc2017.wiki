@@ -11,6 +11,9 @@ Students, please look for a project that interests you in the table below. Befor
 |                  | [[Multi-task learning]]          |       |                      | Need mentors  |   C++       |
 |                  | [[Caffe deep neural networks]]              |         | need mentors         |                          | C++              |
 |                  | [[Sparse matrix automatic conversion in RcppArmadillo]]              |         | need students         |  Qiang Kou             | C++              |
+|                  | [[Interactive multivariate visualization methods for large data]]              |         | need students         |  Dianne Cook             | R, Shiny             |
+
+
 Students, if you have an idea for an R package coding project that is
 not listed above, please [[https://groups.google.com/forum/#!forum/gsoc-r][try to find mentors by posting a description
 of your project idea on the r-gsoc google group]]. If you find mentors,
