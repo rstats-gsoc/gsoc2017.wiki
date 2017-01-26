@@ -37,14 +37,11 @@ Each project needs 2 mentors. Ideally one should be an expert R programmer with 
 
 *Medium:* Run the following current functions on that downloaded dataset:
 
-*1) function1.R:* Create a hexbin scatterplot matrix that links to a parallel coordinate plot
-*Question:* What is the ID of the observations in the streak?
+- function1.R: Create a hexbin scatterplot matrix that links to a parallel coordinate plot. *Question:* What is the ID of the observations in the streak?
 
-*2) function2.R:* Create a scatterplot matrix with an x=y cutoff of 0.5 that links to a parallel coordinate plot
-*Question:* How many and which observation IDs pass this threshold of showing a large value for sample X and small value for sample Y?
+- function2.R:* Create a scatterplot matrix with an x=y cutoff of 0.5 that links to a parallel coordinate plot. *Question:* How many and which observation IDs pass this threshold of showing a large value for sample X and small value for sample Y?
 
-*3) function3.R:* Create a line replicate plot
-*Question:* What IDs are of the most interest (large difference across treatment groups, small difference across replicates)?
+- function3.R: Create a line replicate plot. *Question:* What IDs are of the most interest (large difference across treatment groups, small difference across replicates)?
 
 *Hard:* List current deficiencies in the interactive plots above and possible ways to improve them
 
