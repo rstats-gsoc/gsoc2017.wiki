@@ -46,6 +46,7 @@ The most important project that would result in animint being easier to maintain
 - object-oriented animint2 internals --- replace current `if(geom=="point")` with methods inside of geom definitions. The code specific to `geom_point` would go inside `GeomPoint` methods, whereas code that works on all geoms (e.g. saving tsv files to disk) would go inside `Geom`.
 - remove clickSelects/showSelected/etc aesthetics, and instead use params: currently we write `geom_point(aes(xVar, yVar, clickSelects=clickVar, showSelected=showVar, showSelected2=showVar2))` in the new version we would write `geom_point(aes(xVar, yVar), clickSelects="clickVar", showSelected=c("showVar", "showVar2"))`.
 - keep all test cases, but re-write them to work with the new syntax.
+- maybe introduce dependency on data.table, so that data visualizations with large data sets can be compiled faster.
 
 An ideal student project also will implement several new features to
 Animint, and also write some tests and documentation (vignette, web
