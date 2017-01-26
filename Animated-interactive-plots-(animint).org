@@ -58,7 +58,7 @@ geom_point(aes(xVar, yVar),
 #+END_SRC
 - keep all test cases, but re-write them to work with the new syntax.
 - maybe introduce dependency on data.table, so that data visualizations with large data sets can be compiled faster.
-- try to maintain syntax compatibility with existing ggplot2 as much as possible, so users can transition easily to animint2. Keep `geom_point` or introduce new `geom_point_animint` or just use `animint::geom_point`?
+- try to maintain syntax compatibility with existing ggplot2 as much as possible, so users can transition easily to animint2. Keep =geom_point= or introduce new =geom_point_animint= or just use =animint::geom_point=?
 
 An ideal student project also will implement several new features to
 Animint, and also write some tests and documentation (vignette, web
