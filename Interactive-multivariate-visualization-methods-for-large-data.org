@@ -33,20 +33,20 @@ Each project needs 2 mentors. Ideally one should be an expert R programmer with 
 
 ** Tests
 
-- Easy: Download the three-replicate iron soybean dataset
+*Easy:* Download the three-replicate iron soybean dataset
 
-- Medium: Run the following current functions on that downloaded dataset:
+*Medium:* Run the following current functions on that downloaded dataset:
 
-1) function1.R: Create a hexbin scatterplot matrix that links to a parallel coordinate plot
-Question: What is the ID of the observations in the streak?
+*1) function1.R:* Create a hexbin scatterplot matrix that links to a parallel coordinate plot
+*Question:* What is the ID of the observations in the streak?
 
-2) function2.R: Create a scatterplot matrix with an x=y cutoff of 0.5 that links to a parallel coordinate plot
-Question: How many and which observation IDs pass this threshold of showing a large value for sample X and small value for sample Y?
+*2) function2.R:* Create a scatterplot matrix with an x=y cutoff of 0.5 that links to a parallel coordinate plot
+*Question:* How many and which observation IDs pass this threshold of showing a large value for sample X and small value for sample Y?
 
-3) function3.R: Create a line replicate plot
-Question: What IDs are of the most interest (large difference across treatment groups, small difference across replicates)?
+*3) function3.R:* Create a line replicate plot
+*Question:* What IDs are of the most interest (large difference across treatment groups, small difference across replicates)?
 
-- Hard: List current deficiencies in the interactive plots above and possible ways to improve them
+*Hard:* List current deficiencies in the interactive plots above and possible ways to improve them
 
 
 Several tests that potential students can do to demonstrate their capabilities for this particular project. Please modify the suggestions below to make them specific for your project.
