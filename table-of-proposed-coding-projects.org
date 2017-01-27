@@ -12,6 +12,7 @@ Students, please look for a project that interests you in the table below. Befor
 |                  | [[Caffe deep neural networks]]              |         | need mentors         |                          | C++              |
 |                  | [[Sparse matrix automatic conversion in RcppArmadillo]]              |         | need students         |  Qiang Kou             | C++              |
 |                  | [[Interactive multivariate visualization methods for large data]]              |         |          |  Dianne Cook             | R, Shiny             |
+|                  | [[Constrained HAC]]              |         | need students         |  N Villa-Vialaneix, P Neuvial             | C++              |
 
 
 Students, if you have an idea for an R package coding project that is
