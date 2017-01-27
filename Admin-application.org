@@ -11,21 +11,18 @@ enhance R’s web presence, as we have done in previous years with GSOC.
 
 20+
 
+** How will you keep mentors engaged with their students?
+
 The number of mentors will probably be the same as in previous years,
 between 20 and 40 depending on how many project proposals are
 submitted. 
-
-** How will you keep mentors engaged with their students?
 
 We expect that mentors will be self-motivated to stay engaged with
 their students throughout GSOC. The main reason why is that mentors
 volunteer their time to create project proposals on our wiki page, and
 they are usually looking for students to help writing code, tests, and
 documentation for new or existing packages. One example from this year
-is Marek Gagolewski, who is the author of the stringi package and has
-already found a potential student for a project about regular
-expressions
-https://github.com/rstats-gsoc/gsoc2016/wiki/re2-regular-expressions
+is Qiang Kou, who has already proposed a project and found two possible students https://github.com/rstats-gsoc/gsoc2017/wiki/Sparse-matrix-automatic-conversion-in-RcppArmadillo
 
 ** How will you help your students stay on schedule to complete their projects?
 
@@ -50,10 +47,13 @@ R family rather than insist they stick with the particular package
 that they develop for GSOC.
 
 In the past, we have had many GSOC students stay involved in the R
-community. For example, some former GSOC students (e.g. Ian Fellows,
-Susan VanderPlas) have returned in subsequent years to become GSOC
+community. For example, several former GSOC students (e.g. Ian Fellows,
+Susan VanderPlas, Carson Sievert)
+have returned in subsequent years to become GSOC
 mentors. Also, Yixuan Qiu was a student in GSOC2011 and has set up an
 R user group at his home institution in Beijing.
+Another example is Qin Wenfeng who coded re2r in GSOC2016,
+and is now the primary maintainer of https://rweekly.org/
 
 ** Has your org been accepted as a mentoring org in Google Summer of Code before? 
 
@@ -61,17 +61,17 @@ Yes
 
 ** Which years did you participate?
 
-2008-2015
+2008-2016
 
-** What is your success/fail rate?
+** For each year you have participated, provide counts of successful and total students.
 
 Historically we have had very few failures. For example in 2011 we
 failed 1/14 students and in 2012 we failed 1/16 students. However
 since 2013 we have instituted a policy of at least two mentors per
 student, and we have seen the failure rate drop to zero, even though
-there are more students than ever (24 in 2015).
+there are more students than ever (24 in 2015, 22 in 2016).
 
-** Are you part of a foundation/umbrella organization? 
+** Anything else we should know?
 
 R is an official part of the Free Software Foundation’s GNU project,
 and the R Foundation is a not-for-profit organization working in the
@@ -101,11 +101,11 @@ R is a free software environment for statistical computing and graphics
 
 ** Logo
 
-https://raw.githubusercontent.com/wiki/rstats-gsoc/gsoc2015/Rlogo.png
+https://www.r-project.org/logo/Rlogo.png
 
 ** Primary open-source license
 
-GPL-3
+GPL-2
 
 ** Org Category
 
@@ -121,12 +121,12 @@ data science, visualization, statistics, graphics, machine learning
 
 ** ideas list
 
-https://github.com/rstats-gsoc/gsoc2016/wiki/table-of-proposed-coding-projects
+https://github.com/rstats-gsoc/gsoc2017/wiki/table-of-proposed-coding-projects
 
 ** Short description
 
 
-R provides a wide variety of statistical (linear and nonlinear modelling, classical statistical tests, time-series analysis, classification, clustering, …) and graphical techniques, and is highly extensible. The S language is often the vehicle of choice for research in statistical methodology, and R provides an Open Source route to participation in that activity.
+R provides a wide variety of statistical and graphical techniques, and is highly extensible. R is often the tool of choice for research in statistical methodology.
 
 
 ** Long description
@@ -179,7 +179,7 @@ bioinformatics.
 
 ** Mailing list 
 
-https://github.com/rstats-gsoc/gsoc2016/wiki
+https://github.com/rstats-gsoc/gsoc2017/wiki
 
 ** General email
 
