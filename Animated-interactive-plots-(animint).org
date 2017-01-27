@@ -98,6 +98,8 @@ the tests below.
 
 ** Tests
 
+NOTE: we already have found a very good student, Faizan Khan, who we expect to apply for this GSOC project. Please be aware that there is usually only 1 student per project in R-GSOC. However we may make an exception if we find a student who can provide amazing results for the following tests.
+
 Do one or several --- doing more hard tests makes you more likely to
 be selected.
 - Easy: use Animint to visualize some data from your domain of
