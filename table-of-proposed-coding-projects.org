@@ -13,7 +13,7 @@ Students, please look for a project that interests you in the table below. Befor
 |             | [[Sparse matrix automatic conversion in RcppArmadillo]]           |         | need students     | Qiang Kou                    | C++              |
 |             | [[Interactive multivariate visualization methods for large data]] |         |                   | Dianne Cook                  | R, Shiny         |
 |             | [[Constrained Hierarchical Agglomerative Clustering]]             |         | need students     | N Villa-Vialaneix, P Neuvial | C++              |
-|             | [[Interactive Genome Browser in R]]                               |         | need mentors      |                              | R, Javascript    |
+|             | [[Interactive Genome Browser in R]]                               |         | need mentors      |                              | Javascript       |
 
 
 
