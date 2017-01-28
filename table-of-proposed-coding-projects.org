@@ -2,17 +2,19 @@ Mentors, please edit this wiki page, and add your ideas to the table below.
 
 Students, please look for a project that interests you in the table below. Before emailing project mentors, please do at least one project Test and post a link to your solution on the proposal's wiki page.
 
-| Students         | Proposal                                    | Results | Status               | Mentors                  | Non-R languages? |
-|------------------+---------------------------------------------+---------+----------------------+--------------------------+------------------|
-|                  | [[MENTORS: Copy this template!]]            |         |        |                          |                  |
-| [[https://github.com/faizan-khan-iit][Faizan Khan]] | [[Animated interactive plots (animint)]] | | found student | [[https://github.com/tdhock][TD Hocking]], [[https://github.com/cpsievert][C Sievert]] | JavaScript |
-| | [[Speed optimizations for iregnet]] | | potential student | [[https://github.com/tdhock][TD Hocking]], [[https://github.com/anujkhare][A Khare]] | C++ |
-|                  | [[SPArse Modeling Sofware]]          |       |      Need mentors                |                       |   C++       |
-|                  | [[Multi-task learning]]          |       |       Need mentors               |   |   C++       |
-|                  | [[Caffe deep neural networks]]              |         | need mentors         |                          | C++              |
-|                  | [[Sparse matrix automatic conversion in RcppArmadillo]]              |         | need students         |  Qiang Kou             | C++              |
-|                  | [[Interactive multivariate visualization methods for large data]]              |         |          |  Dianne Cook             | R, Shiny             |
-|                  | [[Constrained Hierarchical Agglomerative Clustering]]              |         | need students         |  N Villa-Vialaneix, P Neuvial             | C++              |
+| Students    | Proposal                                                      | Results | Status            | Mentors                      | Non-R languages? |
+|-------------+---------------------------------------------------------------+---------+-------------------+------------------------------+------------------|
+|             | [[MENTORS: Copy this template!]]                                  |         |                   |                              |                  |
+| [[https://github.com/faizan-khan-iit][Faizan Khan]] | [[Animated interactive plots (animint)]]                          |         | found student     | [[https://github.com/tdhock][TD Hocking]], [[https://github.com/cpsievert][C Sievert]]        | JavaScript       |
+|             | [[Speed optimizations for iregnet]]                               |         | potential student | [[https://github.com/tdhock][TD Hocking]], [[https://github.com/anujkhare][A Khare]]          | C++              |
+|             | [[SPArse Modeling Sofware]]                                       |         | Need mentors      |                              | C++              |
+|             | [[Multi-task learning]]                                           |         | Need mentors      |                              | C++              |
+|             | [[Caffe deep neural networks]]                                    |         | need mentors      |                              | C++              |
+|             | [[Sparse matrix automatic conversion in RcppArmadillo]]           |         | need students     | Qiang Kou                    | C++              |
+|             | [[Interactive multivariate visualization methods for large data]] |         |                   | Dianne Cook                  | R, Shiny         |
+|             | [[Constrained Hierarchical Agglomerative Clustering]]             |         | need students     | N Villa-Vialaneix, P Neuvial | C++              |
+|             | [[Interactive Genome Browser in R]]                               |         | need mentors      |                              | R, Javascript    |
+
 
 
 Students, if you have an idea for an R package coding project that is
