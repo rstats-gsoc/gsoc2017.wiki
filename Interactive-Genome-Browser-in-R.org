@@ -1,0 +1,58 @@
+** Background
+
+A common task in bioinformatics is to provide visualization of
+genomic features along genomic coordinates, using an interactive
+genome browser or a static graph. Commonly used genome browser include
+browser-based [[https://genome.ucsc.edu/cgi-bin/hgTracks?db=hg38&lastVirtModeType=default][UCSC Genome Browser]], [[http://ensembl.org/Homo_sapiens/Location/View?db=core;g=ENSG00000139618;r=13:32313779-32401961][Ensembl]], [[https://jbrowse.org/][JBrowse]], and
+[[http://software.broadinstitute.org/software/igv/][Integrative Genomics Viewer (IGV)]] which runs on a local computer.
+
+In R, the bioconductor project provided lots of packages handling genomic data
+and there are also packages to provide such visualization using static graphs,
+for example, the [[https://bioconductor.org/packages/release/bioc/html/Gviz.html][Gviz]] and [[https://bioconductor.org/packages/release/bioc/html/ggbio.html][ggbio]] packages. However, in terms of interactive data
+presentation and exploratory research, it would be great if we can provide a R 
+package that wraps an javascript library for genomic visulization using
+[[http://www.htmlwidgets.org/][htmlwidgets]] and provide linkage to common genomic data type defined in
+bioconductor.
+
+[[https://academic.oup.com/bioinformatics/article/32/16/2524/1743657/TnT-a-set-of-libraries-for-visualizing-trees-and][TnT]] is a set of javascript libraries for visualizing trees and track-based
+annotations, which can be used to create a [[http://tntvis.github.io/tnt.genome/][simple genome browser]]. It has
+a flexible low level api and I consider it suitable for embedding into R.
+
+See my attempt at [[https://github.com/Marlin-Na/TnT]]
+
+** Related work
+
+[[https://bioconductor.org/packages/release/bioc/html/Gviz.html][Gviz]] and [[https://bioconductor.org/packages/release/bioc/html/ggbio.html][ggbio]] are bioconductor packages to provide static graphs for 
+genomic data.
+
+** Details of your coding project
+
+   
+1. Provide functions to link R with [[http://tntvis.github.io/tnt.genome/][tnt genome]], [[http://tntvis.github.io/tnt.tooltip/][tnt tooltip]] and
+   if possible, [[http://tntvis.github.io/tnt.tree/][tnt tree]].
+
+2. Provide user-interfacing functions that transform R data
+   types (e.g. GRanges) and create valid genome browser.
+   
+3. Write documentations and vignettes.
+
+
+** Expected impact
+
+This package will be particularly useful for exploary genome visualization and
+interactive genomic data presentation in R. Especially, it can be combined with
+Rmarkdown or shiny to build interactive documents or websites.
+
+
+** Mentors
+
+I am a student and looking for possible mentors. If you are interested, please
+contact me at /Jialin Ma <jialin.ma14@student.xjtlu.edu.cn>/
+
+** Tests
+
+NA
+
+** Solutions of tests
+
+Students, please post a link to your test results here.
