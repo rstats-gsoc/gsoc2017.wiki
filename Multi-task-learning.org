@@ -16,7 +16,7 @@ The R community will for the first time be able to solve a variety of multi-task
 
 ** Mentors
 
-Please contact XXXXX and YYYYY after solving at least one of the tests below.
+Ideally this project should have one mentor who is familiar with the original MALSAR code, and another who is an expert R package developer. If there are any interested students, please try to email the MALSAR authors, and ask if they can mentor. If they can, TD Hocking <toby.hocking@r-project.org> could be the R co-mentor.
 
 ** Tests
 
