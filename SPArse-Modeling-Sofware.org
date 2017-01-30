@@ -17,7 +17,7 @@ The R community will for the first time be able to solve a variety of sparse mac
 
 ** Mentors
 
-No mentors have been found for this project. Possible mentors: Julien Chiquet, Julien Mairal?
+No mentors have been found for this project. Possible mentors: Julien Chiquet, Julien Mairal? TD Hocking could co-mentor if another suitable mentor with experience with the SPAMS C++ code was found.
 
 ** Tests
 
