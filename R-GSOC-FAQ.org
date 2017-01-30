@@ -1,3 +1,7 @@
+** How do I sign up as a mentor?
+
+Just sign up to the [[https://groups.google.com/forum/#!forum/gsoc-r][gsoc-r google group]] and post your project idea on the [[https://github.com/rstats-gsoc/gsoc2017/wiki/table-of-proposed-coding-projects][wiki]].
+
 ** When reviewing student applications, what is the difference between private and public comments?
 
 Please use public comments for things that you want the student to
