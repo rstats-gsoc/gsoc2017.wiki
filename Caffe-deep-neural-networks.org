@@ -18,7 +18,7 @@ mentors: please fill in.
 
 ** Mentors
 
-There are currently no mentors for this project. Ideally there should be one mentor who is an expert in R package development and another mentor who is an expert user or developer of the Caffe C++ code. Any interested students should first try to find a mentor from the caffe community by emailing [[https://groups.google.com/forum/#!forum/caffe-users][caffe-users]] and then, once they find a mentor, email the [[https://groups.google.com/forum/#!forum/gsoc-r][gsoc-r]] list.
+There are currently no mentors for this project. Ideally there should be one mentor who is an expert in R package development and another mentor who is an expert user or developer of the Caffe C++ code. Any interested students should first try to find a mentor from the caffe community by emailing [[https://groups.google.com/forum/#!forum/caffe-users][caffe-users]] and then, once they find a mentor, email the [[https://groups.google.com/forum/#!forum/gsoc-r][gsoc-r]] list to explain who they found, and try to find a mentor in the R community.
 
 ** Tests
 
