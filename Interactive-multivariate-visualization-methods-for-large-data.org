@@ -29,8 +29,6 @@ This package will be useful for the R community because it would fill a current 
 
 Dr. Dianne Cook
 
-/Each project needs 2 mentors. Ideally one should be an expert R programmer with previous package development experience, and the other can be a domain expert in some other field or application area (optimization, bioinformatics, machine learning, data viz, etc)./
-
 ** Tests
 
 *Easy:* Download the three-replicate iron soybean dataset
