@@ -21,8 +21,8 @@ for the R community.
 
 ** Mentors
 
-Dianne Cook, visualisation
-Rob Hyndman, forecasting
+- Dr Dianne Cook, visualisation
+- Dr Rob Hyndman, forecasting
 
 ** Tests
 
