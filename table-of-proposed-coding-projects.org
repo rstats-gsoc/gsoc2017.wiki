@@ -14,6 +14,7 @@ Students, please look for a project that interests you in the table below. Befor
 |             | [[Interactive multivariate visualization methods for large data]] |         |                   | Dianne Cook                  | R, Shiny         |
 |             | [[Constrained Hierarchical Agglomerative Clustering]]             |         | need students     | N Villa-Vialaneix, P Neuvial | C++              |
 |             | [[Interactive Genome Browser in R]]                               |         | need mentors      |                              | Javascript       |
+|             | [[sugrrants: Visual methods for big temporal data]]               |       |                 |   Dianne Cook   | R, plotly, ts, hts  |
 
 
 
