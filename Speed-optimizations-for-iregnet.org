@@ -89,7 +89,7 @@ Students, please complete as many tests as possible before emailing
 the mentors. If we do not find a student who can complete the Hard
 test, then we should not approve this GSOC project.
 
-- Easy: perform a side-by-side comparison of iregnet and glmnet for a lasso problem with no censored data. Consider the =prostate= cancer data set, which has no censored data. Use the =microbenchmark= package to time the =iregnet= and =glmnet= functions. Do the two functions return the same result? Which is faster?
+- Easy: perform a side-by-side comparison of iregnet and glmnet for a lasso problem with no censored data. Consider the =prostate= cancer data set, which has no censored data. Use the =microbenchmark= package to time the =iregnet= and =glmnet= functions. Do the two functions return the same result? Which is faster? Plot of time versus data set size. (one plot for rows and one plot for columns) This kind of plot http://directlabels.r-forge.r-project.org/docs/lineplot/plots/projectionSeconds.html makes it very easy to see the differences in timings.
 - Medium: set up [[https://github.com/analyticalmonk/Rperform][Rperform]] for iregnet. @anujkhare has already implemented some optimizations in the branch called =optimize=. Use =Rperform::plot_branchmetrics= to compare timings for the commits on the =optimize= branch against the =master= branch. Does the =optimize= branch result in speed improvements? For which tests?
 - Hard: demonstrate that you know how to do code profiling of C++ code. Run a code profiler on the iregnet R package and explain which parts of the code are taking the most time.
 
