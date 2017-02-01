@@ -46,8 +46,8 @@ Rmarkdown or shiny to build interactive documents or websites.
 
 ** Mentors
 
-I am a student and looking for possible mentors :-). If you are willing, please
-help edit this page and may contact me at /Jialin Ma <jialin.ma14@student.xjtlu.edu.cn>/
+- Miguel Pignatelli <emepyc@gmail.com> is the author of TnT libraries and willing to mentor this project.
+- Toby Dylan Hocking <tdhock5@gmail.com> is willing to mentor this project.
 
 ** Tests
 
