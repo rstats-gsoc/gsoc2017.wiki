@@ -86,9 +86,7 @@ series analysis with =tidyverse= packages.
 
 ** Tests
 
-- Easy: .
-- Medium: .
-- Hard: .
+NA
 
 ** Solutions of tests
 
