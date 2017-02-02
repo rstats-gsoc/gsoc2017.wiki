@@ -62,7 +62,7 @@ for date-time based data.
   even lower time resolution. This creates a need to employ our familiar
   calendar layout to effectively organise raw series, particularly if seasonal
   effects, such as time of a day, day of a week and day of a year, are present
-  in the data. New =Geom=s for handling a calendar-format data frame will be
+  in the data. New =Geom= for handling a calendar-format data frame will be
   added.
 - *Nested facet*: =ggplot2::facet_grid= nicely handles a two-dimensional
   crossing categories (a*b), while there are a nested expression (a/b) lending
