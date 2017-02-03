@@ -1,14 +1,14 @@
 ** Background
 
-Constrained HAC is hierarchical agglomerative clustering in which each observation is associated to a position, and the clustering is constrained so as only adjacent clusters are merged. These methods are useful in various application fields, including ecology (Quaternary data) and bioinformatics (e.g. in Genome-Wide Association Studies (GWAS), see [[https://doi.org/10.1186/s12859-015-0556-6]]). However, the complexity of constrained HAC is intrinsically quadratic in the number p of items to cluster. In common situations where p is of the order of 10^5-10^6, this algorithm is not applicable. 
+Constrained HAC is hierarchical agglomerative clustering in which each observation is associated to a position, and the clustering is constrained so as only adjacent clusters are merged. These methods are useful in various application fields, including ecology (Quaternary data) and bioinformatics (e.g. in Genome-Wide Association Studies (GWAS), see [[https://doi.org/10.1186/s12859-015-0556-6]]). However, the complexity of constrained HAC is intrinsically quadratic in the number ~p~ of items to cluster. In common situations where ~p~ is of the order of 10^5-10^6, this algorithm is not applicable. 
 
-In several applications including GWAS, the similarity between two items is a decreasing function of their physical distance, and it is reasonable to assume that the similarity between two items is close to 0 when these items are distant of more than a constant h. Under this assumption, it is possible to propose an algorithm whose complexity in p is quasilinear in time (O(p(log(p)+h)) and linear in space (O(ph)).  This algorithm is described in [[https://tel.archives-ouvertes.fr/tel-01288568/en][this PhD thesis]] (chapter 3) for the Ward criterion. It takes as an input a band similarity matrix of size ph, and combines pre-calculation of certain partial sums of similarities with an efficient storage of the successive merges in a binary heap.  A beta package adjclust implementing this algorithm is already available in a private github repository. with Ward criterion to produce a dendrogram associated to constrained HAC (the position of the rows in the similarity matrix are the positions used for the adjacency constrains).
+In several applications including GWAS, the similarity between two items is a decreasing function of their physical distance, and it is reasonable to assume that the similarity between two items is close to 0 when these items are distant of more than a constant ~h~. Under this assumption, it is possible to propose an algorithm whose complexity in ~p~ is quasilinear in time (~O(p(log(p)+h)~) and linear in space (~O(ph)~).  This algorithm is described in [[https://tel.archives-ouvertes.fr/tel-01288568/en][this PhD thesis]] (chapter 3) for the Ward criterion. It takes as an input a band similarity matrix of size ~ph~, and combines pre-calculation of certain partial sums of similarities with an efficient storage of the successive merges in a binary heap.  A beta package implementing this algorithm is already available: [[https://github.com/pneuvial/adjclust]], with Ward criterion to produce a dendrogram associated to constrained HAC (the position of the rows in the similarity matrix are the positions used for the adjacency constrains).
 
 This project aims at making this beta package a package which is submittable to CRAN.
 
 ** Related works
 
-The R package [[https://cran.r-project.org/web/packages/rioja/index.html][rioja]] implements a similar algorithm (it takes dist objects as an input and uses either Ward criterion or single linkage criterion). This algorithm does not scale well with p, as it is quadratic in p in both time and space.
+The R package [[https://cran.r-project.org/web/packages/rioja/index.html][rioja]] implements a similar algorithm (it takes dist objects as an input and uses either Ward criterion or single linkage criterion). This algorithm does not scale well with ~p~, as it is quadratic in both time and space.
 
 ** Details of your coding project
 
@@ -29,10 +29,14 @@ Please get in touch with [[https://www.math.univ-toulouse.fr/~pneuvial/][Pierre 
 ** Tests
 
 Several tests that potential students can do to demonstrate their capabilities for this particular project:
-- Easy: use the R package [[https://cran.r-project.org/web/packages/rioja/index.html][rioja]] to obtain constrained HAC using both implemented criteria and a use case you have created yourself. 
-- Medium: ask for an access to our github repository and implement:
-  + a basic R function that takes a similarity matrix and call for the already implemented function to obtain a dendrogram object
-- Hard: the package uses C++ scripts. Can the students describe the different steps of the analysis reading the script and the PhD thesis? How would they propose to modify these scripts to implement other merging criteria (textual description: no code needed at this step).
+- Easy: use the R package [[https://cran.r-project.org/web/packages/rioja/index.html][rioja]] to obtain constrained HAC (with the function chclust) using both implemented criteria and [[http://owncloud.nathalievilla.org/index.php/s/MOUCeNrxkLsZ0SD][this dataset]] (which is a dissimilarity matrix). Provide script, output and explain possible problems (the dissimilarity matrix is not Euclidean).
+- Medium: fork our github repository and compile the package. The package includes a vignette describing how to use the low level function 'HeapHop' in the package. The input is a vector which contains a band (width: ~h~) centered around a similarity matrix. 
+  + using [[http://owncloud.nathalievilla.org/index.php/s/RhSkGvIhb4ArvEZ][this dataset]] (an Euclidean dissimilarity matrix), create the similarity matrix using the last equation in page 6 of [[http://www.nathalievilla.org/doc/pdf/olteanu_villavialaneix_N2015.pdf][this article]]. Then extract the band centered on the diagonal with width 5 and use the function adjclustBand to obtain the clustering of this dataset. Provide your entire script (from the similarity construction to the use of the 'HeapHop' function) and your outputs (RMarkdown or similar preferred)
+  + compare the results obtained by 'HeapHop' to the ones obtained by 'rioja' for this dissimilarity matrix by varying the width in 'HeapHop'
+  + implement a basic R function that takes a similarity matrix and a value for ~h~ and call for 'HeapHop' to obtain a 'hclust' object
+- Hard: the package uses C++ scripts. 
+  + Have a look at the src directory and describe what are the different functions used for and the relations between them (textual description, a single line by function should be enough plus a dependency graph for instance)
+  + Modify the C++ scripts in the src directory to implement merging of clusters by single linkage criterion (Ward criterion is the one already implemented). Post a script with the functions that are modified (replace the current functions by the ones implementing the single linkage criterion. Do not try to pass an option for choosing between the two merging options)
 
 ** Solutions of tests
 
