@@ -86,13 +86,8 @@ series analysis with =tidyverse= packages.
 
 ** Tests
 
-- Easy: write a new =stat_acf()= function by extending =ggplot2::Stat=.
-      + computes and draws sample autocorrelation.
-      + possible arguments =stat_acf(mapping = aes(x = ..lag.., y = y), geom = "bar", lag.max = NULL, type = "correlation")=.
-- Medium: create a new =ggplot2:Geom= for =geom_acfbar=.
-- Hard: document these two functions using =roxygen2= and create a basic
-  R package called =ggacf= that can be installed and tested by others.
+NA
 
 ** Solutions of tests
 
-Students, please post a link to your test results here.
+NA
