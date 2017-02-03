@@ -34,7 +34,7 @@ data in R. These two packages intend to be consistent with =ts= and =mts=
 objects in base R.
 
 Apart from time series data wrangling, statistical modelling is one of the
-most important components, which is fulfilled by R packages widely-used
+most important components, which is fulfilled by widely-used R packages
 =forecast=, =hts=. The fundamental data structure of =forecast= and =hts= relies
 on =ts= and =mts= objects. =forecast= not only builds models on time series and
 produces forecasting, but also provides methods to detect outliers and handle
@@ -86,9 +86,13 @@ series analysis with =tidyverse= packages.
 
 ** Tests
 
-NA
+- Easy: write a new =stat_acf()= function by extending =ggplot2::Stat=.
+      + computes and draws sample autocorrelation.
+      + possible arguments =stat_acf(mapping = aes(x = ..lag.., y = y), geom = "bar", lag.max = NULL, type = "correlation")=.
+- Medium: create a new =ggplot2:Geom= for =geom_acfbar=.
+- Hard: document these two functions using =roxygen2= and create a basic
+  R package called =ggacf= that can be installed and tested by others.
 
 ** Solutions of tests
 
 Students, please post a link to your test results here.
-
