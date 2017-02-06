@@ -32,7 +32,7 @@ While parallel coordinate plots are useful for small datasets, their effectivene
 
 [[https://github.com/lrutter/GSOC2017/blob/master/L120scatMat.png|alt=L120scatMat]]
 
-![](url = "https://github.com/lrutter/GSOC2017/blob/master/L120scatMat.png")
+![](url=https://github.com/lrutter/GSOC2017/blob/master/L120scatMat.png)
 
 
 With this second goal we face the same challenges that we did with the first goal: Available plotting techniques are not useful for large datasets. As a result, we again face space (overplotting) and time (computational speed) constraints, and our goal would be to tailor the scatterplot matrix to adapt to large amounts of data.
