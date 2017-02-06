@@ -30,10 +30,6 @@ While parallel coordinate plots are useful for small datasets, their effectivene
 
 *2) Pairwise scatterplots*: Pairwise scatterplots allow us to examine all pairwise combinations of samples. If the data has lower variability between replicates than between treatments (as is desired), then we would expect the spread of the scatterplot observations to fall more closely along the x=y relationship between replicates than between treatments. For instance, in the image below, we examined a pairwise scatterplot from an RNA-sequencing dataset containing two treatment groups with three replicates. We can immediately see that the scatterplots between treatments (in the purple box) have more spread around the x=y line than the scatterplots between replicates (outside the purple box). We can also immediately see observations that would be of most interest (in green circle) and would be of most concern (in red circle). 
 
-[[https://github.com/lrutter/GSOC2017/blob/master/L120scatMat.png|width =10 alt=L120scatMat]]
-
-![](url=https://github.com/lrutter/GSOC2017/blob/master/L120scatMat.png)
-
 ![test](https://github.com/lrutter/GSOC2017/blob/master/L120scatMat.png | width=48)
 
 With this second goal we face the same challenges that we did with the first goal: Available plotting techniques are not useful for large datasets. As a result, we again face space (overplotting) and time (computational speed) constraints, and our goal would be to tailor the scatterplot matrix to adapt to large amounts of data.
