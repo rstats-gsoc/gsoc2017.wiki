@@ -32,6 +32,8 @@ While parallel coordinate plots are useful for small datasets, their effectivene
 
 [[https://github.com/lrutter/GSOC2017/blob/master/L120scatMat.png|alt=L120scatMat]]
 
+<img src="https://github.com/lrutter/GSOC2017/blob/master/L120scatMat.png" alt="alt text" >
+
 With this second goal we face the same challenges that we did with the first goal: Available plotting techniques are not useful for large datasets. As a result, we again face space (overplotting) and time (computational speed) constraints, and our goal would be to tailor the scatterplot matrix to adapt to large amounts of data.
 
 *3) Replicate line plots*: We aim to build upon a new type of plot for gene expression analysis called the replicate line plot, which was developed fairly recently (Cook et al. 2007). This plot can be used to visually mine for observations of interest that have small variability between replicates but large variability across treatments. While this plot has been developed and shown to be useful for two replicates, we would wish to expand upon this so that it can be used for more than two replicates.
