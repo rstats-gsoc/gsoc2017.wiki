@@ -15,7 +15,7 @@ Students, please look for a project that interests you in the table below. Befor
 |             | [[Constrained Hierarchical Agglomerative Clustering]]             |         | need students            | N Villa-Vialaneix, P Neuvial          | C++                |
 |             | [[Interactive Genome Browser in R]]                               |         | have student             | Toby Dylan Hocking, Miguel Pignatelli | Javascript         |
 |             | [[sugrrants: Visual methods for big temporal data]]               |         |   Have student                       | Dianne Cook, Rob Hyndman                          | R, plotly, ts, hts |
-|             | [[Space time data over complex domains]]               |         |   Need student                       | Laura Sangalli, Luca Formaggia                       | R, C++ |
+|             | [[Space time data over complex domains]]               |         |   Need students                       | Laura Sangalli, Luca Formaggia                       | R, C++ |
 
 
 Students, if you have an idea for an R package coding project that is
