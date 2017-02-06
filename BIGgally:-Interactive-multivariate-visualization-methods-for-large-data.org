@@ -12,7 +12,9 @@ The R packages edgeR and DESeq2 provide some of the most popular tools for RNA-s
 
 The image below exemplifies this problem for a dataset of five replicates, each containing 50 random values drawn from a standard normal distribution centered at a value of 10. The 50 values from each replicate are sorted from smallest to largest. However, for the images in the left half of the plot, the second and fourth replicate values were sorted from largest to smallest. We cannot see this alteration in the data when we compare the left and right boxplots. This is because the boxplots do not show connections between the 50 individual observations. We can see that there may be an alteration in the data when we compare the left and right MDS plots. Namely, the left MDS plot contains a clustering that indicates the second and fourth samples are similar compared to the first, third, and fifth samples. However, we still cannot ascertain why these samples are different. We can see the most information about this alteration in the data when we compare the left and right parallel coordinate plots, because we can now see consistent the replicate values are for each of the 50 observations. We notice that certain observations (the pinks and oranges) are inconsistent (crossing) between replicates in the left plot, while all observations are consistent (level) between replicates in the right plot.
 
+<kbd>
 [[https://github.com/lrutter/GSOC2017/blob/master/bmp1a2.png|alt=bmp]]
+</kbd>
 
 To address the short-comings of these popular plotting techniques, we focus on expanding upon three types of plots - the parallel coordinate plot, scatterplot matrices, and replicate line plots. There are popular tools to visualize parallel coordinate plots (such as the ggparcoord function in the GGally package) and scatterplot matrices (such as the scatmat()
 function of the GGally package). However, these functions are not adequate when working with large datasets.
