@@ -36,6 +36,7 @@ genomic data.
    
 3. Write documentations and vignettes.
 
+4. Headless browser tests using [[https://github.com/tdhock/RSelenium][RSelenium]] (we use this in [[https://github.com/tdhock/animint/blob/master/tests/testthat.R][animint]]) or seleniumPipes. Both are for headless browser testing, but RSelenium is more stable.
 
 ** Expected impact
 
