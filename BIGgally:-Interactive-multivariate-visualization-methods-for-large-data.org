@@ -43,7 +43,7 @@ While replicate line plots are useful for small datasets, their effectiveness is
 
 ** Expected impact
 
-This package will be useful for the R community because it would fill a current dearth of available data visualization tools that can effectively be used as part of the analysis of large multivariate datasets.
+This package will be useful for the R community because it would fill a current lack of available data visualization tools that can be used to effectively analyze large multivariate datasets.
 
 ** Mentors
 
@@ -51,30 +51,8 @@ Dr. Dianne Cook
 
 ** Tests
 
-*Easy:* Download the three-replicate iron soybean dataset
-
-*Medium:* Run the following current functions on that downloaded dataset:
-
-- function1.R: Create a hexbin scatterplot matrix that links to a parallel coordinate plot.
-
-*Question:* What is the ID of the observations in the streak?
-
-- function2.R:* Create a scatterplot matrix with an x=y cutoff of 0.5 that links to a parallel coordinate plot.
-
-*Question:* How many and which observation IDs pass this threshold of showing a large value for sample X and small value for sample Y?
-
-- function3.R: Create a line replicate plot.
-
-*Question:* What IDs are of the most interest (large difference across treatment groups, small difference across replicates)?
-
-*Hard:* List current deficiencies in the interactive plots above and possible ways to improve them
-
-
-/Several tests that potential students can do to demonstrate their capabilities for this particular project. Please modify the suggestions below to make them specific for your project./
-/- Easy: something that any useR should be able to do, e.g. download some existing package listed in the Related Work, and run it on some example data./
-/- Medium: something a bit more complicated. You can encourage students to write a script or some functions that show their R coding abilities./
-/- Hard: Can the student write a package with Rd files, tests, and vigettes? If your package interfaces with non-R code, can the student write in that other language?/
+NA
 
 ** Solutions of tests
 
-/Students, please post a link to your test results here./
+NA
