@@ -18,9 +18,7 @@ We can see the most information about the alteration in the data when we compare
 
 ** Details of your coding project
 
-To address the short-comings of these popular plotting techniques, we are focusing on expanding upon three types of plots - the parallel coordinate plot, scatterplot matrices, and replicate line plots. There are already popular tools to visualize parallel coordinate plots and scatterplot matrices (such as, respectively, the ggparcoord() and scatmat() functions in the [[GGally|https://cran.r-project.org/web/packages/GGally/index.html]] package). However, these functions are only adequate when working with small datasets; they cannot be used with large datasets due to overplotting and time constraints.
-
-Our goal is to improve upon and tailor these three types of plots to be useful for large multivariate data.
+*Project Goals*: To address the short-comings of these popular plotting techniques, we are focusing on expanding upon three types of plots - the parallel coordinate plot, scatterplot matrices, and replicate line plots. There are already popular tools to visualize parallel coordinate plots and scatterplot matrices (such as, respectively, the ggparcoord() and scatmat() functions in the [[GGally|https://cran.r-project.org/web/packages/GGally/index.html]] package). However, these functions are only adequate when working with small datasets; they cannot be used with large datasets due to overplotting and time constraints. As a result, our goal is to improve upon and tailor these three types of plots to be useful for large multivariate data.
 
 *1) Parallel coordinate plots*: Parallel coordinate plots are an essential visual tool when checking the initial normalization process of multivariate data. If the normalization is adequate, then the connections between replications should be flat, and we should only see crossings between treatment groups. For instance, in the image below, we examined parallel coordinate plots for 16 different subsets of observations from an RNA-sequencing dataset containing two treatment groups with three replicates. We can immediately see from the parallel coordinate plots that data subsets 5 and 6 would be of interest (having small difference between replicates and large difference between treatments).
 
@@ -40,6 +38,9 @@ While scatterplot matrices are useful for small datasets, their effectiveness is
 
 While replicate line plots are useful for small datasets, their effectiveness is limited for large datasets due to time and space constraints. As a result, our goal is to develop a new approach that both quickly and meaningfully displays the key pieces of information for large multivariate data with replicate line plots.
 
+*Project Progress*:
+
+We have been using [[plotly|https://plot.ly/r/]] to incorporate interactivity between so that users can quickly identify observations of interest. Likewise, we have been using [[Shiny|https://shiny.rstudio.com/]] to incorporate interactivity between plots so that users can quickly determine additional information on observations of interest from multiple plots. We have also been exploring [[hexagonal binning |https://cran.r-project.org/web/packages/hexbin/index.html]] to mitigate issues with speed and space.
 
 ** Expected impact
 
