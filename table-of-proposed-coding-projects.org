@@ -11,7 +11,7 @@ Students, please look for a project that interests you in the table below. Befor
 |             | [[Multi-task learning]]                                           |         | Need mentors and student |                                       | C++                |
 |             | [[Caffe deep neural networks]]                                    |         | need mentors and student |                                       | C++                |
 |             | [[Sparse matrix automatic conversion in RcppArmadillo]]           |         | need students            | Qiang Kou                             | C++                |
-|             | [[BIGgally: Interactive multivariate visualization methods for large data]] |         |  Have student                        | Dianne Cook                           | R, Shiny           |
+|             | [[bigPint: Big multivariate data plotted interactively]] |         |  Have student                        | Dianne Cook                           | R, Shiny           |
 |             | [[Constrained Hierarchical Agglomerative Clustering]]             |         | need students            | N Villa-Vialaneix, P Neuvial          | C++                |
 |             | [[Interactive Genome Browser in R]]                               |         | have student             | Toby Dylan Hocking, Miguel Pignatelli | Javascript         |
 |             | [[sugrrants: Visual methods for big temporal data]]               |         |   Have student                       | Dianne Cook, Rob Hyndman                          | R, plotly, ts, hts |
