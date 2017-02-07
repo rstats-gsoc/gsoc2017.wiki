@@ -34,7 +34,9 @@ While parallel coordinate plots are useful for small datasets, their effectivene
 
 While scatterplot matrices are useful for small datasets, their effectiveness is severely limited for large datasets. With one dot being drawn for each pairwise combination of samples for each observation, the resulting plots take too long to build and have too many overlapping dots to effectively view patterns of interest. As a result, our goal is to develop a new approach that both quickly and meaningfully displays the key pieces of information for large multivariate data with scatterplot matrices.
 
-*3) Replicate line plots*: We aim to build upon a new type of plot for gene expression analysis called the replicate line plot, which was developed fairly recently (Cook et al. 2007). This plot can be used to visually mine for observations of interest that have small variability between replicates but large variability across treatments. While this plot has been developed and shown to be useful for two replicates, we would wish to expand upon this so that it can be used for more than two replicates.
+*3) Replicate line plots*: In contrast to scatterplot matrices, replicate line plots allow users to view replication and treatment differences simultaneously for given observations. For a given observation, the point of two treatment values for one replicate are connected by a line to the point of two treatment values for another replicate. The lines of interest would be those that are small in length (consistency between replicate values) and deviate from the x=y line (large difference in treatment values). While this plot has been developed and shown to be useful for two replicates, we would wish to expand upon this so that it can be used for more than two replicates. For instance, in the image below, 
+
+[[https://github.com/lrutter/GSOC2017/blob/master/porcupine.png|alt=porcupine]]
 
 ** Expected impact
 
