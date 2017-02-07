@@ -57,6 +57,7 @@ This package will be useful for the R community because it would fill a current 
 ** Mentors
 
 Dr. Dianne Cook
+
 Roxane Legaie
 
 ** Tests
