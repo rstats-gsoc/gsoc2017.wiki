@@ -21,7 +21,7 @@ between R matrix and Armadillo matrix library.
 
 # Mentors
 
-[Qiang Kou](https://github.com/thirdwing) ([@](mailto:qkou {at} umail {dot} iu {dot} edu)) and other Rcpp team members
+[Qiang Kou](https://github.com/thirdwing) ([@](mailto:qkou {at} qkou {dot} info)) and other Rcpp team members
 
 # Tests
 
