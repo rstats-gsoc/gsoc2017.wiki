@@ -32,7 +32,7 @@ Commercial software like RapidMiner and Knime use similar approaches in their gr
 
 - Define a clean API for this (partially already exists and mentors will help a lot with this, but you need to make it better). 
 
-We do have a current internal branch which consists of a rough API idea for this in BRANCH. This can be used as a starting point. The tasks to be finished are:
+We do have a current internal branch which consists of a rough API idea for this in [BRANCH](https://github.com/mlr-org/mlr/tree/tasktransform). (Files are TaskTransform.R and test_tt.R). This can be used as a starting point. The tasks to be finished are:
 
 - Implement abstract base class TaskTransform (TT).
 - Make TTs “joinable”, so they form a pipeline (for training and prediction).
