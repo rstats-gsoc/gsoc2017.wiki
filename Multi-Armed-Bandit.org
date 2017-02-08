@@ -1,0 +1,26 @@
+** Background
+Multi-armed bandit problem is an important optimization game that requires an exploration-exploitation tradeoff to achieve optimal total reward. It has applications in areas of personalized web services, clinical trials research etc. 
+
+
+** Related work
+
+Bandit package in R is the only package which implements algorithms of Multi-armed bandit problems from a Bayesian perspective. The standard algorithms for Multi-armed bandit have been coded in other languages like python, Julia, Ruby [[https://github.com/johnmyleswhite/BanditsBook]].
+
+** Details of your coding project
+
+We want to build an R package which implements the multi-armed bandit algorithms like epsilon-greedy,  Softmax, UCB1, UCB2, Hedge, Exp3 which have been coded in python. We would also like to implement these in both the cases: Multi armed bandits with covariates and without covariates. This will be using a non-Bayesian approach.
+
+** Expected impact
+This will help the R community to use the multi-armed Bandit algorithms directly and will give them an option to choose an algorithm that suits their data. 
+
+** Mentors
+Dr. Wei Qian 
+Dr. Nathaniel E Helwig 
+
+** Tests
+NA
+
+** Solutions of tests
+
+NA
+
