@@ -17,7 +17,7 @@ This will help the R community to use the multi-armed Bandit algorithms directly
 Dr. Wei Qian 
 
 
-Dr. Nathaniel E Helwig 
+Dr. Nathaniel E. Helwig 
 
 ** Tests
 NA
