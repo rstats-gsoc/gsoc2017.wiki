@@ -56,6 +56,8 @@ Required: Good knowledge of machine learning, R package development and R in gen
 
 Go to the mlr tracker, communicate in the tracker that you want to solve an issue. Show us your skills by creating a good pull request.
 
+Then create a doc and write down a few ideas how you would approach the project and / or extend the linked branch.
+
 # Solutions of tests
 
 Students, please post a link to your test results here.
