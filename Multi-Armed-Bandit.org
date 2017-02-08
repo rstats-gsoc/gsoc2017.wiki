@@ -4,7 +4,7 @@ Multi-armed bandit problem is an important optimization game that requires an ex
 
 ** Related work
 
-A package called [[https://cran.r-project.org/web/packages/bandit/index.html][Bandit]] in R is the only package which implements algorithms of Multi-armed bandit problems from a Bayesian perspective. The standard algorithms for Multi-armed bandit have been coded in other languages like python, Julia, Ruby [[https://github.com/johnmyleswhite/BanditsBook]].
+A package called [[https://cran.r-project.org/web/packages/bandit/index.html][Bandit]] in R is the only package which implements algorithms of Multi-armed bandit problems and that too from a Bayesian perspective [[http://www.economics.uci.edu/~ivan/asmb.874.pdf][Bayesian]]. The standard algorithms for Multi-armed bandit have been coded in other languages like python, Julia, Ruby [[https://github.com/johnmyleswhite/BanditsBook]].
 
 ** Details of your coding project
 
