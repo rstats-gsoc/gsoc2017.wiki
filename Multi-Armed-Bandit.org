@@ -1,10 +1,10 @@
 ** Background
-Multi-armed bandit problem is an important optimization game that requires an exploration-exploitation tradeoff to achieve optimal total reward. It has applications in areas of personalized web services, clinical trials research etc. 
+Multi-Armed Bandit problem is an important optimization game that requires an exploration-exploitation tradeoff to achieve optimal total reward. It has applications in areas of personalized web services, clinical trials research etc. 
 
 
 ** Related work
 
-A package called [[https://cran.r-project.org/web/packages/bandit/index.html][Bandit]] in R is the only package which implements algorithms of Multi-armed bandit problems and that too from a [[http://www.economics.uci.edu/~ivan/asmb.874.pdf][Bayesian]] perspective . The standard algorithms for Multi-armed bandit have been coded in other languages like python, Julia, Ruby [[https://github.com/johnmyleswhite/BanditsBook]].
+A package called [[https://cran.r-project.org/web/packages/bandit/index.html][Bandit]] in R is the only package which implements algorithms of Multi-Armed Bandit problems and that too from a [[http://www.economics.uci.edu/~ivan/asmb.874.pdf][Bayesian]] perspective . The standard algorithms for Multi-Armed Bandit have been coded in other languages like python, Julia, Ruby [[https://github.com/johnmyleswhite/BanditsBook]].
 
 ** Details of your coding project
 
