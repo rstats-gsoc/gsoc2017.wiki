@@ -14,10 +14,10 @@ We want to build an R package which implements the multi-armed bandit algorithms
 This will help the R community to use the multi-armed Bandit algorithms directly and will give them an option to choose an algorithm that suits their data. 
 
 ** Mentors
-[[https://people.rit.edu/wxqsma/]][[Dr. Wei Qian]] is an Assistant Professor in the School of Mathematical Sciences at Rochester Institute of Technology. He has worked in the area of Multi-armed Bandit problems, has some R packages and is a member of R GSoC google group.
+[[https://people.rit.edu/wxqsma/]][[Dr. Wei Qian]] is an Assistant Professor in the School of Mathematical Sciences at Rochester Institute of Technology. He has worked in the area of Multi-armed Bandit problems and has some papers who's algorithms we are interested in coding. He also has some R packages and is a member of R GSoC google group.
 
 
-[[http://users.stat.umn.edu/~helwig/]][[Dr. Nathaniel E. Helwig]] is an Assistant Professor at Department of Psychology and School of Statistics, University of Minnesota. He has developed a couple of R packages and is a member of the GSoC google group.
+[[http://users.stat.umn.edu/~helwig/]][[Dr. Nathaniel E. Helwig]] is an Assistant Professor at Department of Psychology and School of Statistics, University of Minnesota. He has developed a couple of R packages and is a GSoC google group member. He works in nonparametric framework for statistical analysis which is also how estimation is done in Multi-armed Bandit algorithms that we are interested in. 
 
 *where are these mentors from?* what connection do they have to the R community, this problem, R GSoC, other R packages?*
 
@@ -31,6 +31,8 @@ Here are some references for the algorithms I hope to implement:
 
 
 - What are the references for the algorithm you hope to implement? 
+Successive Elimination(SE) and Adaptive Binned Successive Elimination(ABSE) policy as suggested in ``Perchet, Vianney, and Philippe Rigollet. The multi-armed bandit problem with covariates", The Annals of Statistics 41.2 (2013): 693-721.
+
 
 
 
