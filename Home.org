@@ -43,6 +43,7 @@ Selected events from the [[https://developers.google.com/open-source/gsoc/timeli
 2017 is the third GSOC for which will use GitHub to organize the R project participation in GSOC. 
 [[https://github.com/rstats-gsoc/gsoc2016/wiki/Home][Organization info for previous years can be found on the RGSOC2016 wiki]].
 
+Below is some LaTeX beamer code that may be useful for explaining R-GSOC.
 #+BEGIN_SRC LaTeX
 \section{Google Summer of Code}
 
