@@ -19,6 +19,7 @@ Students, please look for a project that interests you in the table below. Befor
 |             | [[Operator Based Machine Learning Pipeline Construction]]               |         |   Need students                       | Bernd Bischl, Lars Kotthoff                       | R |
 |             | [[Integrating biodiversity data curation functionality]]               |         |   Need students                       | Vijay Barve, Yohay Carmel, Tomer Gueta            | R |
 |  | [[Multi-Armed-Bandit]]                          |         | found student            | Wei Qian, Nathaniel Helwig                  | R, C++        |
+|  | [[Management and comparison of MCMC runs from multiple packages]]                          |         | Need students            | Perry de Valpine, Daniel Turek                  | html, possibly shiny        |
 
 Students, if you have an idea for an R package coding project that is
 not listed above, please [[https://groups.google.com/forum/#!forum/gsoc-r][try to find mentors by posting a description
