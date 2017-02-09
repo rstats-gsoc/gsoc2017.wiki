@@ -19,6 +19,8 @@ Dr. Wei Qian
 
 Dr. Nathaniel E. Helwig 
 
+*where are these mentors from?* what connection do they have to the R community, this problem, R GSoC, other R packages?*
+
 ** Tests
 NA
 
