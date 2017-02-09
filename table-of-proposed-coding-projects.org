@@ -17,6 +17,7 @@ Students, please look for a project that interests you in the table below. Befor
 |             | [[sugrrants: Visual methods for big temporal data]]               |         |   Have student                       | Dianne Cook, Rob Hyndman                          | R, plotly, ts, hts |
 |             | [[Space time data over complex domains]]               |         |   Need students                       | Laura Sangalli, Luca Formaggia                       | R, C++ |
 |             | [[Operator Based Machine Learning Pipeline Construction]]               |         |   Need students                       | Bernd Bischl, Lars Kotthoff                       | R |
+|             | [[Integrating biodiversity data curation functionality]]               |         |   Need students                       | Vijay Barve, Yohay Carmel, Tomer Gueta            | R |
 
 
 Students, if you have an idea for an R package coding project that is
