@@ -1,4 +1,4 @@
- ** Background
+** Background
 
 Explain the motivation for your coding project. What problem would it
 solve?
