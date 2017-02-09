@@ -31,8 +31,7 @@ Here are some references for the algorithms I hope to implement:
 
 
 - What are the references for the algorithm you hope to implement? 
-Successive Elimination(SE) and Adaptive Binned Successive Elimination(ABSE) policy as suggested in ``Perchet, Vianney, and Philippe Rigollet. The multi-armed bandit problem with covariates", The Annals of Statistics 41.2 (2013): 693-721.
-
+Successive Elimination(SE) and Adaptive Binned Successive Elimination(ABSE) policy as suggested in [[http://projecteuclid.org/euclid.aos/1366980562][``Perchet, Vianney, and Philippe Rigollet. The multi-armed bandit problem with covariates"]]
 
 
 
