@@ -20,6 +20,7 @@ Students, please look for a project that interests you in the table below. Befor
 |             | [[Integrating biodiversity data curation functionality]]               |         |   Need students                       | Vijay Barve, Yohay Carmel, Tomer Gueta            | R |
 |  | [[Multi-Armed-Bandit]]                          |         | found student            | Wei Qian, Nathaniel Helwig                  | R, C++        |
 |  | [[Management and comparison of MCMC runs from multiple packages]]                          |         | Need students            | Perry de Valpine, Daniel Turek                  | html, possibly shiny        |
+|  | [[Graphical Models for Mixed Multi Modal Data]] | | Need student | [[http://www.stat.rice.edu/~gallen][Genevera Allen]], [[https://github.com/zhandong][Zhandong Liu]], [[https://github.com/michaelweylandt][Michael Weylandt]] | C++
 
 Students, if you have an idea for an R package coding project that is
 not listed above, please [[https://groups.google.com/forum/#!forum/gsoc-r][try to find mentors by posting a description
