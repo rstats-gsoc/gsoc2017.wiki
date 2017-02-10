@@ -36,7 +36,7 @@ https://r.codes/ItemPreview/-KaLAwn-zqMgARFUnxpo
 
 ##### Mentors
 
-Samuel Schmidt, Ph.d. (has GSOC Mentor experience).
+Samuel Schmidt, Post-Doc. (has GSOC Mentor experience).
 
 
 
