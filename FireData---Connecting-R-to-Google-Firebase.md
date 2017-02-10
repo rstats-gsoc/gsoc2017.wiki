@@ -14,10 +14,10 @@ Google Firebase on the contrary is more sophisticated than simple PUT/POST reque
 
 With the experience of GSOC 2016 we will start with a larger team (other open source developers signaled they would help to improve their own DB experience) to get the FireData package CRAN ready before the September deadline.
 
-Now - April : Adding prove of concepts of the Firebase integration into Shiny and IoT applications. 
-April - June : Writing and implementing the various firebase connecting functions
-June - July : Adding the functions to the FireData package & writing Vignettes/Documentation
-July - August : Finishing FireData and getting it CRAN ready. 
+ - Now - April : Adding prove of concepts of the Firebase integration into Shiny and IoT applications. 
+ - April - June : Writing and implementing the various firebase connecting functions
+ - June - July : Adding the functions to the FireData package & writing Vignettes/Documentation
+ - July - August : Finishing FireData and getting it CRAN ready. 
 
 ##### Expected impact
 
@@ -28,9 +28,7 @@ The final product, the FireData package, will connect two great environments wit
 
 ##### Proof of concept: 
 
- - We have written a tutorial on Shiny & Firebase Logins 
-
-https://r.codes/ItemPreview/-KaLAwn-zqMgARFUnxpo
+ - We have written a tutorial on Shiny & Firebase Logins https://r.codes/ItemPreview/-KaLAwn-zqMgARFUnxpo
 
 (the R server side Firebase proof will be added soon)
 
