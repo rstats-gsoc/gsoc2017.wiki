@@ -31,7 +31,13 @@ Here are some references for the algorithms I hope to implement:
 
 
 - What are the references for the algorithm you hope to implement? 
-Successive Elimination(SE) and Adaptive Binned Successive Elimination(ABSE) policy as suggested in [[http://projecteuclid.org/euclid.aos/1366980562][``Perchet, Vianney, and Philippe Rigollet. The multi-armed bandit problem with covariates"]]
+Standard algorithms for multi-armed bandit as mentioned in books like [[https://www.amazon.com/Bandit-Algorithms-Website-Optimization-Developing/dp/1449341330][Bandits Algorithms for Website Optimization]] which have been coded in other languages [[https://github.com/johnmyleswhite/BanditsBook]] 
 
+Successive Elimination(SE) and Adaptive Binned Successive Elimination(ABSE) policy as suggested in [[http://projecteuclid.org/euclid.aos/1366980562][``Perchet, Vianney, and Philippe Rigollet. The multi-armed bandit problem with covariates,The Annals of Statistics} 41.2 (2013): 693-721"]]
+
+A multi-stage randomized allocation with arm elimination algorithm as proposed in [[http://projecteuclid.org/euclid.ejs/1455715962]["Wei Qian and Yuhong Yang (2016).Randomized allocation with arm elimination in a bandit problem with covariates, Electronic Journal of Statistics, Volume 10, 242-270"]]
+
+A consistent randomized allocation with nonparametric estimation policy as in
+[[http://projecteuclid.org/euclid.aos/1015362186]["Yuhong Yang and Dan Zhu (2002). Randomized allocation with nonparametric estimation for a multi-armed bandit problem with covariates, Annals of Statistics, vol. 30, pp. 100-121"]]
 
 
