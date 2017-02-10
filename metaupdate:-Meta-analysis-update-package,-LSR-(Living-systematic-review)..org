@@ -22,7 +22,7 @@ Most of the meta-analysis packages focused on model fitting and visualize the re
 - *Tidy data*: a couple of functions would be expected to facilitate the data structure after fitting a meta-analysis model with the most used R packages.  
 
 - *Visualization*: With the model information some interactive visualizations will be available using =ggplot2=, =plotly= and =shiny= packages. Interactive visualization is relevant in LSR because we want the user to explore the results from different updates and be able to check the information mousing over the plot.
-- *Report * Easy display to do an update report based on LSR proposed structure using  =kntr=.
+- *Report*: Easy display to do an update report based on LSR proposed structure using  =kntr=.
 
 The final user will get a web application using =shiny= with three modules or tabsets as a main result, 
 
@@ -31,8 +31,6 @@ The final user will get a web application using =shiny= with three modules or ta
 2)	Pairwise meta-analysis: In this second tabset the main results from a pairwise meta-analysis will be displayed. The user can interact in the application to self discover the main results, selecting the update results and treatments to explore. Model fit and interactive plots will be available.
 
 3)	Network meta-analysis: If network meta analysis is needed this third tabset will be available. The main results from a network meta-analysis will be displayed. The user can interact in the application to self discover the main results, selecting the update results to explore. Model fit and interactive plots will be available.
-
-
 
 
 ** Expected impact
