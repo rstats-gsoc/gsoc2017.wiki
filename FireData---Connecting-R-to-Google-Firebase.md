@@ -36,6 +36,8 @@ The final product, the FireData package, will connect two great environments wit
 
 Samuel Schmidt, Post-Doc. (has GSOC Mentor experience). | schmidt@glycosearch.com
 
+Lindolfo Pedraza, MA. | lindolfo.pedraza@gmail.com
+
 
 
 
