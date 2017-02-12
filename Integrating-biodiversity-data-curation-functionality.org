@@ -50,7 +50,7 @@ The proposed package will serve as the first crucial step for the development of
 Please contact Tomer Gueta and Vijay Barve after solving at least one of the tests below.
 
 + Easy: Install packages ‘rgbif’ and ‘rgeospatialquality’. Execute the ‘add_flags’ function on 500 records of the species ‘Perameles nasuta’ (follow this [[https://cran.r-project.org/web/packages/rgeospatialquality/vignettes/rgbif-synergy.html][vignette]]). Do the same but retrieve data from the [[http://www.gbif.org/][GBIF portal]].
-+ Medium: Write a function that retrieve GBIF occurrence data of all terrestrial  mammals in Australia and then sends all of them to the Geospatial Quality API.
++ Medium: Write a function that retrieves from GBIF 5000 georeferenced records of Australian mammals, and then sends all of them successfully to the Geospatial Quality API.
 + Medium: Write an Rd file and a vignette to the function you developed above. 
 + Hard: How would you build a package for the inexperienced R user? describe all the methods and tricks you know, or that can be to developed; please be creative.
 + Hard: Please read [[http://journals.plos.org/plosone/article?id=10.1371/journal.pone.0029715][this]] and [[http://rs.tdwg.org/dwc/terms/][this]], and suggest a feasible concept for managing DwC data in R.
