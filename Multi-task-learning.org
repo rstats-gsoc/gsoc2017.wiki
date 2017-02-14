@@ -17,7 +17,7 @@ The R community will for the first time be able to solve a variety of multi-task
 ** Mentors
 
 Ideally this project should have one mentor who is familiar with the original MALSAR code, and another who is an expert R package developer. If there are any interested students, please try to email the MALSAR authors, and ask if they can mentor. If they can, TD Hocking <toby.hocking@r-project.org> could be the R co-mentor.
-Sir JiayuZhou won't consider to mentor students for this project who are not from MSU. Kindly don't contact and ask him for the same. 
+Sir Jiayu Zhou won't consider to mentor students for this project who are not from MSU. Kindly don't contact and ask him for the same. 
 
 ** Tests
 
