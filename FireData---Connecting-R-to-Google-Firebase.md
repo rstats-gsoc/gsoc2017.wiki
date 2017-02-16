@@ -39,5 +39,9 @@ Samuel Schmidt, Post-Doc. (has GSOC Mentor experience). | schmidt@glycosearch.co
 Lindolfo Pedraza, MA. (Database and API specialist) | lindolfo.pedraza@gmail.com
 
 
+##### Student
+
+Robin Kohze, https://github.com/Kohze , Master student at the Radboud University. Project leader of https://R.Codes . 
+
 
 
