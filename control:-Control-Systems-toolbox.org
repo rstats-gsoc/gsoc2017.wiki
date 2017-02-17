@@ -20,22 +20,34 @@ safer and more efficient aircraft, cleaner automobile engines, and cleaner and m
 MATLAB, OCTAVE, PYTHON, SCILAB and several other scientific computing tools have toolboxes in the form of functions/methods
 that enable the analysis and simulation of control systems.
 
-This project aims at developing an R package that could be generally used for basic control systems studies.
+This project aims at developing an R package that could be generally used for basic control systems studies based
+on available packages from other scientific languages.
 
 
 
 
 ** Related work
 
-TBD
+There is currently no R package focused on the studies of control systems. However, there are several control system
+packages available in other computing languages which provide standard functionality.
+
 
 ** Details of your coding project
 
-TBD
+For the GSoC 2017 coding project, the following functionalities are listed for implementation:
+
+	- Conversion of state space models from continuous to discrete time (assuming a zero-order hold on the inputs and sample time T).
+	- The time response of the following system: x[n+1] = Ax[n] + Bu[n]. Function: ltitr(A,B,U,X0)
+	- the time response of the linear system descried by, 		.
+ 		x = Ax + Bu
+ 		y = Cx + Du
+	  Function: lsim(A,B,C,D,U,T,X0)
+	- Transfer function to state-space conversion. Function: tf2ss(num,den)
 
 ** Expected impact
 
-TBD
+Control systems is a very important field today with standard applications. This project would enable many thousands of
+engineers and scientists to use R for control systems analysis. Control engineering is usually applied to the fields of finance management, maths, electrical, electronic, mechatronic, mechanical, aerospace, process control engineering, etc
 
 ** Mentors
 
