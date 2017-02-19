@@ -4,7 +4,7 @@ R does not have a high level modeling language for designing neural networks.
 
 ** Related work
 
-[[keras][https://keras.io/]] is a python package for that.
+[[https://keras.io/][keras]] is a python package for that.
 
 ** Details of your coding project
 
