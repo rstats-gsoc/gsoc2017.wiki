@@ -66,6 +66,7 @@ geom_point(aes(xVar, yVar),
 An ideal student project also will implement several new features to
 Animint, and also write some tests and documentation (vignette, web
 page, [[http://kferris10.github.io/AnimintBlog/][blog]]). Some [[https://github.com/tdhock/animint/blob/master/NEWS][important items from the TODO list]]:
+- Upgrade to d3.js version 4, which makes data join easier. The new =merge= function allows combining the ENTER and UPDATE selections, which reduces duplication and can make animint.js code easier to understand, [[https://medium.com/@mbostock/what-makes-software-good-943557f8a488#.us4uzn75p][as explained in this article]].
 - htmlwidgets/crosstalk support -- [[https://github.com/ropensci/plotly/blob/cef67b6651c5d329d28cae26a9581e46ac97fbc6/tests/testthat/test-animate-highlight.R][see how Carson did this with plotly]].
 - New aesthetics that only make sense on the web/SVG (not in ggplot2),
   for example [[https://github.com/tdhock/animint/issues/32][an aesthetic for stroke-opacity and fill-opacity]].
