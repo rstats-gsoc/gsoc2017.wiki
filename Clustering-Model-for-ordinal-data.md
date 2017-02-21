@@ -1,7 +1,9 @@
-Background:
+Background
+
 Co-clustering model for ordinal data
 
-Scope:
+Scope
+
 a) Shiny Web Interface
 b) Optimise execution time by refactoring code using  RcppAmardillo package
 c) Create a user friendly R package.
