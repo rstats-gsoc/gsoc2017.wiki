@@ -68,3 +68,4 @@ Students, please post a link to your test results here.
 * [Test Solution 6] (https://github.com/br1anu/sparse_matrix_test)
 * [Test Solution 7] (https://github.com/irexyc/SpMat-test)
 * [Test Solution 8] (https://github.com/Pill-GZ/Sparse-matrix-conversion-test)
+* [Test Solution 9] (https://github.com/Tianyang-Yang/GSoC2017SparseMatrixConversion)
