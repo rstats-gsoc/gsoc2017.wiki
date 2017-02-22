@@ -42,4 +42,4 @@ Several tests that potential students can do to demonstrate their capabilities f
 
 Students, please post a link to your test results here.
  
-[[https://github.com/yasheel-vyas/Constrained-Hierarchical-Agglomerative-Clustering-GSOC][Test Solution1]]
+[[https://github.com/yasheel-vyas/HAC-Clustering-GSOC][Test Solution 1]]
