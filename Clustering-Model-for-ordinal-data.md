@@ -8,9 +8,9 @@ experiments on simulated data illustrate the efficiency of the inference strateg
 
 Scope
 
-a) Shiny Web Interface
-b) Optimise execution time by refactoring code using  RcppAmardillo package
-c) Create a user friendly R package.
+- Shiny Web Interface
+- Optimise execution time by refactoring code using  RcppAmardillo package
+- Create a user friendly R package.
 
 Mentors
 
