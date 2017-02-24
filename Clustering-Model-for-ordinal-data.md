@@ -14,9 +14,7 @@ c) Create a user friendly R package.
 
 Mentors
 
-[Julien Jacques](julien.jacques@univ-lyon2.fr)
-
-[Christophe Biernacki](christophe.biernacki@math.univ-lille1.fr)
+[Julien Jacques](julien.jacques@univ-lyon2.fr) and [Christophe Biernacki](christophe.biernacki@math.univ-lille1.fr)
 
 
 
