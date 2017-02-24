@@ -27,6 +27,8 @@ Students, please look for a project that interests you in the table below. Befor
 |  |  [[control: Control Systems toolbox]]  |      |   Need mentors    |       |  R  | 
 |  | [[keRas]] | | Need mentors and student  | |  | 
 |    [[https://github.com/krishnakalyan3][Krishna Kalyan]]    | [[Clustering Model for ordinal data]]        | |   Have student                       | [[http://eric.univ-lyon2.fr/~jjacques/][Julien Jacques]] & [[http://math.univ-lille1.fr/~biernack/][Christophe Biernacki]]                        | R, shiny, RcppArmadillo |
+|  Balázs Dukai | [[Interactive trajectory tool in rpostgisLT]] |         |  Have student                        | Mathieu Basille, David Bucklin            | SQL, Shiny, possibly python           |
+
 
 Students, if you have an idea for an R package coding project that is
 not listed above, please [[https://groups.google.com/forum/#!forum/gsoc-r][try to find mentors by posting a description
