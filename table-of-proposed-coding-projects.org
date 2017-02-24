@@ -26,7 +26,7 @@ Students, please look for a project that interests you in the table below. Befor
 |    [[https://github.com/kohze][Robin Kohze]]    | [[FireData---Connecting-R-to-Google-Firebase]]        |         |   Have Student                       | S. Schmidt & L. Pedraza                          | - |
 |  |  [[control: Control Systems toolbox]]  |      |   Need mentors    |       |  R  | 
 |  | [[keRas]] | | Need mentors and student  | | R | 
-|    [[https://github.com/krishnakalyan3][Krishna Kalyan]]    | [[Clustering Model for ordinal data]]        | |   Need mentors                       | Julien Jacques & Christophe Biernacki                        | R, shiny, RcppArmadillo |
+|    [[https://github.com/krishnakalyan3][Krishna Kalyan]]    | [[Clustering Model for ordinal data]]        | |   Have student                       | Julien Jacques & Christophe Biernacki                        | R, shiny, RcppArmadillo |
 
 Students, if you have an idea for an R package coding project that is
 not listed above, please [[https://groups.google.com/forum/#!forum/gsoc-r][try to find mentors by posting a description
