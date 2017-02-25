@@ -16,7 +16,7 @@ Students, please look for a project that interests you in the table below. Befor
 |             | [[Interactive Genome Browser in R]]                               |         | have student             | Toby Dylan Hocking, Miguel Pignatelli | Javascript         |
 |             | [[sugrrants: Visual methods for big temporal data]]               |         |   Have student                       | Dianne Cook, Rob Hyndman                          | R, plotly, ts, hts |
 |             | [[Space time data over complex domains]]               |         |   Need students                       | Laura Sangalli, Luca Formaggia                       | R, C++ |
-|             | [[Operator Based Machine Learning Pipeline Construction]]               |         |   Need students                       | Bernd Bischl, Lars Kotthoff                       | R |
+|             | [[Operator Based Machine Learning Pipeline Construction]]               |         |   Need students                       | Bernd Bischl, Lars Kotthoff                       |  |
 |             | [[Integrating biodiversity data curation functionality]]               |         |   Need students                       | Tomer Gueta, Yohay Carmel, [[https://github.com/vijaybarve][Vijay Barve]]           |  |
 |             | [[Biodiversity data cleaning]]               |         |   Need students                       | [[https://github.com/vijaybarve][Vijay Barve]], Yohay Carmel, Tomer Gueta            |  |
 |  | [[Multi-Armed-Bandit]]                          |         |Have student            | Wei Qian, Nathaniel Helwig                  | R, C++        |
