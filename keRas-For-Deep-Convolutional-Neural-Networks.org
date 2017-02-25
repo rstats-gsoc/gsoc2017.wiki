@@ -7,15 +7,20 @@ R does not have a high level modeling language for designing neural networks. Ke
 - [[https://keras.io/][keras]] is a python package for that.
 - [[https://www.tensorflow.org/][TensorFlow]] also is a good candidate - TF 1.0 has Keras as well as Layers that abstract neural networks. TF 1.0 also has C++ interfaces
 - Last year we had proposed a package [[https://raw.githubusercontent.com/wiki/rstats-gsoc/gsoc2016/DeepLearnR-tensorFlow-Object-system-for-R.md][DeepLearnR]]. DeepLearnR uses skflow over an older version of Tensorflow. Now Keras has matured to be the abstraction layer for Tensorflow. And Keras supports Theano, so keRas is a good package for R
+- [[https://rstudio.github.io/tensorflow/][R Studio for Tensorflow]] has done a good job wrapping the python Tensorflow API. We could follow their ideas and do the same for Keras
 
 ** Details of your coding project
 
 Could we port keras in the 3-month deadline?
 What functions? What do they do? Docs? Tests? Vignettes?
 
+*** Suggestions:
+1. Start with a limited well chosen abstractions say Convolutional Networks and LSTM. Make sure we can do a good job implementing them and testing with datasets like the MNIST, Pascal VOC.
+2. Extend to domains - financial, object detection et al
+
 ** Expected impact
 
-Interfaces to scalable deep learning frameworks is an essential capability to the R community. The bigger idea for the keRas package is to create a complete "wrapper" for AI/DeepLearning probably starting with rPython eventually with rcpp as the c++ layer gets more richer interfaces
+Interfaces to scalable deep learning frameworks, that work on CPUs as well as CPUs, is an essential capability to the R community. The bigger idea for the keRas package is to create a complete "wrapper" for AI/DeepLearning, probably starting with rPython eventually with rcpp as the c++ layer gets more richer interfaces.
 
 ** Mentors
 
