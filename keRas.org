@@ -25,7 +25,7 @@ Each project needs 2 mentors. One should be an expert R programmer with previous
 
 ** Tests
 
-### Easy
+*** Easy
 1. Install any Keras and Tensorflow and run a few examples. 
    * What are the results ?
    * What difficulties, if any, did you face installing the package ?
@@ -33,14 +33,14 @@ Each project needs 2 mentors. One should be an expert R programmer with previous
    * You might have to tweak the learning rate and the epochs/steps
    * If you tweak the hyperparameters, show the results of the numbers you tried
 
-### Medium
+*** Medium
 1. Write an R function that creates a machine learning model and returns the results
    * You can choose your favorite model and a dataset
    * The function should have hyperparameters (appropriate to your model) that can be tweaked
 2. Write a model in python using TensorFlow or Keras
    * On your own, don't use the examples already on the net or part of tutorials
 
-### Hard
+*** Hard
 1. Develop a small R package (say a new sumx function that adds two numbers and returns the result in a hex string)
 2. Add all the required elements to pass R CMD check --as-cran <your package>
 
