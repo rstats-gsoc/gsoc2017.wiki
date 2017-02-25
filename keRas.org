@@ -4,9 +4,9 @@ R does not have a high level modeling language for designing neural networks. Ke
 
 ** Related work
 
-* [[https://keras.io/][keras]] is a python package for that.
-* [[][TensorFlow] also is a good cnadidate - TF 1.0 has Keras as well as Layers that abstract neuran networks
-* Last year we had proposed a package [[https://raw.githubusercontent.com/wiki/rstats-gsoc/gsoc2016/DeepLearnR-tensorFlow-Object-system-for-R.md][DeepLearnR]
+- [[https://keras.io/][keras]] is a python package for that.
+- [[][TensorFlow] also is a good cnadidate - TF 1.0 has Keras as well as Layers that abstract neuran networks
+- Last year we had proposed a package [[https://raw.githubusercontent.com/wiki/rstats-gsoc/gsoc2016/DeepLearnR-tensorFlow-Object-system-for-R.md][DeepLearnR]
 
 ** Details of your coding project
 
