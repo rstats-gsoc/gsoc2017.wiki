@@ -5,8 +5,8 @@ R does not have a high level modeling language for designing neural networks. Ke
 ** Related work
 
 - [[https://keras.io/][keras]] is a python package for that.
-- [[https://www.tensorflow.org/][TensorFlow]] also is a good cnadidate - TF 1.0 has Keras as well as Layers that abstract neuran networks. TF 1.0 also has C++ interfaces
-- Last year we had proposed a package [[https://raw.githubusercontent.com/wiki/rstats-gsoc/gsoc2016/DeepLearnR-tensorFlow-Object-system-for-R.md][DeepLearnR]]
+- [[https://www.tensorflow.org/][TensorFlow]] also is a good candidate - TF 1.0 has Keras as well as Layers that abstract neuran networks. TF 1.0 also has C++ interfaces
+- Last year we had proposed a package [[https://raw.githubusercontent.com/wiki/rstats-gsoc/gsoc2016/DeepLearnR-tensorFlow-Object-system-for-R.md][DeepLearnR]]. DeepLearnR uses skflow over an older version of Tensorflow. Now Keras has matured to be the abstraction layer for Tensorflow. And Keras supports Theano, so keRas is a good package for R
 
 ** Details of your coding project
 
@@ -15,22 +15,33 @@ What functions? What do they do? Docs? Tests? Vignettes?
 
 ** Expected impact
 
-As we all know AI and DeepLearning are 
+Interfaces to scalable deep learning frameworks is an essential capability to the R community. The bigger idea for the keRas package is to create a complete "wrapper" for AI/DeepLearning probably starting with rPython eventually with rcpp as the c++ layer gets more richer interfaces
 
 ** Mentors
 
+Krishna Sankar ([@](mailto:ksankar42 {at} gmail {dot} com))
 Each project needs 2 mentors. One should be an expert R programmer with previous package development experience, and the other can be a domain expert in some other field or application area (optimization, bioinformatics, machine learning, data viz, etc). Ideally one of the two mentors should have previous experience with GSOC (either as a student or mentor).
 
 ** Tests
 
+### Easy
+1. Install any Keras and Tensorflow and run a few examples. 
+   * What are the results ?
+   * What difficulties, if any, did you face installing the package ?
+2. Change the data in the examples and show the results
+   * You might have to tweak the learning rate and the epochs/steps
+   * If you tweak the hyperparameters, show the results of the numbers you tried
 
+### Medium
+1. Write an R function that creates a machine learning model and returns the results
+   * You can choose your favorite model and a dataset
+   * The function should have hyperparameters (appropriate to your model) that can be tweaked
+2. Write a model in python using TensorFlow or Keras
+   * On your own, don't use the examples already on the net or part of tutorials
 
-Several tests that potential students can do to demonstrate their capabilities for this particular project.
-Ask some hard questions that will give you insight about how the students write code to solve problems. You'll see that the harder the questions that you ask, the easier it will be for you to choose between the students that apply for your project!
- Please modify the suggestions below to make them specific for your project.
-- Easy: something that any useR should be able to do, e.g. download some existing package listed in the Related Work, and run it on some example data.
-- Medium: something a bit more complicated. You can encourage students to write a script or some functions that show their R coding abilities.
-- Hard: Can the student write a package with Rd files, tests, and vigettes? If your package interfaces with non-R code, can the student write in that other language?
+### Hard
+1. Develop a small R package (say a new sumx function that adds two numbers and returns the result in a hex string)
+2. Add all the required elements to pass R CMD check --as-cran <your package>
 
 ** Solutions of tests
 
