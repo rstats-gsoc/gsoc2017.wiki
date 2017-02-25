@@ -25,7 +25,7 @@ Students, please look for a project that interests you in the table below. Befor
 |             | [[metaupdate: Meta analysis update package, LSR (Living systematic review).]]               |         |   Have student                       | Heike Hofmann, Annette O'Connor                          | R, plotly, shiny |
 |    [[https://github.com/kohze][Robin Kohze]]    | [[FireData---Connecting-R-to-Google-Firebase]]        |         |   Have Student                       | S. Schmidt & L. Pedraza                          | - |
 |  |  [[control: Control Systems toolbox]]  |      |   Need mentors    |       |  R  | 
-|  | [[keRas]] for AI/Deep Neural Networks| | Need mentors and student  |Krishna Sankar | C++,python | 
+|  | [[keRas For Deep Convolutional Neural Networks]] for AI/Deep Neural Networks| | Need mentors and student  |Krishna Sankar | C++,python | 
 |    [[https://github.com/krishnakalyan3][Krishna Kalyan]]    | [[Clustering Model for ordinal data]]        | |   Have student                       | [[http://eric.univ-lyon2.fr/~jjacques/][Julien Jacques]] & [[http://math.univ-lille1.fr/~biernack/][Christophe Biernacki]]                        | R, shiny, RcppArmadillo |
 |  Balázs Dukai | [[Interactive trajectory tool in rpostgisLT]] |         |  Have student                        | Mathieu Basille, David Bucklin            | SQL, Shiny, possibly python           |
 
