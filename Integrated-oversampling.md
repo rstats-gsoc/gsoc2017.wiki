@@ -15,7 +15,7 @@ Hong Cao ; Xiao-Li Li ; David Yew-Kwong Woon ; See-Kiong Ng, "[Integrated Oversa
 
 # Expected impact
 
-This project complements existing efforts and potential new projects to make available Tensorflow in R. Tensorflow provides an implementation of LSTMs, a RNN method well suited to time series classification, and an integrated oversampling package will support the application of LSTms and other RNNs to real world problems plagued by class imbalance.
+This project complements existing efforts and potential new projects to make available Tensorflow in R. Tensorflow provides an implementation of LSTMs, a RNN method well suited to time series classification. An integrated oversampling package will support the application of LSTMs and other RNNs to real world problems plagued by class imbalance.
 
 # Mentors
 
