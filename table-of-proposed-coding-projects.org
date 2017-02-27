@@ -6,7 +6,7 @@ Students, please look for a project that interests you in the table below. Befor
 |-------------+---------------------------------------------------------------+---------+--------------------------+---------------------------------------+--------------------|
 |             | [[MENTORS: Copy this template!]]                                  |         |                          |                                       |                    |
 
-|             | [[https://github.com/rstats-gsoc/gsoc2017/wiki/Integrated-oversampling][Matthew Dixon]] | [[Integrated Oversampling for Sequence Classification (IOSC)]]                                       |         | Need mentors and student |                                       | C++                |
+| [[https://github.com/rstats-gsoc/gsoc2017/wiki/Integrated-oversampling][Matthew Dixon]] | [[Integrated Oversampling for Sequence Classification (IOSC)]]                                       |         | Need mentors and student |                                       | C++                |
 | [[https://github.com/faizan-khan-iit][Faizan Khan]] | [[Animated interactive plots (animint)]]                          |         | found student            | [[https://github.com/tdhock][TD Hocking]], [[https://github.com/cpsievert][C Sievert]]                 | JavaScript         |
 |             | [[Speed optimizations for iregnet]]                               |         | potential student        | [[https://github.com/tdhock][TD Hocking]], [[https://github.com/anujkhare][A Khare]]                   | C++                |
 |             | [[SPArse Modeling Sofware]]                                       |         | Need mentors and student |                                       | C++                |
