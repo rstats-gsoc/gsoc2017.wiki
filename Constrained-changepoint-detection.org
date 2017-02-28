@@ -46,7 +46,7 @@ Poisson loss function for the up-down constrained model (PeakSegFPOP). The
 goal of this project is to implement a solver for several loss and
 constraint functions.
 
-** Ideas for GSOC 2017 coding projects
+** Coding project: solver for various loss and constraint functions
 
 Implement a C++ function with R interface for solving changepoint
 problems with several kinds of loss and constraint functions. The main
