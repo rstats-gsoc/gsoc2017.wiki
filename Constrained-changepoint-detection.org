@@ -41,8 +41,8 @@ to a given penalty parameter (and it does not compute the models from
 | this project                | 1      | O(N log N)   | yes     | several     | several |
 
 The table above shows that previous work has implemented several loss
-functions for the unconstrained model (Segmentor3IsBack), and the
-Poisson loss function for the up-down constrained model (coseg). The
+functions for the unconstrained model (Segmentor), and the
+Poisson loss function for the up-down constrained model (PeakSegFPOP). The
 goal of this project is to implement a solver for several loss and
 constraint functions.
 
