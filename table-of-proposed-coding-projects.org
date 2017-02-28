@@ -30,6 +30,7 @@ Students, please look for a project that interests you in the table below. Befor
 | [[https://github.com/krishnakalyan3][Krishna Kalyan]] | [[Clustering Model for ordinal data]]                                         |         | Have student                   | [[http://eric.univ-lyon2.fr/~jjacques/][Julien Jacques]] & [[http://math.univ-lille1.fr/~biernack/][Christophe Biernacki]]          | R, shiny, RcppArmadillo     |
 | Balázs Dukai   | [[Interactive trajectory tool in rpostgisLT]]                                 |         | Have student                   | Mathieu Basille, David Bucklin                 | SQL, Shiny, possibly python |
 |                | [[Constrained changepoint detection]]                                |         | Need student                   | TD Hocking, G Rigaill                          | C++                         |
+| Xin Chen, 2016 GSoC student for this project   | [[Risk and Performance Standard Errors for Serially Correlated Returns]]                                 |         | Have student                   | R Douglas Martin, Aleksandr Aravkin, Daniel Hanson, Brian Peterson                 | C++/Rcpp |
 
 
 Students, if you have an idea for an R package coding project that is
