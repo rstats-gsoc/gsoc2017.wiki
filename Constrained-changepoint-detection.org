@@ -57,8 +57,8 @@ Optimal Partitioning,
 GFPOP(model, data.vec, weight.vec, penalty)
 #+END_SRC
 
-=data.vec= is a numeric vector $y_i$ of data to segment (with
-corresponding weights $w_i$ in =weight.vec=). The =penalty= is a
+=data.vec= is a numeric vector of data to segment (with
+corresponding weights in =weight.vec=). The =penalty= is a
 non-negative numeric scalar which is added to the cost for each
 changepoint. The =model= specifies the loss and constraint
 functions. The constraints can be described in terms of a finite
