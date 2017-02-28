@@ -166,7 +166,7 @@ below.
 
 ** Tests
 
-NOTE: students
+NOTE: this is a very difficult GSOC project, and so the ideal student really should do all tests below. If we can't find a student that can do all these tests, we should probably not fund this GSOC project.
 
 *Easy:* write two R functions =checkModel= and =plotModel= which input
 one of the models described above. =checkModel= should stop with an
