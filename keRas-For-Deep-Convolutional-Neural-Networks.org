@@ -20,7 +20,7 @@ What functions? What do they do? Docs? Tests? Vignettes?
 
 ** Expected impact
 
-Interfaces to scalable deep learning frameworks, that work on CPUs as well as CPUs, is an essential capability to the R community. The bigger idea for the keRas package is to create a complete "wrapper" for AI/DeepLearning, probably starting with rPython eventually with rcpp as the c++ layer gets more richer interfaces.
+Interfaces to scalable deep learning frameworks, that work on CPUs as well as GPUs, is an essential capability to the R community. The bigger idea for the keRas package is to create a complete "wrapper" for AI/DeepLearning, probably starting with rPython eventually with rcpp as the c++ layer gets more richer interfaces.
 
 ** Mentors
 
