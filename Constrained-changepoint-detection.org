@@ -178,9 +178,9 @@ positive examples (valid models should not cause errors) and negative
 examples (invalid models should cause errors). =plotModel= should draw
 a node-and-edge graph that describes the model states and changes.
 
-*Medium:* the Segmentor3IsBack package implements the unconstrained
-Poisson model for the segment neighborhood model (best models in
-1,...,K segments), but there is no implementation available for the
+*Medium:* the Segmentor3IsBack package implements the segment neighborhood model (best models in
+1,...,K segments) for the
+Poisson loss and no constraints, but there is no implementation available for the
 optimal partitioning model (best K-segment model for a single penalty
 parameter, without computing the models with 1,...,K-1 segments). The
 goal of this test is to modify the code in the =coseg= package, in
