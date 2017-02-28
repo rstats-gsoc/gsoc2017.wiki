@@ -33,3 +33,5 @@ R. Douglas Martin, Professor Emeritus, Departments of Applied Mathematics and St
 Aleksandr Aravkin, Assistant Professor of Applied Mathematics, University of Washington (theoretical guidance for development of GLM-EN code).
 
 Daniel Hanson, Teaching Associate, Applied Mathematics, University of Washington (extensive professional software development experience with C, C++, R, Rcpp)
+
+Brian Peterson, primary author of PerformanceAnalytics
