@@ -29,7 +29,7 @@ Students, please look for a project that interests you in the table below. Befor
 |                | [[keRas For Deep Convolutional Neural Networks]]                              |         | Need 1 more mentor and student | Krishna Sankar                                 | C++, python                 |
 | [[https://github.com/krishnakalyan3][Krishna Kalyan]] | [[Clustering Model for ordinal data]]                                         |         | Have student                   | [[http://eric.univ-lyon2.fr/~jjacques/][Julien Jacques]] & [[http://math.univ-lille1.fr/~biernack/][Christophe Biernacki]]          | R, shiny, RcppArmadillo     |
 | Balázs Dukai   | [[Interactive trajectory tool in rpostgisLT]]                                 |         | Have student                   | Mathieu Basille, David Bucklin                 | SQL, Shiny, possibly python |
-|                | [[Constrained-changepoint-detection]]                                |         | Need student                   | TD Hocking, G Rigaill                          | C++                         |
+|                | [[Constrained changepoint detection]]                                |         | Need student                   | TD Hocking, G Rigaill                          | C++                         |
 
 
 Students, if you have an idea for an R package coding project that is
