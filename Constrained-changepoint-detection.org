@@ -30,14 +30,14 @@ which computes the best single model with K segments that corresponds
 to a given penalty parameter (and it does not compute the models from
 1 to K-1 segments). Time complexity is for a sequence of N data.
 
-| package::function           | models | time         | optimal | constraints | loss    |
+| function           | models | time         | optimal | constraints | loss    |
 |-----------------------------+--------+--------------+---------+-------------+---------|
-| [[https://cran.r-project.org/package%3DSegmentor3IsBack][Segmentor3IsBack::Segmentor]] | K      | O(K N log N) | yes     | none        | several |
-| [[https://github.com/tdhock/PeakSegDP][PeakSegDP::cDPA]]             | K      | O(K N^2)     | no      | up-down     | Poisson |
-| [[https://github.com/tdhock/coseg][coseg::PeakSegPDPA]]          | K      | O(K N log N) | yes     | up-down     | Poisson |
+| [[https://cran.r-project.org/package%3DSegmentor3IsBack][Segmentor]] | K      | O(K N log N) | yes     | none        | several |
+| [[https://github.com/tdhock/PeakSegDP][cDPA]]             | K      | O(K N^2)     | no      | up-down     | Poisson |
+| [[https://github.com/tdhock/coseg][PeakSegPDPA]]          | K      | O(K N log N) | yes     | up-down     | Poisson |
 |-----------------------------+--------+--------------+---------+-------------+---------|
-| [[https://r-forge.r-project.org/R/?group_id%3D1851][fpop::Fpop]]                  | 1      | O(N log N)   | yes     | none        | Normal  |
-| [[https://github.com/tdhock/coseg][coseg::PeakSegFPOP]]          | 1      | O(N log N)   | yes     | up-down     | Poisson |
+| [[https://r-forge.r-project.org/R/?group_id%3D1851][Fpop]]                  | 1      | O(N log N)   | yes     | none        | Normal  |
+| [[https://github.com/tdhock/coseg][PeakSegFPOP]]          | 1      | O(N log N)   | yes     | up-down     | Poisson |
 | this project                | 1      | O(N log N)   | yes     | several     | several |
 
 The table above shows that previous work has implemented several loss
