@@ -233,7 +233,8 @@ functions, and that is the approach that will be recommended for this
 GSOC project). Check your work by writing a =testthat= unit test to
 make sure that the model returned by your function with penalty=0 is
 the same as the model returned by the =isoreg= function (PAVA
-algorithm).
+algorithm). Write another test that checks that the output model
+is the same as =Fpop= (when all changes are non-decreasing).
 
 ** Solutions of tests
 
