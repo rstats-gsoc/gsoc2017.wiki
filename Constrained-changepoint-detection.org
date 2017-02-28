@@ -166,6 +166,8 @@ below.
 
 ** Tests
 
+NOTE: students
+
 *Easy:* write two R functions =checkModel= and =plotModel= which input
 one of the models described above. =checkModel= should stop with an
 informative error if the model is invalid (e.g. if change/start/end
@@ -173,7 +175,8 @@ reference an undefined state, or if an unrecognized loss/constraint
 function is used). Write a package and use =testthat= to write some
 test cases that make sure =checkModel= is working correctly, both for
 positive examples (valid models should not cause errors) and negative
-examples (invalid models should cause errors).
+examples (invalid models should cause errors). =plotModel= should draw
+a node-and-edge graph that describes the model states and changes.
 
 *Medium:* the Segmentor3IsBack package implements the unconstrained
 Poisson model for the segment neighborhood model (best models in
