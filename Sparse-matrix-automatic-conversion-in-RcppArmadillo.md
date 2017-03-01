@@ -2,7 +2,7 @@
 
 The Matrix type is one of the most important data types in the R language. In the package `Matrix`, there
 are several sparse matrix types such as like `dgCMatrix`, `ngCMatrix`, `nsCMatrix` and `ntCMatrix`.
-When passing a sparse matrix from the R side to the C++ side, currently only `dgCMatrix` is support
+When passing a sparse matrix from the R side to the C++ side, currently only `dgCMatrix` is supported
 in RcppArmadillo package (see related issues [#17](https://github.com/RcppCore/RcppArmadillo/issues/17) and [#114](https://github.com/RcppCore/RcppArmadillo/issues/114) for more details).
 
 The purpose for this project is to develop automatic conversion in `RcppArmadillo` for more sparse matrix types.
