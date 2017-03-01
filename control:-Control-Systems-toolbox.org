@@ -21,7 +21,7 @@ MATLAB, OCTAVE, PYTHON, SCILAB and several other scientific computing tools have
 that enable the analysis and simulation of control systems.
 
 This project aims at developing an R package that could be generally used for basic control systems studies based
-on available packages from other scientific languages.
+on available packages from other scientific languages especially [[http://rlabplus.sourceforge.net][Rlabplus]]
 
 
 
@@ -42,7 +42,7 @@ For the GSoC 2017 coding project, the following functionalities are listed for i
  		x = Ax + Bu
  		y = Cx + Du
 	  Function: lsim(A,B,C,D,U,T,X0)
-	- Transfer function to state-space conversion. Function: tf2ss(num,den)
+	- Transfer function to/from state-space conversion. Function: tf2ss, ss2tf, tf2zp, zp2tf   
 
 ** Expected impact
 
