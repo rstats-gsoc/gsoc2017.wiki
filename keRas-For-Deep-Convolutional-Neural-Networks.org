@@ -52,3 +52,5 @@ Each project needs 2 mentors. One should be an expert R programmer with previous
 ** Solutions of tests
 
 Students, please post a link to your test results here.
+
+[1] https://github.com/abhinavchdhry/G-means-clustering
