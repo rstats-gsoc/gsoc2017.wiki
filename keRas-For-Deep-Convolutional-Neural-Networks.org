@@ -53,4 +53,4 @@ Each project needs 2 mentors. One should be an expert R programmer with previous
 
 Students, please post a link to your test results here.
 
-Abhinav Choudhury: [https://github.com/abhinavchdhry/G-means-clustering]
+Abhinav Choudhury: [[Code - Hard][https://github.com/abhinavchdhry/G-means-clustering]]
