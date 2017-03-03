@@ -57,5 +57,7 @@ Abhinav Choudhury: [[https://github.com/abhinavchdhry/G-means-clustering]]
 
 Abhinav Gupta: [[https://github.com/abhinavg267/test]]
 
-Wazeer Zulfikar: [[https://github.com/wazeerzulfikar/sumx]] - R package for sumx function, passes R CMD check
+Wazeer Zulfikar: [[https://github.com/wazeerzulfikar/sumx]] - R package for sumx function, passes R CMD check.
+
+Wazeer Zulfikar: [[https://github.com/wazeerzulfikar/traffic-signs-recognition]] - Multi Scale CNN for image recognition using Keras
                 
