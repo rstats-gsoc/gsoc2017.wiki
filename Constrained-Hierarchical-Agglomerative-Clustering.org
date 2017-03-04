@@ -45,3 +45,5 @@ Students, please post a link to your test results here.
 [[https://github.com/yasheel-vyas/HAC-Clustering-GSOC][Test Solution 1]]
 
 Parismita Das (<https://github.com/parismita/gsoc-2017>)
+
+Shubham Kumar (<https://github.com/shubhamkmr47/R-GSoC2017>)
