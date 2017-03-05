@@ -45,9 +45,9 @@ Sai Bhargav Yalamanchi, Giorgio A. Spedicato
 The student should ideally know R and C++, as well as be willing to learn Rcpp and write R packages (see Hadley Wichkam free online books). Knowledge of GitHub is also assumed. Knowledge of unit tesing (R package testthat) and oxygen (R package roxygen2) is also assumed. Regarding the academic background, he should have sound knowledge of inferential statistics and probability. When submitting the application the chose candidate should satisfactorily show:
 * Details of previous coding experiences and academic background explaining why the mentors should accept his application
 * A project idea along with details of the coding project (timeline, literature review, coding effort etc)
-Pass the following tests, after having forked the GitHub project site (https://github.com/spedygiorgio/markovchain), where the current development version of the project is hosted.
-* The functions _markovchainFit_ and _markovchainListFit_ attempt to fit Markov chain models to the provided data of state transitions. In practise it is possible that this data has missing entries. A scheme to handle missing data for both methods must be proposed and implemented. Each missing entry would be represented by the keyword NA in R.
-* Propose a relevant improvement to the package capabilities/functionalities that he would implement during the coding period.
+* Pass the following tests, after having forked the GitHub project site (https://github.com/spedygiorgio/markovchain), where the current development version of the project is hosted.
+(i) The functions _markovchainFit_ and _markovchainListFit_ attempt to fit Markov chain models to the provided data of state transitions. In practise it is possible that this data has missing entries. A scheme to handle missing data for both methods must be proposed and implemented. Each missing entry would be represented by the keyword NA in R.
+(ii) Propose a relevant improvement to the package capabilities/functionalities that he would implement during the coding period.
 
 # Solutions of tests
 
