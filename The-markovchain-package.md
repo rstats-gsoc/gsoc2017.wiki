@@ -1,16 +1,15 @@
-** Background
-# asdf
+# Background
 This project aims to extend the current functionality and capabilities of the R package ‘markovchain’ in order to provide statisticians a more functional tool to perform analysis of stochastic projects related to Markov chains (MCs). Optimisation (in terms of coding performance and algorithms) of existing package is also included in the project’s scope. 
 
 **Current Status**
 
 The package currently provides tools and functions for discrete time, continuous time, higher order and multivariate Markov chains. Various chain parameter estimation methods are available to construct Markov chain models on provided datasets. Several statistical tests can be performed on models to ascertain the Markov property, order, etc. Probabilistic analyses such as stationary distribution calculations, investigation of state properties, etc. can be performed. For more details see vignette.
 
-** Related work
+# Related work
 
 Other R packages providing functions and methods to handle discrete time Markov chains (DTMCs) are (to my knowledge): DTMCPack and clickstream. Affine statistical models for MCs are: msm and mstate (for survival analysis on multistate models), HMM and deepmixS4 for Hidden Markov Models and mcmc for Monte Carlo Markov Chains. By the way, markovchain R package is by far the most used R package to model DTMCs owing to its intuitive S4 structure, the availability of methods to perform probabilistic analysis (structural analysis of DTMCs) and statistical inference (estimation and simulations). The markovchain package is becoming increasingly popular in the R statistical community. An initial project on optimisation was funded during Google Summer of Code, 2015. The selected student rewrote a huge part of the code in Rcpp and improved greatly the existing statistical software.
 
-** Details of your coding project
+# Details of your coding project
 
 Broadly, the student will have tasks in the following categories 
 * Coding new functions
@@ -37,11 +36,11 @@ Some of the functionality that can be added to the package during the coding pha
 * Joint Distributions of the Numbers of Visits for Finite-State MCs - this function would return a joint pdf of the number of visits to the various states of the DTMC during the first N steps or before the Nth visit.
 Any new features proposed by the student.
 
-** Mentors
+# Mentors
 
 Sai Bhargav Yalamanchi, Giorgio A. Spedicato
 
-** Tests
+# Tests
 
 The student should ideally know R and C++, as well as be willing to learn Rcpp and write R packages (see Hadley Wichkam free online books). Knowledge of GitHub is also assumed. Knowledge of unit tesing (R package testthat) and oxygen (R package roxygen2) is also assumed. Regarding the academic background, he should have sound knowledge of inferential statistics and probability. When submitting the application the chose candidate should satisfactorily show:
 * Details of previous coding experiences and academic background explaining why the mentors should accept his application
@@ -50,6 +49,6 @@ Pass the following tests, after having forked the GitHub project site (https://g
 * The functions markovchainFit and markovchainListFit attempt to fit Markov chain models to the provided data of state transitions. In practise it is possible that this data has missing entries. A scheme to handle missing data for both methods must be proposed and implemented. Each missing entry would be represented by the keyword NA in R.
 * Propose a relevant improvement to the package capabilities/functionalities that he would implement during the coding period.
 
-** Solutions of tests
+# Solutions of tests
 
 The implementation can be pushed to the student’s fork and the modified package can be emailed to saibhargav.yalamanchi@gmail.com. The student proposal document may be mailed to the above mail address.
