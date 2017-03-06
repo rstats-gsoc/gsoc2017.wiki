@@ -3,7 +3,9 @@
 
 # Background
 
-Sequence classification, also known as time series classification, concerns the classification of a sequence of features. Unlike standard classification, the ordering of the feature observations matters. Such sequences are common in applications such as natural language processing, gene sequencing and algorithmic finance. When the labels are imbalanced, the conventional approach in non-sequence classification problems is to simply undersample the majority class or oversample the minority class. Techniques, such as SMOTE, go further and try to add more weight to samples close to the decision boundary. However, these techniques are not suited to time series classification. The purpose of this project will be to implement a R package for oversampling the minority class while preserving the covariance structure of the panel data. 
+Sequence classification problems are ubiquitous and arise when the data exhibits a spatial-temporal structure.  Examples include predicting traffic, earthquake prediction and even predicting the result from auctioning systems such as those in the financial markets.  Recurrent Neural networks, such as Long Short-Term Memory (LSTM) networks are well suited to these types of problems. Oftentimes, however, the sequence is strongly imbalanced and the challenge is how to sample the training set while preserving the temporal structure. Integrated sampling provides a solution to this problem.
+
+
 
 
 # Related work
@@ -12,10 +14,11 @@ Hong Cao ; Xiao-Li Li ; David Yew-Kwong Woon ; See-Kiong Ng, "[Integrated Oversa
 
 
 # Details of your coding project
+The goal of this project will be to implement, assess and refine the method of integrated sampling. The technique shall be demonstrated with LSTMs applied to various imbalanced time series data sets including, traffic prediction and high frequency trading.
+
 
 # Expected impact
-
-This project complements existing efforts and potential new projects to make available Tensorflow in R. Tensorflow provides an implementation of LSTMs, a RNN method well suited to time series classification. An integrated oversampling package will support the application of LSTMs and other RNNs to real world problems plagued by class imbalance.
+An integrated oversampling package will support the application of LSTMs and other RNNs to real world time series problems plagued by class imbalance.
 
 # Mentors
 
