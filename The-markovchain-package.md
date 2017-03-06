@@ -39,7 +39,7 @@ Any new features proposed by the student.
 
 # Mentors
 
-Sai Bhargav Yalamanchi, Giorgio A. Spedicato
+Sai Bhargav Yalamanchi (primary), Giorgio A. Spedicato (backup)
 
 # Tests
 
