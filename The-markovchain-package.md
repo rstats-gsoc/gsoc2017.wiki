@@ -48,9 +48,10 @@ When submitting the application the chosen candidate should well demostrate:
 * Details of previous coding experiences and academic background explaining why the mentors should accept his application
 * A project idea along with details of the coding project (timeline, literature review, coding effort etc)
 * Pass the following tests, after having forked the GitHub project site (https://github.com/spedygiorgio/markovchain), where the current development version of the project is hosted.
-(i) The functions _markovchainFit_ and _markovchainListFit_ attempt to fit Markov chain models to the provided data of state transitions. In practice, it is possible that this data has missing entries. A scheme to handle missing data for both methods must be proposed and implemented, as per [GitHub Issue](https://github.com/spedygiorgio/markovchain/issues/106). Each missing entry would be represented by the keyword NA in R.
-(ii) Propose a relevant improvement to the package capabilities/functionalities that he would implement during the coding period.
+(i) The functions _markovchainFit_ and _markovchainListFit_ attempt to fit Markov chain models to the provided data of state transitions. In practice, it is possible that this data has missing entries. A scheme to handle missing data for both methods must be proposed and implemented, as per [Issue 106](https://github.com/spedygiorgio/markovchain/issues/106). Each missing entry would be represented by the keyword NA in R. Suggest the solution by pull request. 
+(ii) Suggest (by pull request) a solution for the [Issue 115](https://github.com/spedygiorgio/markovchain/issues/115). 
+(iii) Propose a relevant improvement to the package capabilities/functionalities that he would implement during the coding period.
 
 # Solutions of tests
 
-The implementation can be pushed to the student’s fork and the modified package can be emailed to saibhargav.yalamanchi@gmail.com. The student proposal document may be mailed to the above mail address.
+The implementation can be pushed to the student’s fork and the modified package can be emailed to saibhargav.yalamanchi@gmail.com, in addition to proposed pull requests. The student proposal document may be mailed to the above mail address.
