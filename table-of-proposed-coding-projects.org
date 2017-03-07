@@ -32,6 +32,7 @@ Students, please look for a project that interests you in the table below. Befor
 |                | [[Constrained changepoint detection]]                                |         | Need student                   | TD Hocking, G Rigaill                          | C++                         |
 | Xin Chen, 2016 GSoC student for this project   | [[Risk and Performance Standard Errors for Serially Correlated Returns]]                                 |         | Have student                   | R Douglas Martin, Aleksandr Aravkin, Daniel Hanson, Brian Peterson                 | C++/Rcpp |
 |                | [[https://github.com/rstats-gsoc/gsoc2017/wiki/The-markovchain-package][The markovchain package]]                                |         | Need student                   | SB Yalamanchi, G Spedicato                          | C++/Rcpp                         |
+|        |[[https://github.com/rstats-gsoc/gsoc2017/wiki/RcppSMC][The RcppSMC Package]]| | Need student                         | Dirk Edelbuettel and Adam Johansen                                        | C++/Rcpp            |
 
 
 Students, if you have an idea for an R package coding project that is
