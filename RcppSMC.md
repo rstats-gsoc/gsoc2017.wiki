@@ -1,22 +1,22 @@
 ## Background 
 
-Sequential Monte Carlo methods, including particle filters, are a powerful simulation-based technique for approximating probability distributions and associated normalizing constants. See, e.g., [Partilce Filtering Tutorial](http://www2.warwick.ac.uk/fac/sci/statistics/staff/academic-research/johansen/publications/DJ11.pdf) for one recent introduction to these methods.
+Sequential Monte Carlo methods, including particle filters, are a powerful simulation-based technique for approximating probability distributions and associated normalizing constants. See, e.g., [Particle Filtering Tutorial](http://www2.warwick.ac.uk/fac/sci/statistics/staff/academic-research/johansen/publications/DJ11.pdf) for one recent introduction to these methods.
 
 There is a perception that such methods are difficult to implement and good software support is needed.
 
 ## Related work 
-The majority of software support for such methods is in the form of libraries for lower-level languages ([smctc](http://www2.warwick.ac.uk/fac/sci/statistics/staff/academic-research/johansen/smctc/),[vsmc](https://github.com/zhouyan/vSMC)) or standalone programmes ([libBI](http://libbi.org/getting-started.html),[biips](https://biips.github.io/)).
+The majority of software support for such methods is in the form of libraries for lower-level languages ([smctc](http://www2.warwick.ac.uk/fac/sci/statistics/staff/academic-research/johansen/smctc/),[vsmc](https://github.com/zhouyan/vSMC)) or standalone programs ([libBI](http://libbi.org/getting-started.html),[biips](https://biips.github.io/)).
 
-RcppSMC is an attempt to leverage the power of RcppSMC and smctc to combine the flexibile, friendly interface of R with the speed and power of C++ in this context.
+RcppSMC is an attempt to leverage the power of RcppSMC and smctc to combine the flexible, friendly interface of R with the speed and power of C++ in this context.
 
 ## Details of your coding project **
 
 There is considerable flexibility. The intention is that the project will begin with familiarization with SMC and RcppSMC, before the student goes on to complete some simple tasks to gain confidence and experience with the existing software before moving on to produce substantial enhancements and extensions to the existing skeleton.
 
 Some more concrete items:
-*   update the packaging / interface, i.e. use RcppAttributes
+*   update the packaging / interface, i.e. use [Rcpp Attributes](https://cloud.r-project.org/web/packages/Rcpp/vignettes/Rcpp-attributes.pdf)
 
-*   switch to (Rcpp)Armadillo vectors internally (primarily for efficiency reasons)
+*   switch to (Rcpp)Armadillo vectors internally (both for efficiency reasons and their expressiveness / readability)
 
 *   investigate vectorizing algorithm internals
 
@@ -30,7 +30,7 @@ A successful project will lead to a more stable, more feature complete package a
 
 ## Mentors 
 
-[Dirk Edelbuettel](http://http://dirk.eddelbuettel.com/)
+[Dirk Edelbuettel](http://http://dirk.eddelbuettel.com/) and 
 [Adam Johansen](http://go.warwick.ac.uk/amjohansen/)
 
 ## Tests 
