@@ -43,7 +43,8 @@ Sai Bhargav Yalamanchi (primary), Giorgio A. Spedicato (backup)
 
 # Tests
 
-The student should ideally know R and C++, as well as be willing to learn Rcpp and write R packages (see Hadley Wickham free online books). Knowledge of GitHub is also assumed. Knowledge of unit testing (R package testthat) and oxygen (R package roxygen2) is also assumed. Regarding the academic background, he should have sound knowledge of inferential statistics and probability. When submitting the application the chose candidate should satisfactorily show:
+The student should ideally know R and C++, as well as be willing to learn Rcpp and write R packages (see Hadley Wickham free online books). Knowledge of GitHub is also assumed. Knowledge of unit testing (R package testthat) and oxygen (R package roxygen2) is also assumed. Regarding the academic background, he should have sound knowledge of inferential statistics and probability.  A review of Markov Chain theory is deeply suggested, see for example **Dobrow, Introduction to Stochastic Processes in R** [Book Website](http://eu.wiley.com/WileyCDA/WileyTitle/productCd-1118740653.html).
+When submitting the application the chosen candidate should well demostrate:
 * Details of previous coding experiences and academic background explaining why the mentors should accept his application
 * A project idea along with details of the coding project (timeline, literature review, coding effort etc)
 * Pass the following tests, after having forked the GitHub project site (https://github.com/spedygiorgio/markovchain), where the current development version of the project is hosted.
