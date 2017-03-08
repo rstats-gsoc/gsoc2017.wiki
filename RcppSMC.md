@@ -9,7 +9,7 @@ The majority of software support for such methods is in the form of libraries fo
 
 RcppSMC is an attempt to leverage the power of RcppSMC and smctc to combine the flexible, friendly interface of R with the speed and power of C++ in this context.
 
-## Details of your coding project **
+## Details of your coding project
 
 There is considerable flexibility. The intention is that the project will begin with familiarization with SMC and RcppSMC, before the student goes on to complete some simple tasks to gain confidence and experience with the existing software before moving on to produce substantial enhancements and extensions to the existing skeleton.
 
@@ -22,7 +22,7 @@ Some more concrete items:
 
 *   modify underlying C++ code to allow normalizing constant estimates to be obtained more easily (a prototypical implementation is available) as these are of widespread interest in model selection, particle MCMC and other contexts and are not readily available with the current implementation
 
-*   add additional prototypical algorithm examples, perhaps for [more advanced particle filters](http://dx.doi.org/10.1080/01621459.2016.1222291), [model selection](http://dx.doi.org/10.1080/10618600.2016.1237363) or [particle MCMC](http%3A%2F%2Fwww.stats.ox.ac.uk%2F~doucet%2Fandrieu_doucet_holenstein_PMCMC.pdf).
+*   add additional prototypical algorithm examples, perhaps for [more advanced particle filters](http://dx.doi.org/10.1080/01621459.2016.1222291), [model selection](http://dx.doi.org/10.1080/10618600.2016.1237363) or [particle MCMC](http://www.stats.ox.ac.uk/~doucet/Fandrieu_doucet_holenstein_PMCMC.pdf).
 
 ## Expected impact 
 
@@ -40,10 +40,10 @@ A successful project will lead to a more stable, more feature complete package a
 Several tests that potential students can do to demonstrate their capabilities for this particular project.
 Ask some hard questions that will give you insight about how the students write code to solve problems. You'll see that the harder the questions that you ask, the easier it will be for you to choose between the students that apply for your project!
  Please modify the suggestions below to make them specific for your project.
-- Easy: donwload Rcpp and apply the example particle filters to simulated data.
+- Easy: download Rcpp and apply the example particle filters to simulated data.
 - Medium: implement a [Kalman filter](https://en.wikipedia.org/wiki/Kalman_filter) in R.
 - Hard: implement a Kalman filter in Rcpp and package it.
 
-** Solutions of tests
+## Solutions of tests
 
 Students, please post a link to your test results here.
