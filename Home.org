@@ -5,7 +5,7 @@ Code (GSoC) for 2017. Administrators are Toby Dylan Hocking
 <brian.peterson@r-project.org>, and Virgilio Gomez Rubio as a
 backup. Everyone who wants to participate in Google Summer of Code
 with R should join the low-traffic google group
-[[https://groups.google.com/forum/#!forum/gsoc-r][gsoc-r@googlegroups.com]] (when you sign up, make sure to mention for which project you want to be a mentor or student as your Reason for joining). Please read the
+[[https://groups.google.com/forum/#!forum/gsoc-r][gsoc-r@googlegroups.com]] (when you sign up, make sure to write your GSOC project idea in the Reason field -- we have a policy of rejecting applicants who leave the Reason field blank). Please read the
 [[R-GSOC-FAQ]] and the [[https://developers.google.com/open-source/gsoc/faq][Google FAQ]] before posting questions to the google
 group!
 
