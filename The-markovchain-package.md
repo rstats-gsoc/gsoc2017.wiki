@@ -8,7 +8,7 @@ The package currently provides tools and functions for discrete time, continuous
 # Related work and impact
 
 Other R packages providing functions and methods to handle discrete time Markov chains (DTMCs) are (to my knowledge): _DTMCPack_ and _clickstream_. Affine statistical models for MCs are: _msm_ and _mstate_ (for survival analysis on multistate models), _HMM_ and _deepmixS4_ for Hidden Markov Models and _mcmc_ for Monte Carlo Markov Chains. By the way, _markovchain_ R package is by far the most used R package to model DTMCs owing to its intuitive S4 structure, the availability of methods to perform probabilistic analysis (structural analysis of DTMCs) and statistical inference (estimation and simulations). The _markovchain_ package is becoming increasingly popular in the R statistical community. An initial project on optimization was funded during Google Summer of Code, 2015. The selected student rewrote a huge part of the code in Rcpp and improved greatly the existing statistical software. Further functionalities were also implemented during GSOC 2016 edition. 
-Being MCs a fundamental tool in the statistician's toolbox, it is hoped that the package will greatly facilitate the analyses and research done by researchers in industry and academia.
+MCs being a fundamental tool in the statistician's toolbox, it is hoped that the package will greatly facilitate the analyses and research done by researchers in industry and academia.
 
 # Details of your coding project
 
@@ -54,4 +54,4 @@ When submitting the application the chosen candidate should well demostrate:
 
 # Solutions of tests
 
-The implementation can be pushed to the student’s fork and the modified package can be emailed to saibhargav.yalamanchi@gmail.com, in addition to proposed pull requests. The student proposal document may be mailed to the above mail address.
+The implementation can be pushed to the student’s fork and the modified package can be emailed to saibhargav.yalamanchi@gmail.com, CC'd to spedygiorgio@gmail.com in addition to proposed pull requests. The student proposal document may be mailed to the above mail addresses.
