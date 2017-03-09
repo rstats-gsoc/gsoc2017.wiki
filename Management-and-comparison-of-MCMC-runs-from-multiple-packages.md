@@ -58,3 +58,4 @@ Here is a series of steps of increasing degree of challenge.
 ## Solutions of Tests
 
 Matt Piekenbrock: https://github.com/peekxc/Reference-Class-Testing
+Anant Gowadiya: https://github.com/AnantGowadiya/Management-and-comparison-of-MCMC-runs-from-multiple-packages
