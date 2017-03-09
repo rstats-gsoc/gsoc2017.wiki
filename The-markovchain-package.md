@@ -21,6 +21,7 @@ Some of the functionality that can be added to the package during the coding pha
 
 **CTMCs**
 * Probabilities of states at any given time t. Given a CTMC object, we would like to evaluate P(t).
+* Functions/Methods to get the Generator Matrix and Transition Diagram Plotting
 * Function for expected hitting times (time taken to go to state j from state i)
 * Imprecise CTMCs (ICTMCs) - (https://arxiv.org/pdf/1611.05796.pdf, https://arxiv.org/pdf/1702.07150.pdf) (Robust generalization of CTMCs with relaxed assumptions, with computational tractability) Implementation of basic infrastructure and methods - algorithms for computing lower expectations of functions that depend on a state at any number of finite points
 
@@ -43,8 +44,12 @@ Sai Bhargav Yalamanchi (primary), Giorgio A. Spedicato (backup)
 
 # Tests
 
-The student should ideally know R and C++, as well as be willing to learn Rcpp and write R packages (see Hadley Wickham free online books). Knowledge of GitHub is also assumed. Knowledge of unit testing (R package testthat) and oxygen (R package roxygen2) is also assumed. Regarding the academic background, he should have sound knowledge of inferential statistics and probability.  A review of Markov Chain theory is deeply suggested, see for example **Dobrow, Introduction to Stochastic Processes in R** [Book Website](http://eu.wiley.com/WileyCDA/WileyTitle/productCd-1118740653.html).
-When submitting the application the chosen candidate should well demostrate:
+The markovchain package is used by many R users around the world, so it is necessary that existing functions backward compatibility to be preserved and changes to be well documented.
+The student should ideally know R and C++, as well as be willing to learn RCpp and write R packages (see Hadley Wickham free online books, e.g. [Advanced R](http://adv-r.had.co.nz/) and [R Packages](http://r-pkgs.had.co.nz/) ). Also it is fundamental that any C++/RCpp functions to be tested for [memory access](https://cran.r-project.org/doc/manuals/r-release/R-exts.html#Checking-memory-access).
+
+Knowledge of GitHub is also assumed. Knowledge of unit testing (R package testthat) and oxygen (R package roxygen2) is also assumed. Regarding the academic background, he should have sound knowledge of inferential statistics and probability.  A review of Markov Chain theory is fundamental and a strong prerequisite, see for example **Dobrow, Introduction to Stochastic Processes in R** [Book Website](http://eu.wiley.com/WileyCDA/WileyTitle/productCd-1118740653.html).
+
+When submitting the application the chosen candidate should well demonstrate:
 * Details of previous coding experiences and academic background explaining why the mentors should accept his application
 * A project idea along with details of the coding project (timeline, literature review, coding effort etc)
 * Pass the following tests, after having forked the GitHub project site (https://github.com/spedygiorgio/markovchain), where the current development version of the project is hosted.
