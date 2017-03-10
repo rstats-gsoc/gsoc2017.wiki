@@ -11,7 +11,7 @@ solution).
 
 The goal of this project is to implement an optimal log-linear time
 algorithm for such constrained models, using the functional pruning
-technique ([[http://link.springer.com/article/10.1007/s11222-016-9636-3?wt_mc%3Dinternal.event.1.SEM.ArticleAuthorOnlineFirst][Maidstone et al 2016]]) that has been recently shown to work for constrained models ([[https://arxiv.org/abs/1703.03352][Hocking et al 2017]]. In particular we are interested in
+technique ([[http://link.springer.com/article/10.1007/s11222-016-9636-3?wt_mc%3Dinternal.event.1.SEM.ArticleAuthorOnlineFirst][Maidstone et al 2016]]) that has been recently shown to work for constrained models ([[https://arxiv.org/abs/1703.03352][Hocking et al 2017]]). In particular we are interested in
 implementing several loss functions (Poisson, Normal, Binomial), and
 several constraint functions between adjacent segment means (no
 constraint, non-decreasing, non-increasing), for the optimal
