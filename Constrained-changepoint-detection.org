@@ -18,7 +18,7 @@ constraint, non-decreasing, non-increasing), for the optimal
 partitioning model (compute the best single segmentation model for a
 given penalty parameter).
 
-Read our [[https://arxiv.org/abs/1703.03352][arXiv paper]] for more info.
+Read our [[https://arxiv.org/abs/1703.03352][arXiv paper]] for a more precise description of the algorithm we want to implement (the last section, B.5).
 
 ** Related work
 
