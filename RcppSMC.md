@@ -47,3 +47,5 @@ Ask some hard questions that will give you insight about how the students write 
 ## Solutions of tests
 
 Students, please post a link to your test results here.
+
+[Implementation of a kalman filter in Rcpp](https://github.com/amandaJayanetti/KalmanRcppDemo)
