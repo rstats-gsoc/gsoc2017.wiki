@@ -50,4 +50,4 @@ Students, please post a link to your test results here.
 
 [Implementation of a kalman filter in Rcpp](https://github.com/amandaJayanetti/KalmanRcppDemo)
 
-[Robin Ronson Solutions to Tests Easy and Medium, working on Hard] (https://github.com/robrons96/RcppSMC-Solutions) 
+[(Robin Thekkadathu Ronson) Solutions to Tests Easy and Medium, still working on the Hard Test] (https://github.com/robrons96/RcppSMC-Solutions) 
