@@ -41,4 +41,4 @@ Please contact Vijay Barve <vijay.barve@gmail.com> after solving at least one of
 
 Students, please post a link to your test results here.
 
-+ [[https://github.com/sanketachari/GSoC2017_Parser_for_Biodiversity.git][Sanket Achari solution]]
++ [Sanket Achari solution][https://github.com/sanketachari/GSoC2017_Parser_for_Biodiversity.git]
