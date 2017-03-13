@@ -35,19 +35,19 @@ A successful project will lead to a more stable, more feature complete package a
 
 ## Tests 
 
+The following are divided into two categories; the first contains some skills allows for the demonstration of some essential skills, the second allows a bit more creativity.
 
-
-Several tests that potential students can do to demonstrate their capabilities for this particular project.
-Ask some hard questions that will give you insight about how the students write code to solve problems. You'll see that the harder the questions that you ask, the easier it will be for you to choose between the students that apply for your project!
- Please modify the suggestions below to make them specific for your project.
+###Essential
 - Easy: download Rcpp and apply the example particle filters to simulated data.
 - Medium: implement a [Kalman filter](https://en.wikipedia.org/wiki/Kalman_filter) in R.
 - Hard: implement a Kalman filter in Rcpp and package it.
+###Desirable
+- Actually Interesting:  [A.D., S.J. Godsill and C. Andrieu, On Sequential Monte Carlo sampling methods for Bayesian filtering, Stat. Comp., 2000 provides a nice introduction to particle filtering.](http://www.stats.ox.ac.uk/~doucet/doucet_godsill_andrieu_sequentialmontecarloforbayesfiltering.pdf) Implement the particle filters described in Section VI-B (which differ only slightly and should allow much code reuse) and reproduce Table 3 of the same paper using your implementation. Particle filters already available in RcppSMC might provide a useful starting point.
 
 ## Solutions of tests
 
 Students, please post a link to your test results here.
 
-[Implementation of a kalman filter in Rcpp](https://github.com/amandaJayanetti/KalmanRcppDemo)
+[Implementation of a Kalman filter in Rcpp](https://github.com/amandaJayanetti/KalmanRcppDemo)
 
 [(Robin Thekkadathu Ronson) Solutions to Tests Easy and Medium, still working on the Hard Test] (https://github.com/robrons96/RcppSMC-Solutions) 
