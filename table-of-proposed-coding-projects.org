@@ -41,4 +41,6 @@ not listed above, please [[https://groups.google.com/forum/#!forum/gsoc-r][try t
 of your project idea on the r-gsoc google group]]. If you find mentors,
 feel free to add your project idea to this wiki. You should NOT submit
 any project applications to Google without finding 2 mentors for your
-project.
+project proposal.
+
+All student applications will be discussed by the R mentor community, and proposals will be ranked considering factors such as quality, difficulty, and impact for the R community.  Slots are a finite resource granted to R by Google, and only the best proposals will get funded.  In prior years, R has received 4-5 times more applications than slots, so application quality is key.
