@@ -30,6 +30,20 @@ The GLM-GAM/EN method of computing standard errors needs to work seamlessly with
 
 Finally, the PerformanceAnalytics interface method used above needs to be designed to support seamless use of any of the five nse package functions: nse.geyer, nse.spec0, nse.nw, nse.andrews, nse.hiruk, nse.boot.
 
+##Milestones
+
+###Phase 1
+
+Complete the Rcpp implementation of the GLM-EXP/EN method and verify that it yields the same or similar better performance than the Newey-West method when computed with “h20” package that relies on an external JAVA library called H2O, as described in the Chen and Martin (2017) paper submitted for presentation at the 2017 R-Finance Conference.
+
+###Phase 2
+
+Complete the RPSE package interface for PerformanceAnalytics so that RPSE can be used seamlessly by the large majority of risk and performance measures in PerformanceAnalytics.  If possible, extend the GLM-EXP/EN optimization to the full family of gamma distributions (GLM-GAM/EN).
+
+###Phase 3
+
+Finalize the RPSE package by commenting the code and testing that the code works successfully for a large majority of the PerformanceAnalytics risk and performance measures.  Extend the PerformanceAnalytics integration of Phase 2 so as to support use of the five “nse” package functions: nse.geyer, nse.spec0, nse.nw, nse.andrews, nse.hiruk, nse.boot.  Write a very complete vignette for RPSE.
+
 ## Expected impact
 This package solves a major open problem in accurately estimating the standard errors of risk and performance measure estimators in the well-established and much used PerformanceAnalytics package when the returns are serially correlated, and at the same time provides accurate standard error estimators when the returns are serially uncorrelated.  This will considerable extend the range of usefulness of the PerformanceAnalytics package by financial risk management researchers and professions.
 
