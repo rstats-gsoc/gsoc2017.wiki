@@ -80,6 +80,7 @@ Describe in detail your plan for completing the work.  What functions will be wr
 
 Describe perceived obstacles and challenges, and how you plan to overcome them.
 
+The best R GSoC applications tend to be 10+ pages printed.  Planning is a key part of a successful project, and demonstrates to the mentors that you are qualified and engaged.
 
 
 ** Timeline
@@ -88,8 +89,11 @@ Describe perceived obstacles and challenges, and how you plan to overcome them.
 
 Provide a detailed timeline of how you plan to spend your summer.  Don't leave testing and documentation for last, as that's almost a guarantee of a failed project. 
 
-What is your contingency plan for things not going to schedule? 
+Make sure to identify what you plan to accomplish in each month of the project.  Google has asked organizations to be more directive about milestones. Also be sure to identify what you will accomplish between acceptance and the official start of coding. (Hint: establishing your build environment and researching existing work shouldn't wait till project start)
 
+What is your contingency plan for things not going to schedule? We understand things change, but how are you planning to address changes and setbacks?
+
+If you have other time commitments that will interfere with GSoC, we highly recommend explaining how you will front-load the work before coding start or work extra early on to build a cushion!
 
 ** Management of Coding Project
 
