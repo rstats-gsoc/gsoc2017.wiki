@@ -1,6 +1,6 @@
 ** How do I sign up as a mentor?
 
-During the admin application period (Jan-Feb), please sign up to the [[https://groups.google.com/forum/#!forum/gsoc-r][gsoc-r google group]] and post your project idea on the [[https://github.com/rstats-gsoc/gsoc2017/wiki/table-of-proposed-coding-projects][wiki]]. If you find a student, and that student submits an application for your project, then you will need to sign up as a mentor on [[https://summerofcode.withgoogle.com/][Google's web app]].
+During the admin application period (Jan-Feb), please sign up to the [[https://groups.google.com/forum/#!forum/gsoc-r][gsoc-r google group]] and post your project idea on the [[https://github.com/rstats-gsoc/gsoc2017/wiki/table-of-proposed-coding-projects][wiki]]. Make sure to read all of our FAQs on this page, and all of the [[https://developers.google.com/open-source/gsoc/faq][Google FAQs]] so you are familiar with how Google Summer of Code works. If you find a student, and that student submits an application for your project, then you will need to sign up as a mentor on [[https://summerofcode.withgoogle.com/][Google's web app]].
 
 ** When reviewing student applications, what is the difference between private and public comments?
 
