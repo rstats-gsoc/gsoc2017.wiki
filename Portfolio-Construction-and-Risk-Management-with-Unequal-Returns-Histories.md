@@ -255,7 +255,7 @@ Doug Martin (martinrd@comcast.net)
 
 Yindeng Jiang (yindeng@uw.edu)
 
-Peter Carl 
+Peter Carl (pcarl@gsb.uchicago.edu)
 
 Brian Peterson (brian@braverock.com)
 
