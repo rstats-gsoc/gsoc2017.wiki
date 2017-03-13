@@ -41,6 +41,12 @@ We do have a current internal branch which consists of a rough API idea for this
 - Integrate the package vtreat which helps with lots of pre-processing stuff where we have custom code.
 - Convert all existing mlr preprocess in operations (these are not too many) into TTs, and some can be removed when vtreat is there.
 
+# Milestones
+
+- Month 1: Definition of API with proof of concept
+- Month 2: Implementation mostly finished, along with comprehensive tests
+- Month 3: Implementation finished, along with large-scale evaluation
+
 # Expected impact
 
 This is the first step towards defining a domain-specific language for machine learning. It will enable users to implement machine learning pipelines much faster and with less code, and make machine learning in R much more accessible.
