@@ -60,7 +60,7 @@ This is the first step towards defining a domain-specific language for machine l
 
 Required: Good knowledge of machine learning, R package development and R in general. This is NOT a simple project. You need to feel comfortable with larger projects,  designing software and OO design. This project is not for people beginning to learn R.
 
-Go to the mlr tracker, communicate in the tracker that you want to solve an issue. Show us your skills by creating a good pull request.
+Go to the mlr tracker, communicate in the tracker that you want to solve an issue. In particular, look for the issues tagged "effort-simplefix". Show us your skills by creating a good pull request.
 
 Then create a doc and write down a few ideas how you would approach the project and / or extend the linked branch.
 
