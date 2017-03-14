@@ -5,18 +5,23 @@ The sentiment attached to a text is an aggregation of the sentiment in the indiv
 ## Related work
 
 The package provides a unique framework to compute the many types of sentiment measures. The final sentiment measure is an aggregation of the many sentiment measures that exist.
-The R package is complementary to the textmining packages tm and tidytext. The R package sentometrics will have a dependence with respect to them and use their functionality to treat the input texts and prepare them for sentiment analysis. Other packages: [RSentiment](https://github.com/cran/RSentiment) and [sentimentr](https://github.com/trinker/sentimentr).
+The R package is complementary to the packages [textmining](https://CRAN.R-project.org/package=textmining), [tm](https://CRAN.R-project.org/package=tm) and [tidytext](https://CRAN.R-project.org/package=tidytext). The R package sentometrics will have a dependence with respect to them and use their functionalities to treat the input texts and prepare them for sentiment analysis. Other packages: [RSentiment](https://github.com/cran/RSentiment) and [sentimentr](https://github.com/trinker/sentimentr).
 
 ## Details of your coding project
 
 Create the R package sentometrics which has four types of functionality.
-First, it can produce attributes to the texts included in the corpus of text provided by the user. The attributes consists of:
+
+First, it can produce attributes to the texts included in the corpus of text provided by the user. The attributes consist of:
 1. content in terms of keywords used in the text, 
 2. data and time of publication, 
 3. structure of the text, and 
 4. the sentiment attached to each word in the text based on various word lists. 
 
-Second, it has functionality to aggregate (i) the words into a sentiment per text; (ii) the various sentiment measures obtained using different methodology for the same text and (iii) the sentiment at different times. 
+Second, it has functionality to aggregate:
+1. the words into a sentiment per text,
+2. the various sentiment measures obtained using different methodology for the same text
+3. the sentiment at different times. 
+
 Third, it needs to have functionality to evaluate the aggregation in terms of forecasting accuracy…. 
 The package needs to be well documented in terms of test cases and a vignette. 
 
