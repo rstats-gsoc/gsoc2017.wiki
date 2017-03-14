@@ -1,4 +1,4 @@
-**Background
+** Background
 The sentiment attached to a text is an aggregation of the sentiment in the individual words. The sentometrics package should provide an integrated framework for using various types of weighting approaches (across libraries, across words in a text, across time) to construct a large number of sentiment indices and then optimize the choice of weighting according to a variety of objective functions. 
 Related work
 The package provides a unique framework to compute the many types of sentiment measures. The final sentiment measure is an aggregation of the many sentiment measures that exist.
