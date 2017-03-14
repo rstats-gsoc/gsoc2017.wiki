@@ -5,7 +5,7 @@ The sentiment attached to a text is an aggregation of the sentiment in the indiv
 ## Related work
 
 The package provides a unique framework to compute the many types of sentiment measures. The final sentiment measure is an aggregation of the many sentiment measures that exist.
-The R package is complementary to the textmining packages tm and tidytext. The R package sentometrics will have a dependence with respect to them and use their functionality to treat the input texts and prepare them for sentiment analysis. Other packages: [RSentiment](https://github.com/cran/RSentiment) and [sentimentr](https://github.com/trinker/sentimentr)
+The R package is complementary to the textmining packages tm and tidytext. The R package sentometrics will have a dependence with respect to them and use their functionality to treat the input texts and prepare them for sentiment analysis. Other packages: [RSentiment](https://github.com/cran/RSentiment) and [sentimentr](https://github.com/trinker/sentimentr).
 
 ## Details of your coding project
 
