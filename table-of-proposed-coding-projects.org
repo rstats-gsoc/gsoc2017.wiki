@@ -34,7 +34,7 @@ Students, please look for a project that interests you in the table below. Befor
 |  [[Constrained changepoint detection]]                                |         | Need student                   | TD Hocking, G Rigaill                          | C++                         |
 |  [[Risk and Performance Standard Errors for Serially Correlated Returns]]                                 |         | Have student                   | R Douglas Martin, Aleksandr Aravkin, Daniel Hanson, Brian Peterson                 | C++/Rcpp |
 | [[https://github.com/rstats-gsoc/gsoc2017/wiki/The-markovchain-package][The markovchain package]]                                |       | Two potential candidates                   | SB Yalamanchi (main), G A. Spedicato (backup)                          | C++/Rcpp                         |
-|        |[[https://github.com/rstats-gsoc/gsoc2017/wiki/RcppSMC][Extending the RcppSMC Package]]| | Need student                         | Dirk Eddelbuettel and Adam Johansen                                        | C++/Rcpp            |
+|[[https://github.com/rstats-gsoc/gsoc2017/wiki/RcppSMC][Extending the RcppSMC Package]]| | Need student                         | Dirk Eddelbuettel and Adam Johansen                                        | C++/Rcpp            |
 | [[Portfolio Construction and Risk Management with Unequal Returns Histories]]   |         | potential student                   | Yindeng Jiang, R Douglas Martin, Peter Carl                 | |
 | [[Parser for Biodiversity checklists]]   |         | Need student                   | [[https://github.com/vijaybarve][Vijay Barve]], Rohit George, Thomas V., Narayani Barve                 | |
 
