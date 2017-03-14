@@ -34,4 +34,4 @@ Hard: Can the student write a package with Rd files, tests, and vignettes? If yo
 Solutions of tests
 
 # Further Information
-Please contact <a href="mfrdixon@gmail.com">Matthew Dixon</a> if you are a student interested in this project. 
+Please contact <a href="mailto:mfrdixon@gmail.com">Matthew Dixon</a> if you are a student interested in this project. 
