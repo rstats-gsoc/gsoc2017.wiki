@@ -11,10 +11,11 @@ The R package is complementary to the textmining packages tm and tidytext. The R
 
 Create the R package sentometrics which has four types of functionality.
 First, it can produce attributes to the texts included in the corpus of text provided by the user. The attributes consists of:
-* (i) content in terms of keywords used in the text, 
-* (ii) data and time of publication, 
-* (iii) structure of the text, and 
-* (iv) the sentiment attached to each word in the text based on various word lists. 
+1. content in terms of keywords used in the text, 
+2. data and time of publication, 
+3. structure of the text, and 
+4. the sentiment attached to each word in the text based on various word lists. 
+
 Second, it has functionality to aggregate (i) the words into a sentiment per text; (ii) the various sentiment measures obtained using different methodology for the same text and (iii) the sentiment at different times. 
 Third, it needs to have functionality to evaluate the aggregation in terms of forecasting accuracy…. 
 The package needs to be well documented in terms of test cases and a vignette. 
