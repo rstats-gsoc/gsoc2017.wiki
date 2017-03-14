@@ -36,11 +36,22 @@ Mentors, please explain how this project will produce a useful package for the R
 
 ## Tests
 
-Several tests that potential students can do to demonstrate their capabilities for this particular project. Ask some hard questions that will give you insight about how the students write code to solve problems. You’ll see that the harder the questions that you ask, the easier it will be for you to choose between the students that apply for your project! Please modify the suggestions below to make them specific for your project.
-* Easy: something that any useR should be able to do, e.g. download some existing package listed in the Related Work, and run it on some example data.
-* Medium: something a bit more complicated. You can encourage students to write a script or some functions that show their R coding abilities.
-* Hard: Can the student write a package with Rd files, tests, and vignettes? If your package interfaces with non-R code, can the student write in that other language?
+Applicants have to be able to show that they have:
+
+* A good working knowledge of programming in R, Rcpp and C++; 
+* A good working knowledge of Roxygen for the documentation;
+* A good working knowledge of knitr/LaTeX for the vignette;
+* Familiarities with the construction of R packages;
+* Good coding standards (Google’s C++ and R style guide);
+* Familiarities with text sentiment analysis; 
+* Familiarities with packages textmining, tm and/or tidytext. 
+
+Students should show their motivation by following the points below:
+
+* Easy: Create a function to calculate the positive and negative sentiment of a set of text with a time dimension using the tm package. Plot the positive and negative sentiment in time;
+* Medium: Create a sentiment engine that identifies the tense of the document (past, present, future) with unsupervised method;
+* Hard: Create a sophisticate sentiment engine (lexicon based) leveraging or not the other packages. The engine should differentiate positive and negative sentiment, consider valence words, the tense of the document (past, present ,future), multiple lexicons, and the time dimension.
 
 ## Solutions of tests
 
-Students, please send us your test results.
+Students, please post a link to your test results here.
