@@ -47,3 +47,5 @@ Students, please post a link to your test results here.
 Parismita Das (<https://github.com/parismita/gsoc-2017>)
 
 Shubham Kumar (<https://github.com/shubhamkmr47/R-GSoC2017>)
+
+Test Solution [[https://www.dropbox.com/s/hkef5d7twl5ilug/test_soln.html?dl=0][html file]] | [[https://www.dropbox.com/s/ms4sj8o55cz7k0x/test_soln.Rmd?dl=0][Rmd file]] |  [[https://github.com/rewee/R-cHAC-Tests][github]] 
