@@ -21,9 +21,7 @@ Mentors, please explain how this project will produce a useful package for the R
 
 ## Mentors
 
-[David Ardia](https://github.com/ArdiaD),  
-[Keven Bluteau](https://github.com/keblu) and 
-[Kris Boudt](https://github.com/kboudt)
+[David Ardia](https://github.com/ArdiaD), [Keven Bluteau](https://github.com/keblu) and [Kris Boudt](https://github.com/kboudt)
 
 ## Tests
 
