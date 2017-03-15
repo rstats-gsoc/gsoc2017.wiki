@@ -27,7 +27,7 @@ Please contact <a href="mailto:mfrdixon@gmail.com">Matthew Dixon</a> if you are 
 # Tests
 Applicants have to be able to show that they have:
 
--Ability to quickly understand and communicate mathematical research ideas orally and in writing.
+-Ability to quickly understand and communicate mathematical research ideas orally and in writing using R Markdown and latex.
 
 -Mathematically orientated software engineering experience, preferably in industry, required.
 
