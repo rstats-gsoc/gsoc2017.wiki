@@ -40,3 +40,13 @@ Applicants have to be able to show that they have:
 -Experience with Rcpp and statistical computing in C++. 
 
 -Must be able to develop software on windows and remote linux platforms using ssh and github.
+
+Using the following Google R guidelines
+
+https://google.github.io/styleguide/Rguide.xml
+
+interested students should write a R script
+
+-Easy:  demonstrating the application of a hashmap to efficiently represent the sequence {(x_1,y_1),…(x_n,y_n)} where the {y_i} are assumed to be non-unique integers.
+-Medium:  constructs a data frame of a subset of x and y by under sampling so that the number of repeated values of y are the same. This is commonly referred to as under-sampling the majority class(es).  
+-Hard: constructs a data frame of a subset of x and y by over-sampling so that the number of repeated values of y are the same. This is commonly referred to as over-sampling the minority class(es). Estimate the bias in x introduced by over-sampling and propose an over-sampling method that minimizes the bias.
