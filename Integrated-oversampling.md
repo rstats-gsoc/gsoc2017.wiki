@@ -25,4 +25,18 @@ An integrated oversampling package will support the application of LSTMs and oth
 Please contact <a href="mailto:mfrdixon@gmail.com">Matthew Dixon</a> if you are a student interested in this project. 
 
 # Tests
-TBA.
+Applicants have to be able to show that they have:
+
+-Ability to quickly understand and articulate mathematical research ideas orally and writing.
+
+-Mathematically orientated software engineering experience, preferably in industry, required.
+
+-Ability to work to deadlines in a collaborative project with mentors and potentially other students.
+
+-Solid background in statistics and computation including time series analysis, data structures, algorithms and text mining. 
+
+-Experience in applying machine learning and forecasting methods in R.
+
+-Experience with Rcpp and statistical computing in C++. 
+
+Must be able to develop software on windows and remote linux platforms using ssh and github.
