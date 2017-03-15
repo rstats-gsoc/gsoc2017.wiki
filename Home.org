@@ -48,7 +48,7 @@ Below is some LaTeX beamer code that may be useful for explaining R-GSOC.
 
 \begin{frame}
   \frametitle{Google Summer of Code (GSOC)}
-  Student gets \$5500 for writing open source code for
+  Student gets \$### for writing open source code for
   3 months.
   \begin{description}
   \item[Feb] \textbf{Admins} for open source organizations e.g. R,
@@ -56,10 +56,10 @@ Below is some LaTeX beamer code that may be useful for explaining R-GSOC.
   \item[Mar] \textbf{Mentors} suggest projects for each org.\\
     \textbf{Students} submit project proposals to Google.\\
     Google gives funding for $n$ students to an org.
-  \item[April] The top $n$ students get \$500 and begin coding.
-  \item[July] Midterm evaluation, pass = \$2250.
-  \item[Aug] Final evaluation, pass = \$2750.
-  \item[November] Orgs get \$500/student mentored.
+  \item[April] The top $n$ students get \$## and begin coding.
+  \item[July] Midterm evaluation, pass = \$##.
+  \item[Aug] Final evaluation, pass = \$##.
+  \item[November] Orgs get \$##/student mentored.
   \end{description}
 
   I have participated since 2012 as an \textbf{admin} and
