@@ -17,15 +17,15 @@ Sequence classification problems are ubiquitous and arise when the data exhibits
 # Details of this project
 The goal of this project will be to implement, assess and refine the method of integrated sampling. The technique shall be demonstrated with LSTMs applied to various imbalanced time series data sets including, traffic prediction and high frequency trading. The following project milestones shall be achieved:
 
-##Month 1
+## Month 1
 
 Identification, implementation and evaluation of a critical subset of sampling techniques for time series and sequence classification. Structuring of library and function interfaces to support xts objects. 
 
-##Month 2
+## Month 2
 
 Testing statistical properties of the sampling and impact on various example data. Full error handling implementation. Accelerating sections of code and offloading to C++.
 
-###Month 3
+## Month 3
 
 Preparation of documentation. Package unit testing across different platforms. Submission of package to CRAN.
 
