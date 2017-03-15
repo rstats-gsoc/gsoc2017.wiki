@@ -26,7 +26,7 @@ R is one of the strongest players in data science. The aim is to connect its str
 The final product, the FireData package, will connect two great environments with each other. When we succeed to make it stable & intuitive alot of projects will be build ontop of it. 
 
 
-##### Proof of concept: 
+##### Proof of concept / Test for the student: 
 
  - We have written a tutorial on Shiny & Firebase Logins https://r.codes/ItemPreview/-KaLAwn-zqMgARFUnxpo
 
