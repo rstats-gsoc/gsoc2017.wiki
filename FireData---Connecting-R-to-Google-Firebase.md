@@ -28,7 +28,7 @@ The final product, the FireData package, will connect two great environments wit
 
 ##### Proof of concept / Test for the student: 
 
- - We have written a tutorial on Shiny & Firebase Logins https://r.codes/ItemPreview/-KaLAwn-zqMgARFUnxpo
+ - A tutorial on Shiny & Firebase Logins written by the student https://r.codes/ItemPreview/-KaLAwn-zqMgARFUnxpo
 
 (the R server side Firebase proof will be added soon)
 
