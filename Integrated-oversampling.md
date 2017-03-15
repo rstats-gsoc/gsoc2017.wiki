@@ -39,4 +39,4 @@ Applicants have to be able to show that they have:
 
 -Experience with Rcpp and statistical computing in C++. 
 
-Must be able to develop software on windows and remote linux platforms using ssh and github.
+-Must be able to develop software on windows and remote linux platforms using ssh and github.
