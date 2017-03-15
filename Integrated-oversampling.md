@@ -15,7 +15,19 @@ Sequence classification problems are ubiquitous and arise when the data exhibits
 
 
 # Details of this project
-The goal of this project will be to implement, assess and refine the method of integrated sampling. The technique shall be demonstrated with LSTMs applied to various imbalanced time series data sets including, traffic prediction and high frequency trading.
+The goal of this project will be to implement, assess and refine the method of integrated sampling. The technique shall be demonstrated with LSTMs applied to various imbalanced time series data sets including, traffic prediction and high frequency trading. The following project milestones shall be achieved:
+
+##Month 1
+
+Identification, implementation and evaluation of a critical subset of sampling techniques for time series and sequence classification. Structuring of library and function interfaces to support xts objects. 
+
+##Month 2
+
+Testing statistical properties of the sampling and impact on various example data. Full error handling implementation. Accelerating sections of code and offloading to C++.
+
+###Month 3
+
+Preparation of documentation. Package unit testing across different platforms. Submission of package to CRAN.
 
 
 # Expected impact
@@ -49,8 +61,8 @@ interested students should write a R script
 
 -Easy:  demonstrating the application of a hashmap to efficiently represent the sequence {(x_1,y_1),…(x_n,y_n)} where the {y_i} are assumed to be non-unique integers.
 
--Medium:  constructs a data frame of a subset of x and y by under sampling so that the number of repeated values of y are the same. This is commonly referred to as under-sampling the majority class(es).  
+-Medium:  constructs a data frame of a subset of x and y by under sampling so that the number of repeated values of y are the same. This is commonly referred to as under-sampling the 'majority class(es)'.  
 
--Hard: constructs a data frame of a subset of x and y by over-sampling so that the number of repeated values of y are the same. This is commonly referred to as over-sampling the minority class(es). Estimate the bias in x introduced by over-sampling and propose an over-sampling method that minimizes the bias.
+-Hard: constructs a data frame of a subset of x and y by over-sampling so that the number of repeated values of y are the same. This is commonly referred to as over-sampling the 'minority class(es)'. Estimate the bias in x introduced by over-sampling and propose an over-sampling method that minimizes the bias.
 
 Email your answers to the above address.
