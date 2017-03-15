@@ -31,7 +31,7 @@ Applicants have to be able to show that they have:
 
 -Mathematically orientated software engineering experience, preferably in industry, required.
 
--Ability to work to deadlines in a collaborative project with mentors and potentially other students using Basecamp.
+-Ability to work to deadlines in a collaborative project with mentors and potentially other students.
 
 -Solid background in statistics and computation including time series analysis, data structures, algorithms and text mining. 
 
