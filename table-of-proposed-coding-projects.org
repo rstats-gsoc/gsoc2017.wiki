@@ -15,7 +15,7 @@ Students, please look for a project that interests you in the table below. Befor
 |  [[Caffe deep neural networks]]                                                |         | need mentors and students       |                                                | C++                         |
 |  [[Sparse matrix automatic conversion in RcppArmadillo]]                       |         | need students                  | Qiang Kou                                      | C++                         |
 |  [[bigPint: Big multivariate data plotted interactively]]                      |         | potential student                   | Dianne Cook, Roxane Legaie                     | R, Shiny                    |
-|  [[Constrained Hierarchical Agglomerative Clustering]]                         |         | need students                  | N Villa-Vialaneix, P Neuvial                   | C++                         |
+|  [[Constrained Hierarchical Agglomerative Clustering]]                         |         | potential student                  | N Villa-Vialaneix, P Neuvial                   | C++                         |
 |  [[Interactive Genome Browser in R]]                                           |         | potential student                   | Toby Dylan Hocking, Miguel Pignatelli          | Javascript                  |
 |  [[sugrrants: Visual methods for big temporal data]]                           |         | potential student                   | Dianne Cook, Rob Hyndman                       | R, plotly, ts, hts          |
 |  [[Space time data over complex domains]]                                      |         | Need students                  | Laura Sangalli, Luca Formaggia                 | R, C++                      |
