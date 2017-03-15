@@ -42,10 +42,10 @@ Several tests that potential students can do to demonstrate their capabilities f
 
 Students, please post a link to your test results here.
  
-[[https://github.com/yasheel-vyas/HAC-Clustering-GSOC][Test Solution 1]]
+Yasheel Vyas (<https://github.com/yasheel-vyas/HAC-Clustering-GSOC>
 
 Parismita Das (<https://github.com/parismita/gsoc-2017>)
 
 Shubham Kumar (<https://github.com/shubhamkmr47/R-GSoC2017>)
 
-Test Solution [[https://www.dropbox.com/s/hkef5d7twl5ilug/test_soln.html?dl=0][html file]] | [[https://www.dropbox.com/s/ms4sj8o55cz7k0x/test_soln.Rmd?dl=0][Rmd file]] |  [[https://github.com/rewee/R-cHAC-Tests][github]] 
+Shubham Chaturvedi  [[https://www.dropbox.com/s/hkef5d7twl5ilug/test_soln.html?dl=0][html file]] | [[https://www.dropbox.com/s/ms4sj8o55cz7k0x/test_soln.Rmd?dl=0][Rmd file]] |  [[https://github.com/rewee/R-cHAC-Tests][github]] 
