@@ -52,3 +52,5 @@ interested students should write a R script
 -Medium:  constructs a data frame of a subset of x and y by under sampling so that the number of repeated values of y are the same. This is commonly referred to as under-sampling the majority class(es).  
 
 -Hard: constructs a data frame of a subset of x and y by over-sampling so that the number of repeated values of y are the same. This is commonly referred to as over-sampling the minority class(es). Estimate the bias in x introduced by over-sampling and propose an over-sampling method that minimizes the bias.
+
+Email your answers to the above address.
