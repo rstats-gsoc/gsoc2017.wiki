@@ -38,7 +38,7 @@ Students, please look for a project that interests you in the table below. Befor
 |[[https://github.com/rstats-gsoc/gsoc2017/wiki/RcppSMC][Extending the RcppSMC Package]]| | Need student                         | Dirk Eddelbuettel and Adam Johansen                                        | C++/Rcpp            |
 | [[Portfolio Construction and Risk Management with Unequal Returns Histories]]   |         | potential student                   | Yindeng Jiang, R Douglas Martin, Peter Carl                 | |
 | [[Parser for Biodiversity checklists]]   |         | Need student                   | [[https://github.com/vijaybarve][Vijay Barve]], Rohit George, Thomas V., Narayani Barve                 | |
-| [[Noninvasive source code formatting]]   |         | Have student                   | [[https://github.com/krlmlr][Kirill Müller]], NN                 | |
+| [[Noninvasive source code formatting]]   |         | Have student                   | [[https://github.com/krlmlr][Kirill Müller]], [[https://github.com/yihui][Yihui Xie]]                 | |
 
 
 Project ideas have a 'Status' column which describes the current status of mentor and student interest. 
