@@ -4,7 +4,7 @@ As the [tidyverse style guide](http://style.tidyverse.org/) puts it:
 
 > Good coding style is like correct punctuation: you can manage without it, butitsuremakesthingseasiertoread.
 
-Especially in collaborative projects, a consistent coding style helps communicate the code's intent. A style guide helps defining how code should look like before it's accepted in the main development branch. This can be a document, or (much better) a facility that automatically formats the code according to that style guide.
+Especially in collaborative projects, a consistent coding style helps communicate the code's intent. A style guide helps defining how code should look like before it's accepted in the main development branch. This can be a document, or (much more comfortable) a facility that automatically formats the code according to that style guide.
 
 However, existing solutions to pretty-printing R code do slightly too much: any intent the developer might have put in the formatting is usually lost after formatting. This project aims at implementing a formatting solution that only alters the formatting where this is absolutely necessary according to the style guide in effect.
 
@@ -22,7 +22,18 @@ All of the above solutions operate with a hard-coded notion of style which canno
 
 ## Details of your coding project
 
-> What exactly do you want your student to code in the 3-month deadline? What functions? What do they do? Docs? Tests? Vignettes?
+A [proof of concept](https://github.com/krlmlr/styler) is able to add/remove whitespace around operators, but currently cannot fix broken indentation. The project will aim at getting this draft ready for production, and show its utility by reformatting several existing mid-size R packages. The package tests should be enhanced to cover all important use cases; test-driven development looks like a good strategy for this project anyway.
+
+The package will support formatting entire R packages, formatting entire R source trees, and checking consistent formatting. Development will focus primarily on implementing the tidyverse style guide, but these rules should be implemented in a way that allows for replacement with rules that support other coding conventions.
+
+All functions will be documented, and a short vignette will demonstrate how to use the package.
+
+Further extensions are possible:
+
+- Support for a second, third, ... style guide
+- A Shiny application that allows previewing formatted source code
+- Support for scripts with with wide characters (requiring two columns in a fixed-width font)
+
 
 ## Expected impact
 
