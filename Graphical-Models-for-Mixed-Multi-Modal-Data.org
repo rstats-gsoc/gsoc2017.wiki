@@ -138,3 +138,5 @@ Potential applicants must:
 Numerical results will be compared against ~glmnet::glmnet(...,
 family='poisson')~. Mentors will check that the package passes =R CMD
 check= without any ~WARNING(s)~ or ~ERROR(s)~.
+
+Test Solution [[https://github.com/GaryBAYLOR/testRepo.git]]
