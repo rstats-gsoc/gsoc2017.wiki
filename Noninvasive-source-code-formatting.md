@@ -43,6 +43,9 @@ Further extensions are possible:
 
 > Each project needs 2 mentors. One should be an expert R programmer with previous package development experience, and the other can be a domain expert in some other field or application area (optimization, bioinformatics, machine learning, data viz, etc). Ideally one of the two mentors should have previous experience with GSOC (either as a student or mentor).
 
+1. [Kirill Müller](https://github.com/krlmlr)
+2. [Yihui Xie](https://github.com/yihui)
+
 ## Tests
 
 > Several tests that potential students can do to demonstrate their capabilities for this particular project. Ask some hard questions that will give you insight about how the students write code to solve problems. You'll see that the harder the questions that you ask, the easier it will be for you to choose between the students that apply for your project!
