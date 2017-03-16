@@ -8,7 +8,7 @@ Especially in collaborative projects, a consistent coding style helps communicat
 
 However, existing solutions to pretty-printing R code do slightly too much: any intent the developer might have put in the formatting is usually lost after formatting. This project aims at implementing a formatting solution that only alters the formatting where this is absolutely necessary according to the style guide in effect.
 
-The general idea is to use the information in the parse tree (obtained from [utils::getParseData()](https://www.rdocumentation.org/packages/utils/versions/3.3.2/topics/getParseData)) to add/remove whitespace and line breaks as dictated by the style guide, but leave everything else untouched. The result will be code formatted according to  with minimal differences to the original formatting.
+The general idea is to use the information in the parse tree (obtained from [`utils::getParseData()`](https://www.rdocumentation.org/packages/utils/versions/3.3.2/topics/getParseData)) to add/remove whitespace and line breaks as dictated by the style guide, but leave everything else untouched. The result will be code formatted according to  with minimal differences to the original formatting.
 
 
 ## Related work
