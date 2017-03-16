@@ -10,9 +10,9 @@ Existing solutions to pretty-printing R code do slightly too much: any intent th
 ## Related work
 
 - [formatR](https://yihui.name/formatr/): Currently powers pretty-printing in knitr. Parses code and uses R's deparsing mechanism to emit formatted source code. Applys base R's notion of source code formatting. Has problems with certain edge cases.
-- [lintr](https://github.com/jimhester/lintr): Only detects style violations, cannot currently fix them.
-- "Reformat code" command in RStudio: Cannot be easily automated, implemented in Java. Applied style is just slightly different from the tidyverse style guide.
 - Google's [R formatter](https://github.com/google/rfmt): Aims at producing "aesthetically appealing" formatting by using an optimization approach ([technical report](https://research.google.com/pubs/pub44667.html)), requires Python.
+- "Reformat code" command in RStudio: Cannot be easily automated, implemented in Java. Applied style is just slightly different from the tidyverse style guide.
+- [lintr](https://github.com/jimhester/lintr): Only detects style violations, cannot currently fix them.
 
 All of the above solutions operate with a hard-coded notion of style which cannot be changed easily. The code is edited too heavily, or (in the case of lintr) not at all.
 
