@@ -8,7 +8,7 @@ The Sentometrics package should provide an integrated framework for textual sent
 
 ## Related work
 
-The package provides a unique framework to compute the many types of sentiment measures. The final sentiment measure is an aggregation of the many sentiment measures that exist. The R package is complementary to the packages [textmining](https://CRAN.R-project.org/package=textmining), [tm](https://CRAN.R-project.org/package=tm) and [tidytext](https://CRAN.R-project.org/package=tidytext) in terms of sentiment calculation and the [glmnet](https://CRAN.R-project.org/package=glmnetpackage) for the estimation and selection of the optimal sentiment combinations for forecasting the variable of interest.  The R package Sentometrics will have a dependence with respect to them and use their functionalities to treat the input texts and prepare them for sentiment analysis. Other packages: [RSentiment](https://github.com/cran/RSentiment) and [sentimentr](https://github.com/trinker/sentimentr).
+The package provides a unique framework to compute the many types of sentiment measures. The final sentiment measure is an aggregation of the many sentiment measures that exist. The R package is complementary to the packages [textmining](https://CRAN.R-project.org/package=textmining), [tm](https://CRAN.R-project.org/package=tm) and [tidytext](https://CRAN.R-project.org/package=tidytext). Other packages: [RSentiment](https://github.com/cran/RSentiment) and [sentimentr](https://github.com/trinker/sentimentr).
 
 ## Details of your coding project
 
@@ -25,10 +25,7 @@ Second, it has functionalities to aggregate:
 2. the various sentiment measures obtained using different methodology for the same text
 3. the sentiment at different times. 
 
-This leads to a possibly hundreds of textual sentiment based predictor variables. The crucial step is then to use the glmnet package for the estimation and selection of the optimal sentiment combinations for forecasting the variable of interest, as well as goodness of fit evaluation:
-
-1. forecast accuracy (visual and tables with different loss functions),
-2. attribution analysis of the most contributing texts to the forecast.  
+Third, it needs to have functionalities to evaluate the aggregation in terms of forecasting accuracy.
 
 The package needs to be well documented in terms of test cases and a vignette. 
 
