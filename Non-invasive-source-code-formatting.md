@@ -4,7 +4,7 @@ As the [tidyverse style guide](http://style.tidyverse.org/) puts it:
 
 > Good coding style is like correct punctuation: you can manage without it, butitsuremakesthingseasiertoread.
 
-However, existing solutions to pretty-printing R code do slightly too much: any intent the developer might have put in the formatting is usually lost after formatting. This project aims at implementing a formatting solution that only alters the formatting where this is absolutely necessary according to the style guide in effect.
+Existing solutions to pretty-printing R code do slightly too much: any intent the developer might have put in the formatting is usually lost after formatting. This project aims at implementing a formatting solution that only alters the formatting where this is absolutely necessary according to the style guide in effect.
 
 
 ## Related work
