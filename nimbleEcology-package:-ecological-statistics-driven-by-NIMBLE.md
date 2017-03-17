@@ -1,7 +1,7 @@
 ## Background
 
 A great deal of statistical analysis in ecology uses hierarchical models written in BUGS code, from which MCMC is run in WinBUGS, JAGS, or the newer package [nimble](https://cran.r-project.org/web/packages/nimble/index.html).
-These include models for capture-recapture, species occupancy of sites, spatial abundance accounting for imperfect detection and specific sampling methods such as distance sampling, and spatial capture-recapture from camera trap arrays.  Most of these models have latent states, often discrete latent states.
+Important categories of models include those for capture-recapture, species occupancy of sites, spatial abundance accounting for imperfect detection and specific sampling methods such as distance sampling, and spatial capture-recapture from camera trap arrays.  Most of these models have latent states, often discrete latent states.
 
 The R package [nimble](https://cran.r-project.org/web/packages/nimble/index.html)  provides the newest and most flexible option for running MCMC and other algorithms on models written in BUGS code.  [NIMBLE](http://r-nimble.org) provides a general hierarchical modeling programming system within R, including a compiler that generates and compiles model and algorithm-specific C++.  NIMBLE's MCMC system allows writing new samplers and customization of sampler configuration for specific models.  One can also program methods for model selection, model validation, or other goals. Finally, NIMBLE extends the BUGS language in ways that allow more flexible model construction, including definition of multiple alternative models from the same code.  Thus NIMBLE provides an appealing engine for analyses of the kinds of hierarchical models used widely in ecology.
 
