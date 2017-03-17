@@ -52,13 +52,14 @@ The resulting package is a tool that both package authors and R users can benefi
 
 ## Tests
 
-> Several tests that potential students can do to demonstrate their capabilities for this particular project. Ask some hard questions that will give you insight about how the students write code to solve problems. You'll see that the harder the questions that you ask, the easier it will be for you to choose between the students that apply for your project!
+Please file separate pull requests to the [styler](https://github.com/krlmlr/styler) repository for each test result.
 
-> Please modify the suggestions below to make them specific for your project.
-- Easy: something that any useR should be able to do, e.g. download some existing package listed in the Related Work, and run it on some example data.
-- Medium: something a bit more complicated. You can encourage students to write a script or some functions that show their R coding abilities.
-- Hard: Can the student write a package with Rd files, tests, and vigettes? If your package interfaces with non-R code, can the student write in that other language?
+- Easy: Clone the styler package, run the tests, and expand them with a few examples not yet covered. You probably want to edit `in.R` and two other files. File a pull request against the master branch of the main repository.
 
-## Solutions of tests
+- Medium: One of:
+    - Write a function `style_src` that accepts a path (default: current working directory) and formats all R files in this directory. How do you support formatting files in subdirectories?
+    - Write a small Shiny app that has a multiline text box and formats R source code entered/pasted there to another control. What happens in case of incorrect code? Can you color-highlight the formatted source code? Can the app be made reactive to respond to each change of the input text?
 
-Students, please post a link to your test results here.
+- Hard: One of:
+    - What needs to be done to fix failing package checks (`R CMD check`)? How do we continuously ensure good code quality?
+    - Describe in your own words how the output of `utils::getParseData()` can help with pretty-printing, and how this output is transformed by the proof-of-concept code? Please create a stub vignette.
