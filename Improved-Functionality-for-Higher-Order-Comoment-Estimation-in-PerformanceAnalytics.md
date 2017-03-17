@@ -44,7 +44,7 @@ Applicants have to be able to show that they have:
 * A good theoretical understanding of higher order moments, especially coskewness and cokurtosis;
 
 Students should show their motivation by following the points below:
-* Easy: Create a function to calculate the sample coskewness and cokurtosis matrices. Computation of the cokurtosismatrix of a data matrix of dimension 1000 x 50 should be at least 20 times faster than the current function PerformanceAnalytics:::M3.MM;
+* Easy: Create a function to calculate the sample coskewness and cokurtosis matrices. Computation of the cokurtosismatrix of a data matrix of dimension 1000 x 50 should be at least 20 times faster than the current function PerformanceAnalytics:::M4.MM;
 * Medium: Replicate the paper Martellini and Ziemann (2010). The estimators should be reasonably fast in dimension 50;
 * Hard: Propose a new estimation technique to estimate the coskewness and cokurtosis matrix structurally and implement it in fast-to-execute code.
 
