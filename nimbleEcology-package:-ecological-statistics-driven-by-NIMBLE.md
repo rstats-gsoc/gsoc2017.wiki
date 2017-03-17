@@ -21,7 +21,7 @@ As currently envisioned, the coding project would involve roughly the following 
 
 1. Writing a function to process high-level model formulae customized to each kind of model (similar in principle to lm or glm, etc.).  Such a function would have to process the code of a formula and expand variables into format(s) such as a model matrix for use in models created by NIMBLE from BUGS code.  It would manage the construction of a NIMBLE model object.  It would return the model object or, optionally, pass it directly on to an analysis function.
 
-2. Writing one or more quite general BUGS code files to be used by step 1.  The BUGS code must accommodate the full range of models available from model formulae in the high-level specifications of step 1.  NIMBLE's extensions to the BUGS language makes this easier by allowing conditional statements that are evaluated each time the BUGS code is processed to make a new model. 
+2. Writing one or more quite general BUGS code files to be used by step 1.  The BUGS code must accommodate the full range of models available from model formulae in the high-level specifications of step 1.  NIMBLE's extensions to the BUGS language make this easier by allowing conditional statements that are evaluated each time the BUGS code is processed to make a new model. 
 
 3. Writing functions to drive general analyses, such as MCMC, for models created by the functions of step 1.  This would use NIMBLE's MCMC configuration and customization system to assign good sampler choices to particular kinds of models.
 
