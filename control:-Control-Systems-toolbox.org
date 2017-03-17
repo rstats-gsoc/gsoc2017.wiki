@@ -51,7 +51,7 @@ engineers and scientists to use R for control systems analysis. Control engineer
 
 ** Mentors
 
-TBD
+[[mkostrun@gmail.com]Marijan Kostrun]
 
 ** Tests
 
