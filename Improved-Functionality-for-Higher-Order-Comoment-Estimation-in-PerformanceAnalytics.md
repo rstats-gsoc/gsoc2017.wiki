@@ -18,7 +18,7 @@ The comoment estimators need to work seamlessly with the full range of risk and 
 
 ## Milestones
 ### Phase 1
-A complete Rcpp(Armadillo) implementation of the shrinkage estimators and nearest comoment estimators in Boudt, Cornilly and Verdonck (2017). This includes improved implementation of the plug-in sample estimators that are currently available. The functions need to be able to handle different kinds of data input without problems.
+A complete Rcpp(Armadillo) implementation of the shrinkage estimators and nearest comoment estimators in Martellini and Ziemann (2010) and Boudt, Cornilly and Verdonck (2017). This includes improved implementation of the plug-in sample estimators that are currently available. The functions need to be able to handle different kinds of data input without problems.
 
 ### Phase 2
 The interaction with the functions in PerformanceAnalytics and PortfolioAnalytics needs to work seamlessly. In this phase we also implement any additional comoment estimators.
