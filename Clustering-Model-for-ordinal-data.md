@@ -10,9 +10,9 @@ Model-based clustering and co-clustering algorithm for ordinal data are provided
 - Create a user friendly R package.
 
 ## Project Milestones
-### Phase 1
-### Phase 2
-### Final
+##### Phase 1
+##### Phase 2
+##### Final
 
 
 ## Mentors
