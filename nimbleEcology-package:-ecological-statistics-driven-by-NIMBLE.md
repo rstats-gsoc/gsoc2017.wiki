@@ -1,4 +1,4 @@
-** Background
+## Background
 
 A great deal of statistical analysis in ecology uses hierarchical models written in BUGS code, from which MCMC is run in WinBUGS or JAGS.
 These include models for capture-recapture, species occupancy of sites, spatial abundance accounting for imperfect detection and specific sampling methods such as distance sampling, and spatial capture-recapture from camera trap arrays.  Most of these models have latent states, often discrete latent states.
@@ -9,13 +9,13 @@ A paper by [Turek et al.](https://link.springer.com/article/10.1007/s10651-016-0
 
 This project would be to build a new R package providing high-level user interfaces to many kinds of ecological models and implement the analyses internally using NIMBLE.
 
-** Related work
+## Related work
 
 There are numerous related packages, but in various ways they lack the flexibility and generality we envision.  For capture-recapture, related packages include [Mark](http://warnercnr.colostate.edu/~gwhite/mark/mark.htm) (with R interface [RMark](https://cran.r-project.org/web/packages/RMark/index.html)), R package [marked](https://cran.r-project.org/web/packages/marked/index.html), [Capture](https://www.mbr-pwrc.usgs.gov/software/capture.html), and [E-SURGE](http://www.cefe.cnrs.fr/fr/recherche/bc/bbp/1045-desc/264-logiciels).   For occupancy and abundance modeling, related packages include [PRESENCE](https://www.mbr-pwrc.usgs.gov/software/presence.shtml) and  R package [unmarked](https://cran.r-project.org/web/packages/unmarked/index.html).  For spatial capture-recapture, related packages include [oSCR](https://sites.google.com/site/spatialcapturerecapture/oscr-package) and R package [secr](https://cran.r-project.org/web/packages/secr/index.html).  
 
 The limitations of these packages are illustrated by the fact that textbooks nevertheless introduce ecologists to writing these models in BUGS code for its flexibility  (e.g. [King et al. 2009](https://www.crcpress.com/Bayesian-Analysis-for-Population-Ecology/King-Morgan-Gimenez-Brooks/p/book/9781439811870), [Royle and Dorazio 2008](http://www.sciencedirect.com/science/book/9780123740977), [Kery and Schaub 2011](http://www.sciencedirect.com/science/book/9780123870209), [Royle and Kery 2015] (https://www.mbr-pwrc.usgs.gov/pubanalysis/keryroylebook/)).  This motivates our goal of providing more efficient and more extensive tools for automating analysis of these models based on BUGS code.  NIMBLE is more flexible for writing models and algorithms and generally faster for MCMC than other packages.
 
-** Details of your coding project
+## Details of your coding project
 
 As currently envisioned, the coding project would involve roughly the following steps for each kind of model:
 
@@ -29,15 +29,15 @@ As currently envisioned, the coding project would involve roughly the following 
 
 5. Writing documentation, unit tests, and a vignette on the whole package.
 
-** Expected impact
+## Expected impact
 
 The new package will make it easier for researchers to accomplish MCMC and related methods for many ecological statistical models more efficiently that in other packages (both in terms of human time and computer time).
 
-** Mentors
+## Mentors
 
 Perry de Valpine and Daniel Turek
 
-** Tests
+## Tests
 
 Since we have identified a student for this project, we do not invite completion of tests by others.
 
