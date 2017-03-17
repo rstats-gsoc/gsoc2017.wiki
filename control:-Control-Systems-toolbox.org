@@ -8,8 +8,7 @@ In recent times, control theory is carried out in the state space, and can deal 
 This overcomes the limitations of classical control theory in more sophisticated design problems.
 Control techniques today are mostly implemented through computers often as embedded systems.
 
-Control engineering has an essential role in a wide range of control systems, from simple household washing machines to 
-high-performance F-16 fighter aircraft. It seeks to understand physical systems, using mathematical modeling, 
+Control engineering has an essential role in a wide range of control systems, from simple household washing machines to high-performance F-16 fighter aircraft. It seeks to understand physical systems, using mathematical modeling, 
 in terms of inputs, outputs and various components with different behaviors, 
 use control systems design tools to develop controllers for those systems and implement controllers in 
 physical systems employing available technology. 
