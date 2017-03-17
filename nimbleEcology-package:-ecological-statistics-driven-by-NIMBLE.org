@@ -1,4 +1,4 @@
-## Background
+** Background
 
 A great deal of statistical analysis in ecology uses hierarchical models written in BUGS code, from which MCMC is run in WinBUGS or JAGS.
 These include models for capture-recapture, species occupancy of sites, spatial abundance accounting for imperfect detection and specific sampling methods such as distance sampling, and spatial capture-recapture from camera trap arrays.  Most of these models have latent states, often discrete latent states.
