@@ -35,7 +35,8 @@ The new package will make it easier for researchers to accomplish MCMC and relat
 
 ## Mentors
 
-Perry de Valpine and Daniel Turek
+* [Perry de Valpine](https://nature.berkeley.edu/~pdevalpine/) <pdevalpine@berkeley.edu>
+* [Daniel Turek](http://danielturek.weebly.com/) <dbt1@williams.edu>
 
 ## Tests
 
