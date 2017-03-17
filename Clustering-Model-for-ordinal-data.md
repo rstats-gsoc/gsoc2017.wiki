@@ -1,10 +1,6 @@
 Background
 
-Co-clustering model for ordinal data model-based co-clustering algorithm for ordinal data is presented. This
-algorithm relies on the latent block model using the BOS model (Biernacki and Jacques,
-2015, Stat. Comput.) for ordinal data and a SEM-Gibbs algorithm for inference. Numerical
-experiments on simulated data illustrate the efficiency of the inference strategy.
-(http://papersjds16.sfds.asso.fr/submission_109.pdf)
+Model-based clustering and co-clustering algorithm for ordinal data are provided. These algorithms relie on the BOS model (Biernacki and Jacques, 2015, Stat. Comput.) for ordinal data and a SEM-Gibbs algorithm for inference. (https://hal.inria.fr/hal-01448299)
 
 Scope
 
