@@ -46,8 +46,9 @@ The resulting package is a tool that both package authors and R users can benefi
 
 > Each project needs 2 mentors. One should be an expert R programmer with previous package development experience, and the other can be a domain expert in some other field or application area (optimization, bioinformatics, machine learning, data viz, etc). Ideally one of the two mentors should have previous experience with GSOC (either as a student or mentor).
 
-1. [Kirill Müller](https://github.com/krlmlr)
-2. [Yihui Xie](https://github.com/yihui)
+1. [Kirill Müller](https://github.com/krlmlr) has a computer science background and has been using R since 2012. He maintains and has developed several CRAN packages and is an active contributor to the tidyverse.
+2. [Yihui Xie](https://github.com/yihui) has authored knitr, bookdown, formatR, highr, shiny, and a great many other R packages.
+
 
 ## Tests
 
