@@ -15,7 +15,7 @@ Model-based clustering and co-clustering algorithm for ordinal data are provided
 #### Final
 
 
-** Mentors
+## Mentors
 
 Please get in touch with [Julien JACQUES](https://eric.univ-lyon2.fr/~jjacques/) and [BIERNACKI Christophe](http://math.univ-lille1.fr/~biernack/) for this project.
 ## Tests
