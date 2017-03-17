@@ -22,7 +22,7 @@ All of the above solutions operate with a hard-coded notion of style which canno
 
 ## Details of your coding project
 
-A [proof of concept](https://github.com/krlmlr/styler) is able to add/remove whitespace around operators, but currently cannot fix broken indentation. The project will aim at getting this draft ready for production, and show its utility by reformatting several existing mid-size R packages. The package tests should be enhanced to cover all important use cases; test-driven development looks like a good strategy for this project anyway.
+A [proof of concept](https://github.com/krlmlr/styler) is able to add/remove whitespace around operators, but currently cannot fix broken indentation. The project will aim at getting this draft ready for production, and show its utility by reformatting several existing mid-size R packages and analysis scripts. The package tests should be enhanced to cover all important use cases; test-driven development looks like a good strategy for this project anyway.
 
 The package will support formatting entire R packages, formatting entire R source trees, and checking consistent formatting. Development will focus primarily on implementing the tidyverse style guide, but these rules should be implemented in a way that allows for replacement with rules that support other coding conventions.
 
@@ -30,14 +30,17 @@ All functions will be documented, and a short vignette will demonstrate how to u
 
 Further extensions are possible:
 
-- Support for a second, third, ... style guide
+- Support for a [second](https://lorenzwalthert.github.io/bonousu/code-style-guide.html), third, ... style guide
 - A Shiny application that allows previewing formatted source code
-- Support for scripts with with wide characters (requiring two columns in a fixed-width font)
+- Configuration: Selection of a particular style guide for a codebase
+- Support for scripts with with wide characters (requiring two or more columns in a fixed-width font) or zero-width characters
+- IDE integration (RStudio, emacs-ess, ...)
 
 
 ## Expected impact
 
-> Mentors, please explain how this project will produce a useful package for the R community.
+The resulting package is a tool that both package authors and R users can benefit from, especially in collaborative settings. Package authors gain a simple tool to define how their code should look like, and check/enforce this style. R users can effortlessly format their scripts with a style guide of their choice, this will simplify future understanding of the scripts.
+
 
 ## Mentors
 
