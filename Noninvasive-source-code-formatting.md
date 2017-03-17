@@ -57,7 +57,8 @@ Please file separate pull requests to the [styler](https://github.com/krlmlr/sty
 - Easy: Clone the styler package, run the tests, and expand them with a few examples not yet covered. You probably want to edit `in.R` and two other files. File a pull request against the master branch of the main repository.
 
 - Medium: One of:
-    - Write a function `style_src` that accepts a path (default: current working directory) and formats all R files in this directory. How do you support formatting files in subdirectories?
+    - Write a function `style_src()` that accepts a path (default: current working directory) and formats all R files in this directory. How do you support formatting files in subdirectories?
+    - Write a function `check_pkg_style()` that merely checks if the source files in a package are formatted correctly. How does this function interact with testthat or other test suites?
     - Write a small Shiny app that has a multiline text box and formats R source code entered/pasted there to another control. What happens in case of incorrect code? Can you color-highlight the formatted source code? Can the app be made reactive to respond to each change of the input text?
 
 - Hard: One of:
