@@ -4,11 +4,15 @@ As the [tidyverse style guide](http://style.tidyverse.org/) puts it:
 
 > Good coding style is like correct punctuation: you can manage without it, butitsuremakesthingseasiertoread.
 
-Especially in collaborative projects, a consistent coding style helps communicate the code's intent. A style guide helps defining how code should look like before it's accepted in the main development branch. This can be a document, or (much more comfortable) a facility that automatically formats the code according to that style guide.
+Especially in collaborative projects, a consistent coding style helps communicate the code's intent. A style guide helps defining how code should look like before it's accepted in the main development branch. This can be a document, or a facility that automatically formats the code according to that style guide.¹
 
 However, existing solutions to pretty-printing R code do slightly too much: any intent the developer might have put in the formatting is usually lost after pretty-printing. This project aims at implementing a pretty-printing solution that only alters the formatting where this is absolutely necessary according to the style guide in effect.
 
 The general idea is to use the information in the parse tree (obtained from [`utils::getParseData()`](https://www.rdocumentation.org/packages/utils/versions/3.3.2/topics/getParseData)) to add/remove whitespace and line breaks as dictated by the style guide, but leave everything else untouched. The result will be code formatted according to the style guide with minimal differences to the original formatting.
+
+---
+
+¹:  Experience with dplyr's C++ code has shown that an automatic formatter (astyle) integrated in the package's test suite greatly simplifies the task of keeping the code in shape, and also allows to revert poor style choices easily by changing the astyle configuration. However, good pretty-printing requires a notion of the language's syntax, adapting existing pretty-printers for other languages to R seems difficult.
 
 
 ## Related work
