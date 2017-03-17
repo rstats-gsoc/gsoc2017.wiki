@@ -7,7 +7,7 @@ The R package [nimble](https://cran.r-project.org/web/packages/nimble/index.html
 
 A paper by [Turek et al.](https://link.springer.com/article/10.1007/s10651-016-0353-z) (available on arXiv [here](https://arxiv.org/abs/1601.02698) ) illustrates the flexibility of NIMBLE for capture-recapture models by embedding hidden Markov models (HMMs) explicitly in BUGS code.  This uses NIMBLE's extension to the BUGS language of allowing new distributions and functions to be written in R (as nimbleFunctions), used in BUGS, and automatically compiled via C++.  This paper shows improved performance compared to JAGS ranging from minor to multiple orders-of-magnitude.
 
-This project would be to build a new R package providing high-level user interfaces to many kinds of ecological models and implement the analyses internally using NIMBLE.
+This project would be to build a new R package providing high-level user interfaces to many kinds of ecological models and implementing the analyses internally using NIMBLE.
 
 ## Related work
 
