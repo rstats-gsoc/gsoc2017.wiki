@@ -4,7 +4,7 @@ As the [tidyverse style guide](http://style.tidyverse.org/) puts it:
 
 > Good coding style is like correct punctuation: you can manage without it, butitsuremakesthingseasiertoread.
 
-Especially in collaborative projects, a consistent coding style helps communicate the code's intent. A style guide helps defining how code should look like before it's accepted in the main development branch. This can be a document, or a facility that automatically formats the code according to that style guide.¹
+Especially in collaborative projects, a consistent coding style helps communicate the code's intent. A style guide helps defining how code should look like before it's accepted in the main development branch. This can be a document, or a facility that automatically formats the code according to that style guide; of course the latter is much more comfortable.¹
 
 However, existing solutions to pretty-printing R code do slightly too much: any intent the developer might have put in the formatting is usually lost after pretty-printing. This project aims at implementing a pretty-printing solution that only alters the formatting where this is absolutely necessary according to the style guide in effect.
 
