@@ -21,7 +21,7 @@ With the experience of GSOC 2016 we will start with a larger team (other open so
  - Now - April : Adding prove of concepts of the Firebase integration into Shiny and IoT applications. 
  - April - June : Writing and implementing (including unit test) the various firebase connecting functions
  - June - July : Adding the s4 classes/functions to the FireData package & writing Vignettes/Documentation
- - July - August : Finishing up the FireData package with focus on OS compatibility testing and identifiying and fixing weakpoints of the package. 
+ - July - August : Finishing up the FireData package with focus on OS compatibility testing and identifiying and possible fixing weakpoints of the package. 
 
 ##### Expected impact
 
@@ -33,10 +33,13 @@ The final product, the FireData package, will connect two great environments wit
 
 Daily submits to the github repo. The project will be started in a test-driven fashion by writing "testhat" tests for every method implemented. For the Firebase testing we will accordingly create a test database (firebase allows to upload xml database mirrors which correspond to real db environments). 
 
+##### Risks/Challenges & opportunities:
+
+Implementing the 3rd party Firebase API can always bear the challenge of sudden new features or changes to its functionality. Due to the size of firebase and the versioning we are pretty sure to complete the task staying at the same firebase version (firebase 2/firebase3 had breaking changes). One opportunity is that ar ecent change added for firebase function calls which are especially interesting for our project as it allows firebase to trigger on certain data events to send data to R applications.  
 
 ##### Proof of concept / Test for the student: 
 
- - A tutorial on Shiny & Firebase Logins written by the student https://r.codes/ItemPreview/-KaLAwn-zqMgARFUnxpo
+ - A tutorial on Shiny & Google Firebase Logins written by the student https://r.codes/ItemPreview/-KaLAwn-zqMgARFUnxpo
  - proof that student can create R packages with roxygen2 and devtools: https://github.com/Kohze/Discovr
 
 (the R server side Firebase proof will be added soon)
