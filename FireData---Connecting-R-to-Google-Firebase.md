@@ -1,3 +1,7 @@
+**Project Title:** FireData: Connecting R to Google Firebase
+**short title:** Creating a Firebase API
+
+
 ##### Background
 
 Persistent Data Storage and transfer with R can be complicated and time consuming. While there are great packages to connect R to DBs like mySQL/sqlLite/postgreSQL those databases itself need to be hosted and maintained. To implement a DB based login system in Shiny now probably takes 2 weeks of work to get it done in a secure way, and a IoT project for data collection requires a 24/7 running server. 
@@ -15,9 +19,9 @@ Google Firebase on the contrary is more sophisticated than simple PUT/POST reque
 With the experience of GSOC 2016 we will start with a larger team (other open source developers signaled it would help to improve their own DB experience working with R and Shiny) to get the FireData package CRAN ready before the September deadline.
 
  - Now - April : Adding prove of concepts of the Firebase integration into Shiny and IoT applications. 
- - April - June : Writing and implementing the various firebase connecting functions
- - June - July : Adding the functions to the FireData package & writing Vignettes/Documentation
- - July - August : Finishing FireData and getting it CRAN ready. 
+ - April - June : Writing and implementing (including unit test) the various firebase connecting functions
+ - June - July : Adding the s4 classes/functions to the FireData package & writing Vignettes/Documentation
+ - July - August : Finishing up the FireData package with focus on OS compatibility testing and identifiying and fixing weakpoints of the package. 
 
 ##### Expected impact
 
@@ -25,10 +29,15 @@ R is one of the strongest players in data science. The aim is to connect its str
 
 The final product, the FireData package, will connect two great environments with each other. When we succeed to make it stable & intuitive alot of projects will be build ontop of it. 
 
+##### Management of Coding Project
+
+Daily submits to the github repo. The project will be started in a test-driven fashion by writing "testhat" tests for every method implemented. For the Firebase testing we will accordingly create a test database (firebase allows to upload xml database mirrors which correspond to real db environments). 
+
 
 ##### Proof of concept / Test for the student: 
 
  - A tutorial on Shiny & Firebase Logins written by the student https://r.codes/ItemPreview/-KaLAwn-zqMgARFUnxpo
+ - proof that student can create R packages with roxygen2 and devtools: https://github.com/Kohze/Discovr
 
 (the R server side Firebase proof will be added soon)
 
@@ -41,7 +50,19 @@ Lindolfo Pedraza, MA. (Database and API specialist) | lindolfo.pedraza@gmail.com
 
 ##### Student
 
-Robin Kohze | https://github.com/Kohze | Master student at the Radboud University | Project leader of https://R.Codes | robin@kohze.com
+Robin Kohze | https://github.com/Kohze | Master student at the Radboud University | Project leader of https://R.Codes | robin@kohze.com | GSOC student of 2016 for the discovr package 
+
+Student affiliation:
+* Institution: Radboud University Nijmegen
+* Program: Medical Epigenomics
+* Stage of completion: Master | 1st year 
+* Contact to verify: Can provide official documents
+
+
+
+
+
+
 
 
 
