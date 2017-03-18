@@ -46,7 +46,7 @@ Implementing the 3rd party Firebase API can always bear the challenge of sudden 
 
 ##### Mentors
 
-Samuel Schmidt, Ph.D . (has GSOC Mentor experience). | schmidt@glycosearch.com
+Samuel Schmidt, Ph.D . (has GSOC Mentor experience). | samuelschmidt218@gmail.com
 
 Lindolfo Pedraza, MA. (Database and API specialist) | lindolfo.pedraza@gmail.com
 
