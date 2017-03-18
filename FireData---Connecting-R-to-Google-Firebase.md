@@ -36,7 +36,7 @@ Daily submits to the github repo. The project will be started in a test-driven f
 
 ##### Risks/Challenges & opportunities:
 
-Implementing the 3rd party Firebase API can always bear the challenge of sudden new features or changes to its functionality. Due to the size of firebase and the versioning we are pretty sure to complete the task staying at the same firebase version (firebase 2/firebase3 had breaking changes). One opportunity is that ar ecent change added for firebase function calls which are especially interesting for our project as it allows firebase to trigger on certain data events to send data to R applications.  
+Implementing the 3rd party Firebase API can always bear the challenge of sudden new features or changes to its functionality. Due to the large userbase of firebase and the versioning we are pretty sure to complete the task staying at the same firebase version (firebase 2/firebase3 had breaking changes). One opportunity is that a recent change added firebase function calls which are especially interesting for our project as it allows firebase to trigger on certain data events to send data to R applications.  
 
 ##### Required Skills
 
