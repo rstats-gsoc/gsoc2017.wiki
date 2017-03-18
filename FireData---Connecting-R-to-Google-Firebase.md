@@ -57,7 +57,7 @@ Lindolfo Pedraza, MA. (Database and API specialist) | lindolfo.pedraza@gmail.com
 
 ##### Student
 
-Robin Kohze | robin@kohze.com
+Robin Kohze | pi2robin@gmail.com
 
 https://github.com/Kohze | Project leader of https://R.Codes | GSOC student of 2016 with the discovr package 
 
