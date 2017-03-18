@@ -1,6 +1,8 @@
 ## Background
 
-Forecasting economic and financial variables based on the sentiment expressed in the qualitative information available in a large number of texts is a challenging endeavor. It requires transforming the words in the texts into a meaningful sentiment qualification. Then it requires to aggregate the sentiment into an overall sentiment, and importantly aggregate the sentiment values per text per data into a reliable prediction of the variable of interest. There is a voluminous literature on methods of sentiment qualification, sentiment aggregation and the use of sentiment to forecast. Researchers present their contribution often by focusing on only one component, while the practical use of text-based forecasting by deciphering the sentiment in the text that is informative of the variable to forecast requires an integrated approach that can handle with the large dimensionality of the possible sentiment values that can be constructed. 
+Forecasting economic and financial variables based on the sentiment expressed in the qualitative information available in a large number of texts is a challenging endeavor. The first step of transforming the words in the texts into a meaningful sentiment qualification is available in R in several packages. The sentometrics package is about the multivariate time series modeling needed to predict the variable of interest based on the possibly thousands of sentiment values that are potentially relevant. It requires to aggregate cross-sectionally and through time in an optimized manner that is still transparent. 
+
+There is a voluminous literature on methods of sentiment qualification, sentiment aggregation and the use of sentiment to forecast. Researchers present their contribution often by focusing on only one component, while the practical use of text-based forecasting by deciphering the sentiment in the text that is informative of the variable to forecast requires an integrated approach that can handle with the large dimensionality of the possible sentiment values that can be constructed. 
 
 Ardia, Boudt and Bluteau have built a first version of the code to achieve this. The objective of the Sentometrics GSOC project is to transform this code into a user-friendly package called “Sentometrics”.   
 
@@ -8,7 +10,7 @@ The Sentometrics package should provide an integrated framework for textual sent
 
 ## Related work
 
-The package provides a unique framework to compute the many types of sentiment measures. The final sentiment measure is an aggregation of the many sentiment measures that exist. The R package is complementary to the packages [textmining](https://CRAN.R-project.org/package=textmining), [tm](https://CRAN.R-project.org/package=tm) and [tidytext](https://CRAN.R-project.org/package=tidytext). Other packages: [RSentiment](https://github.com/cran/RSentiment) and [sentimentr](https://github.com/trinker/sentimentr).
+The package provides a unique framework to compute the many types of sentiment measures. The final sentiment measure is an aggregation of the many sentiment measures that exist. The R package sentometrics starts with the end results of the existing packages [textmining](https://CRAN.R-project.org/package=textmining), [tm](https://CRAN.R-project.org/package=tm) and [tidytext](https://CRAN.R-project.org/package=tidytext), and is thus complementary to them. Other packages: [RSentiment](https://github.com/cran/RSentiment) and [sentimentr](https://github.com/trinker/sentimentr).
 
 ## Details of your coding project
 
@@ -22,10 +24,12 @@ First, it can produce attributes to the texts included in the corpus of text pro
 
 Second, it has functionalities to aggregate:
 1. the words into a sentiment per text,
+2. the sentiment across texts based on the text attributes (e.g. sentiment value, topic)
 2. the various sentiment measures obtained using different methodology for the same text
-3. the sentiment at different times. 
+3. the sentiment at different times (exponentially weighted, almon weights,..). 
+The aggregation functionality can be user set(e.g. specify equal-weighting or exponential weighted) and/or optimized to achieve the highest forecasting performance. 
 
-Third, it needs to have functionalities to evaluate the aggregation in terms of forecasting accuracy.
+Third, it needs to have functionalities to evaluate the aggregation in terms of forecasting accuracy, as well as clear output in terms of estimated model and validation.
 
 The package needs to be well documented in terms of test cases and a vignette. 
 
