@@ -10,6 +10,10 @@ This project aims at making this beta package a package which is submittable to 
 
 The R package [[https://cran.r-project.org/web/packages/rioja/index.html][rioja]] implements a similar algorithm (it takes dist objects as an input and uses either Ward criterion or single linkage criterion). This algorithm does not scale well with ~p~, as it is quadratic in both time and space.
 
+** Required skills
+
+Besides good expertise in R and C++ programming, this project requires strong knowledge about hierarchical clustering and mathematical background on similarity / dissimilarity and Euclidean distances
+
 ** Details of your coding project
 
 The package needs:
