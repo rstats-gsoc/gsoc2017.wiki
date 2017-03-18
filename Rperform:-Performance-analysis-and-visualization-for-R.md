@@ -46,14 +46,7 @@ for the R community.
 
 ## Tests
 
-
-
-Several tests that potential students can do to demonstrate their capabilities for this particular project.
-Ask some hard questions that will give you insight about how the students write code to solve problems. You'll see that the harder the questions that you ask, the easier it will be for you to choose between the students that apply for your project!
- Please modify the suggestions below to make them specific for your project.
-- Easy: something that any useR should be able to do, e.g. download some existing package listed in the Related Work, and run it on some example data.
-- Medium: something a bit more complicated. You can encourage students to write a script or some functions that show their R coding abilities.
-- Hard: Can the student write a package with Rd files, tests, and vigettes? If your package interfaces with non-R code, can the student write in that other language?
+- Easy: Install Rperform package and recreate this [example](https://github.com/analyticalmonk/Rperform/wiki/Plotting-package-metrics-with-Rperform#commits-on-a-single-branch) from [Rperform's wiki page](https://github.com/analyticalmonk/Rperform/wiki/Plotting-package-metrics-with-Rperform) for a fresh fork of the [stringr](https://github.com/tidyverse/stringr) package. Only 
 
 ## Solutions of tests
 
