@@ -41,7 +41,7 @@ Students, please look for a project that interests you in the table below. Befor
 | [[Portfolio Construction and Risk Management with Unequal Returns Histories]]   |         | potential student                   | Yindeng Jiang, R Douglas Martin, Peter Carl                 | |
 | [[Parser for Biodiversity checklists]]   |         | Need student                   | [[https://github.com/vijaybarve][Vijay Barve]], Rohit George, Thomas V., Narayani Barve                 | |
 | [[Noninvasive source code formatting]]   |         | Have student                   | [[https://github.com/krlmlr][Kirill Müller]], [[https://github.com/yihui][Yihui Xie]]                 | |
-| [[https://github.com/rstats-gsoc/gsoc2017/wiki/Rperform:-Performance-analysis-and-visualization-for-R][Rperform: Performance analysis and visualization for R]]   |         | Need 1 mentor, need student                   | [[https://github.com/krlmlr][Akash Tandon]]   |     shell scripting        |
+| [[https://github.com/rstats-gsoc/gsoc2017/wiki/Rperform:-Performance-analysis-and-visualization-for-R][Rperform: Performance analysis and visualization for R]]   |         | Need 1 mentor, need student                   | [[https://github.com/krlmlr][Akash Tandon]]   |     shell scripting, possibly Javascript        |
 | [[https://github.com/rstats-gsoc/gsoc2017/wiki/Estimating-the-empirical-Cluster-Tree][Estimating the empirical Cluster Tree]] | |  Need 1 mentor, Have Student | [[https://github.com/mhahsler][Michael Hahsler]]  | C++/Rcpp
 
 Project ideas have a 'Status' column which describes the current status of mentor and student interest. 
