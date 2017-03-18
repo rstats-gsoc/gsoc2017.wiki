@@ -32,6 +32,8 @@ Some potentially useful features are:
 
 * _Improve test suite and increase code coverage_: Rperform currently lacks adequate number of unit tests. With increased functionality, working on this aspect will become even more important.
 
+* _Make package CRAN-ready_: The package, at the end of the project, should pass R CMD CHECK.
+
 
 ## Expected impact
 
