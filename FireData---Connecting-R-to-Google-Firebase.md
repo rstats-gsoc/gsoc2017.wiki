@@ -61,7 +61,7 @@ Lindolfo Pedraza, MA. (Database and API specialist) | lindolfo.pedraza@gmail.com
 
 Robin Kohze | robin@kohze.com
 
-https://github.com/Kohze | Project leader of https://R.Codes |  | GSOC student of 2016 with the discovr package 
+https://github.com/Kohze | Project leader of https://R.Codes | GSOC student of 2016 with the discovr package 
 
 Student affiliation:
 * Institution: Radboud University Nijmegen
