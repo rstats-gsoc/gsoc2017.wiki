@@ -38,10 +38,15 @@ Daily submits to the github repo. The project will be started in a test-driven f
 
 Implementing the 3rd party Firebase API can always bear the challenge of sudden new features or changes to its functionality. Due to the size of firebase and the versioning we are pretty sure to complete the task staying at the same firebase version (firebase 2/firebase3 had breaking changes). One opportunity is that ar ecent change added for firebase function calls which are especially interesting for our project as it allows firebase to trigger on certain data events to send data to R applications.  
 
+##### Required Skills
+
+Knowledge of noSQL databases (Google Firebase is a noSQL database), experience with package development (roxygen2) including unit testing (testhat) and S4 Classes. In addition a general understanding of APIs & server architecture is required.  
+
 ##### Proof of concept / Test for the student: 
 
  - A tutorial on Shiny & Google Firebase Logins written by the student https://r.codes/ItemPreview/-KaLAwn-zqMgARFUnxpo
  - proof that student can create R packages with roxygen2 and devtools: https://github.com/Kohze/Discovr
+ - proof that student can create unit tests (testhat package) https://github.com/Kohze/misc/tree/master/unitTesting
 
 (the R server side Firebase proof will be added soon)
 
@@ -54,19 +59,12 @@ Lindolfo Pedraza, MA. (Database and API specialist) | lindolfo.pedraza@gmail.com
 
 ##### Student
 
-Robin Kohze | https://github.com/Kohze | Project leader of https://R.Codes | robin@kohze.com | GSOC student of 2016 with the discovr package 
+Robin Kohze | robin@kohze.com
+
+https://github.com/Kohze | Project leader of https://R.Codes |  | GSOC student of 2016 with the discovr package 
 
 Student affiliation:
 * Institution: Radboud University Nijmegen
 * Program: Medical Epigenomics
 * Stage of completion: Master | 1st year 
 * Contact to verify: Can provide official documents
-
-
-
-
-
-
-
-
-
