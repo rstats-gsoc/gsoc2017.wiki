@@ -48,8 +48,6 @@ Knowledge of noSQL databases (Google Firebase is a noSQL database), experience w
  - proof that student can create R packages with roxygen2 and devtools: https://github.com/Kohze/Discovr
  - proof that student can create unit tests (testhat package) https://github.com/Kohze/misc/tree/master/unitTesting
 
-(the R server side Firebase proof will be added soon)
-
 ##### Mentors
 
 Samuel Schmidt, Ph.D . (has GSOC Mentor experience). | samuelschmidt218@gmail.com
