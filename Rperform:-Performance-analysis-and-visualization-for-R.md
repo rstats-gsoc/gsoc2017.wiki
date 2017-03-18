@@ -30,7 +30,7 @@ Some potentially useful features are:
     * Make the plots interactive. Hovering over a datapoint provides details about the commit such as date, author, etc.
 
 
-* _Development of a test suite_: Rperform currently lacks adequate number of unit tests. With increased functionality, working on this aspect will become even more important.
+* _Improve test suite and increase code coverage_: Rperform currently lacks adequate number of unit tests. With increased functionality, working on this aspect will become even more important.
 
 
 ## Expected impact
