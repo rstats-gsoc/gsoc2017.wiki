@@ -17,7 +17,7 @@ The general idea is to use the information in the parse tree (obtained from [`ut
 
 ## Related work
 
-- [formatR](https://yihui.name/formatr/): Currently powers pretty-printing in knitr. Parses code and uses R's deparsing mechanism to emit formatted source code. Applys base R's notion of source code formatting. Has problems with certain edge cases.
+- [formatR](https://yihui.name/formatr/): Currently powers pretty-printing in knitr. Parses code and uses R's deparsing mechanism to emit formatted source code. Applys base R's notion of source code formatting. Has problems with certain edge cases, and cannot reliably restrict the width of the formatted output.
 - Google's [R formatter](https://github.com/google/rfmt): Aims at producing "aesthetically appealing" formatting by using an optimization approach ([technical report](https://research.google.com/pubs/pub44667.html)), requires Python.
 - "Reformat code" command in RStudio: Cannot be easily automated, implemented in Java. Applied style is just slightly different from the tidyverse style guide.
 - [lintr](https://github.com/jimhester/lintr): Only detects style violations, cannot currently fix them.
@@ -34,10 +34,11 @@ All functions will be documented, and a short vignette will demonstrate how to u
 
 Further extensions are possible:
 
+- Support for breaking lines wider than a given number of characters
 - Support for a [second](https://lorenzwalthert.github.io/bonousu/code-style-guide.html), third, ... style guide
 - A Shiny application that allows previewing formatted source code for different style guides
 - IDE integration (RStudio, emacs-ess, ...)
-- Support for scripts with with wide characters (requiring two or more columns in a fixed-width font) or zero-width characters
+- Support for scripts with wide characters (requiring two or more columns in a fixed-width font) or zero-width characters
 - Configuration: Selection of a particular style guide for a codebase
 - Extensibility: How can third parties define their own style guide?
 - Recognition: Can we automatically select a style guide that best fits a given codebase?
