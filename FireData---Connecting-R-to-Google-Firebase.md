@@ -2,9 +2,6 @@
 
 **short title:** Creating a Firebase API
 
-**Project Idea Page** https://github.com/Kohze/FireData
-
-
 ##### Background
 
 Persistent Data Storage and transfer with R can be complicated and time consuming. While there are great packages to connect R to DBs like mySQL/sqlLite/postgreSQL those databases itself need to be hosted and maintained. To implement a DB based login system in Shiny now probably takes 2 weeks of work to get it done in a secure way, and a IoT project for data collection requires a 24/7 running server. 
