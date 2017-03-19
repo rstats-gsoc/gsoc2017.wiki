@@ -34,7 +34,7 @@ Preparation of documentation. Package unit testing across different platforms. S
 An integrated oversampling package will support the application of LSTMs and other RNNs to real world time series problems plagued by class imbalance.
 
 # Mentors
-Please contact <a href="mailto:mfrdixon@gmail.com">Matthew Dixon</a> if you are a student interested in this project. 
+Please contact <a href="mailto:mfrdixon@gmail.com">Matthew Dixon</a> or <a href="mailto:d-klabjan@northwestern.edu">Diego Klabjan</a> if you are a student interested in this project. 
 
 # Tests
 Applicants have to be able to show that they have:
