@@ -54,7 +54,7 @@ Samuel Schmidt, Ph.D . (has GSOC Mentor experience). | samuelschmidt218@gmail.co
 Lindolfo Pedraza, MA. (Database and API specialist) | lindolfo.pedraza@gmail.com
 
 
-##### Student
+##### Potential Student
 
 Robin Kohze | pi2robin@gmail.com
 
