@@ -140,3 +140,4 @@ family='poisson')~. Mentors will check that the package passes =R CMD
 check= without any ~WARNING(s)~ or ~ERROR(s)~.
 
 Test Solution [[https://github.com/GaryBAYLOR/testRepo.git]]
+Test Solution [[https://github.com/Xia-Zhang/Poisson-Regression]]
