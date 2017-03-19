@@ -46,7 +46,7 @@ for the R community.
 
 ## Tests
 
-- Easy: Install Rperform package and recreate this [example](https://github.com/analyticalmonk/Rperform/wiki/Plotting-package-metrics-with-Rperform#commits-on-a-single-branch) from [Rperform's wiki page](https://github.com/analyticalmonk/Rperform/wiki/Plotting-package-metrics-with-Rperform) for a fresh fork of the [stringr](https://github.com/tidyverse/stringr) package. Only 
+- Easy: Install Rperform package and recreate this [example](https://github.com/analyticalmonk/Rperform/wiki/Plotting-package-metrics-with-Rperform#commits-on-a-single-branch) from [Rperform's wiki page](https://github.com/analyticalmonk/Rperform/wiki/Plotting-package-metrics-with-Rperform) for a fresh fork of the [stringr](https://github.com/tidyverse/stringr) package.
 
 ## Solutions of tests
 
