@@ -142,3 +142,5 @@ check= without any ~WARNING(s)~ or ~ERROR(s)~.
 Test Solution [[https://github.com/GaryBAYLOR/testRepo.git]]
 
 Test Solution [[https://github.com/Xia-Zhang/Poisson-Regression]]
+
+Test Solution [[https://github.com/aditya2410/POISSON_Regresssion]]
