@@ -2,7 +2,7 @@
 
 There exists various tools and software to help developers across different languages [test the performance](https://en.wikipedia.org/wiki/Profiling_%28computer_programming%29) of their code. This analysis can be performed in terms of quantifiable metrics such as time, memory, etc. R, however, lacks a standard tool for performance testing R packages. [Rperform](https://github.com/analyticalmonk/Rperform) had started as a [GSoC 2015 project](https://github.com/rstats-gsoc/gsoc2015/wiki/Test-timings-on-Travis) and was again accepted in [GSoC 2016](https://github.com/rstats-gsoc/gsoc2016/wiki/Rperform:-Performance-analysis-of-R-package-code).
 From its README, 
-> Rperform is an R package that makes it easy for R package developers to track quantitative performance metrics of their code, over time. It focuses on providing changes, related to time and memory, brought over in the package’s performance metrics over subsequent development versions and across git branches. Also, you can use Rperform with travis-ci to do performance testing during your travis build by adding some sample scripts to your git repository.
+> Rperform is a package that allows R developers to track quantitative performance metrics of their code. It focuses on providing changes in a package’s performance metrics, related to runtime and memory, over different git versions and across git branches. Rperform can be integrated with Travis-CI to do performance testing during Travis builds by making changes to the repo's .travis.yml file. It can prove to be particularly useful while measuring the possible changes which can be introduced by a pull request (PR).
 
 
 ## Related work
