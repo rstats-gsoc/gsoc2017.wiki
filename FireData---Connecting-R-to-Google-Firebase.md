@@ -60,8 +60,3 @@ Robin Kohze | pi2robin@gmail.com
 
 https://github.com/Kohze | Project leader of https://R.Codes | GSOC student of 2016 with the discovr package 
 
-Student affiliation:
-* Institution: Radboud University Nijmegen
-* Program: Medical Epigenomics
-* Stage of completion: Master | 1st year 
-* Contact to verify: Can provide official documents
