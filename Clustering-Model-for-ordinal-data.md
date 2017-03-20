@@ -11,9 +11,13 @@ Model-based clustering and co-clustering algorithm for ordinal data are provided
 
 ## Project Milestones
 #### Phase 1
-#### Phase 2
-#### Final
+Optimise execution time by refactoring code using RcppAmardillo package. For this, a preliminary phase of tests should find the most computationally heavy part of the inference algorithm.
 
+#### Phase 2
+Compile the code in ordre to create a R package. The package should be easy of use for non specialists, fast, and provide useful output and graphical representations of the results.
+
+#### Final
+The results should be presented through a Shiny interface, in which the user can move into the solution space by changing the number of clusters.
 
 ## Mentors
 
@@ -21,3 +25,5 @@ Please get in touch with [Julien JACQUES](https://eric.univ-lyon2.fr/~jjacques/)
 ## Tests
 
 ## References
+[1] C. Biernacki and J. Jacques (2016), Model-based clustering of multivariate ordinal data relying on a stochastic binary search algorithm, Statistics and Computing, 26 [5], 929-943
+[2] J.Jacques and C.Biernacki (2017), Model-based co-clustering for ordinal data, Preprint HAL n°01448299
