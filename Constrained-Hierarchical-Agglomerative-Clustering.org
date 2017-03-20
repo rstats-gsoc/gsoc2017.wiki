@@ -1,6 +1,6 @@
 ** Background
 
-Constrained HAC is hierarchical agglomerative clustering in which each observation is associated to a position, and the clustering is constrained so as only adjacent clusters are merged. These methods are useful in various application fields, including ecology (Quaternary data) and bioinformatics (e.g. in Genome-Wide Association Studies (GWAS), see [[https://doi.org/10.1186/s12859-015-0556-6]]). However, the complexity of constrained HAC is intrinsically quadratic in the number ~p~ of items to cluster. In common situations where ~p~ is of the order of 10^5-10^6, this algorithm is not applicable. 
+Constrained HAC is hierarchical agglomerative clustering in which each observation is associated to a position, and the clustering is constrained so as only adjacent clusters are merged. These methods are useful in various application fields, including ecology (Quaternary data) and bioinformatics (e.g. in Genome-Wide Association Studies (GWAS), see [[https://doi.org/10.1186/s12859-015-0556-6]]). However, the complexity of constrained HAC is intrinsically quadratic in the number ~p~ of items to cluster. In common situations where ~p~ is of the order of 10^5-10^6, this algorithm is not applicable.
 
 In several applications including GWAS, the similarity between two items is a decreasing function of their physical distance, and it is reasonable to assume that the similarity between two items is close to 0 when these items are distant of more than a constant ~h~. Under this assumption, it is possible to propose an algorithm whose complexity in ~p~ is quasilinear in time (~O(p(log(p)+h)~) and linear in space (~O(ph)~).  This algorithm is described in [[https://tel.archives-ouvertes.fr/tel-01288568/en][this PhD thesis]] (chapter 5.3) for the Ward criterion. It takes as an input a band similarity matrix of size ~ph~, and combines pre-calculation of certain partial sums of similarities with an efficient storage of the successive merges in a binary heap.  A beta package implementing this algorithm is already available: [[https://github.com/pneuvial/adjclust]], with Ward criterion to produce a dendrogram associated to constrained HAC (the position of the rows in the similarity matrix are the positions used for the adjacency constrains).
 
@@ -14,13 +14,57 @@ The R package [[https://cran.r-project.org/web/packages/rioja/index.html][rioja]
 
 Besides good expertise in R and C++ programming, this project requires strong knowledge about hierarchical clustering and mathematical background on similarity / dissimilarity and Euclidean distances
 
-** Details of your coding project
+** Milestones
 
-The package needs:
-- proper documentation :: following the [[https://cran.r-project.org/doc/manuals/r-release/R-exts.html][CRAN policies]]
-- user-friendly interface :: in the current version, only a part of the matrix, located in the neighborhood of the diagonal, is passed to the function; however, this format is not standard and an automatic function to create this data is needed. This function should be able to take similarity matrices given as standard matrices or as sparse matrix objects or as dist objects and should output a standard hclust object
-- more merging criteria :: more merging criteria (single linkage, complete linkage, ...) should be added to the package
-- tests :: small tests to check the equivalence between the similarity and dissimilarity cases (in the simple Euclidean case) and the proper functioning (i.e., increasing merging similarities) are needed
+*** Month 1: clean package with minimal (but sufficient) features
+
+The goal of the first month of the project is to make a package with minimal features that can be submitted to CRAN
+
+- documentation :: all user-level functions should be documented.  The documentation should follow the [[https://cran.r-project.org/doc/manuals/r-release/R-exts.html][CRAN policies]] and be created using the roxygen2 package. Each documented function should contain an informative example
+- input :: in the current version, only a part of the matrix, located in the neighborhood of the diagonal, is passed to the function; however, this format is not standard and an automatic function to create this data is needed. This function should be able to take similarity matrices given as standard matrices or as dist objects. Currently, the function 'adjClustBand_heap' (silently) assumes that the similarity of an element with itself, is equal to 1: this problem should be taken care of in the proposed solutions
+- output :: the constrained clustering function should return an object of type 'hclust'.
+- tests :: small tests should be written (using the testthat package) in order to increase the code coverage of the package. A specific test should be written in order to make sure that the package is able to reproduce the results obtained by rioja for a maximum band size (h=p).
+- vignette :: write a vignette describing the usage of the main functions of the package.
+
+*** Month 2: I/O improvement: sparse matrices and applications
+
+The goal of the second month of the project is to improve the user interface of the package in specific applications where p is large: Genome-Wide Association studies (GWAS) and Hi-C
+
+**** 2.1 Sparse matrices
+
+The implementation of constrained HAC in the adjclust package is able to handle situations where p is large (i.e. p>10^6), but the similarity matrix is possibly sparse and its signal mostly located near the diagonal. In such situations, the input data is typically a sparse matrix.
+
+- implement a wrapper function that performs constrained HAC from objects of class Matrix::dgCMatrix and Matrix::dsCMatrix
+
+**** 2.2. Genome-Wide Association studies
+
+In GWAS, the objects to be clustered are p single Nucleotide Polymorphisms (SNPs): see the [[https://github.com/pneuvial/adjclust/blob/master/vignettes/adjclust-LD.Rmd][GWAS vignette]].  The typical input is either a p*p matrix of linkage disequilibrium (LD, see e.g. the matrix 'ld.ceph' in the vignette), or a n*p matrix giving the genotypes of p SNPs for n individuals (see e.g. the matrix 'ceph.1mb'). Tasks:
+
+- 2.2.1 :: implement a wrapper function that performs constrained HAC from a LD matrix of class Matrix::dgCMatrix
+- 2.2.2 :: implement a wrapper function that performs constrained HAC from a genotype matrix of class base::matrix of snpStats::SnpMatrix
+- 2.2.3 :: document these functions and add an example on how they may be used on the data from the GWAS vignette.
+
+**** 2.3. Hi-C
+
+In [[https://en.wikipedia.org/wiki/Chromosome_conformation_capture][Hi-C]] data analyis, the objects to be clustered are p genomic regions or loci, and the input data is in the form of a contact map. A contact map is a p x p similarity matrix, where the similarity between any pair of loci quantifies the intensity of the physical interaction between these loci. As most pairs of loci have no interaction, the contact map is usually very sparse. The typical input for the clustering function is a p x p Matrix::dsCMatrix (see e.g. the Bioconductor package [[https://bioconductor.org/packages/release/data/experiment/html/HiCDataHumanIMR90.html][HiCDataHumanIMR90]]), or a text file with one line per pair of loci for which an interaction has been observed (in the format: locus1 | locus2 | signal). Tasks:
+
+- 2.3.1 :: implement a wrapper function that performs constrained HAC from a Hi-C contact map of class  Matrix::dsCMatrix or given as a text file
+- 2.3.2 :: document this function and add an example on how it may be used on the data from the HiCDataHumanIMR90 package.
+
+*** Month 3: Performance and new features
+
+**** 3.1 Performance of 'adjClustBand_heap'
+
+The current implementation of the 'adjClustBand_heap' function uses two internal functions '.toMatLeft' and '.toMatRight' that create p * h matrices which are then used to pre-calculate cumulative sums of similarities which are in turn required by the constrained HAC algorithm. These functions are currently a computational bottleneck for the  'adjClustBand_heap' function. Task:
+
+- propose a more efficient implementation of the pre-calculation of the necessary cumulative sums
+
+**** 3.2. Additional merging criteria
+
+The current version of the package only implements the Ward criterion for grouping two adjacent clusters. Tasks: 
+
+- 3.2.1 :: implement the single linkage criterion
+- 3.2.2 :: implement the complete linkage criterion
 
 ** Expected impact
 
@@ -45,11 +89,11 @@ Several tests that potential students can do to demonstrate their capabilities f
 ** Solutions of tests
 
 Students, please post a link to your test results here.
- 
+
 Yasheel Vyas (<https://github.com/yasheel-vyas/HAC-Clustering-GSOC>)
 
 Parismita Das (<https://github.com/parismita/gsoc-2017>)
 
 Shubham Kumar (<https://github.com/shubhamkmr47/R-GSoC2017>)
 
-Shubham Chaturvedi  [[https://www.dropbox.com/s/hkef5d7twl5ilug/test_soln.html?dl=0][html file]] | [[https://www.dropbox.com/s/ms4sj8o55cz7k0x/test_soln.Rmd?dl=0][Rmd file]] |  [[https://github.com/rewee/R-cHAC-Tests][github]] 
+Shubham Chaturvedi  [[https://www.dropbox.com/s/hkef5d7twl5ilug/test_soln.html?dl=0][html file]] | [[https://www.dropbox.com/s/ms4sj8o55cz7k0x/test_soln.Rmd?dl=0][Rmd file]] |  [[https://github.com/rewee/R-cHAC-Tests][github]]
