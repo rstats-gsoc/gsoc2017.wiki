@@ -55,11 +55,31 @@ engineers and scientists to use R for control systems analysis. Control engineer
 
 
  
-- Easy:
-- Medium: 
-- Hard: 
+Easy:
+ 1. Demonstrate good working knowledge of programming in R. Describe
+ construction of R packages, and their documentation using knitr or a
+ vignette.
+ 2. Demonstrate basic knowledge of rlabplus that would be needed to
+ complete conversion.
+
+ Medium:
+ 1. A representation of state-space and of transfer function models, and
+ how are they transformed into each other.
+ 2. Take one (not too) simple function from RLabplus (or MATLAB)  control
+ toolbox and convert it to R. Compare two scripts side-by-side.
+ 3. For that function compare how are the input and output objects
+ organized in R, in rlabplus, in matlab.
+
+ Hard:
+ 1. Choose one example from control theory from your particular field of
+ interest. Solve it. Explain step-by-step how would you use your
+ controls-toolkit to solve it. Again, Matlab example is fine.
+
 
 ** Solutions of tests
 
 
 Students, please post a link to your test results here.
+
+
+[[https://github.com/benubah/control-gsoc-test][Solution tests repository]]
