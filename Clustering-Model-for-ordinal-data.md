@@ -14,7 +14,7 @@ Model-based clustering and co-clustering algorithm for ordinal data are provided
 Optimise execution time by refactoring code using RcppAmardillo package. For this, a preliminary phase of tests should find the most computationally heavy part of the inference algorithm.
 
 #### Phase 2
-Compile the code in ordre to create a R package. The package should be easy of use for non specialists, fast, and provide useful output and graphical representations of the results.
+Compile the code in order to create a R package. The package should be easy of use for non specialists, fast, and provide useful output and graphical representations of the results.
 
 #### Final
 The results should be presented through a Shiny interface, in which the user can move into the solution space by changing the number of clusters.
