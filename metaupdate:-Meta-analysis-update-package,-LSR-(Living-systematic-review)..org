@@ -44,9 +44,9 @@ Since will be the first R package to do a LSR we expect an important impact in t
 
 ** Tests
 
-* Easy: Explore the most used R packages to run meta-analysis.  Select one package you consider is appropriate and run an example for a pairwise meta-analysis comparison. Summarize the main results from your model in a .Rmd file. 
-* Medium:  Using some meta-analysis package, write a function to read data in an arm-based format and return it in contrast based format. This function should fit a pairwise meta-analysis for each pair and store the model results in a convenient way. 
-* Hard: Write a shiny app with the main components of a LSR. Should contain dynamic reports, an efficient way to do the updates and should be available online.  This shiny should contain summary results for each meta-analysis update (pairwise and network meta-analysis if corresponds) and dynamic reports for each update.
+ Easy: Explore the most used R packages to run meta-analysis.  Select one package you consider is appropriate and run an example for a pairwise meta-analysis comparison. Summarize the main results from your model in a .Rmd file. 
+ Medium:  Using some meta-analysis package, write a function to read data in an arm-based format and return it in contrast based format. This function should fit a pairwise meta-analysis for each pair and store the model results in a convenient way. 
+ Hard: Write a shiny app with the main components of a LSR. Should contain dynamic reports, an efficient way to do the updates and should be available online.  This shiny should contain summary results for each meta-analysis update (pairwise and network meta-analysis if corresponds) and dynamic reports for each update.
 
 
 ** Solutions of tests
