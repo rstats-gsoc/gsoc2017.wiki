@@ -26,7 +26,7 @@ of Q-Q lines and regions as geoms. There are different ways of creating confiden
 The outcomes of the project are:
 - R package for Q-Q plot add-ons implemented in form of ```geoms``` for the ```ggplot2``` package based on ```ggproto```. The package has to be fully functional and must be documented. 
 - A set of examples documenting the use and flexibility of the geoms.
-- A shiny app highlighting the functionality interactively, to allow users to specify parameters and see the impact immediately to allow them to familiarize themselves with the more abstract concepts. 
+- A shiny app interactively highlighting the functionality, enabling users to specify parameters and immediately see the impact to allow them to familiarize themselves with the more abstract concepts. 
 
 ## Expected impact
 
