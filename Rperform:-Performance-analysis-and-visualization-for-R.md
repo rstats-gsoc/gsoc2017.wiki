@@ -43,6 +43,7 @@ for the R community.
 ## Mentors
 
 - [Akash Tandon](http://github.com/analyticalmonk) had worked on the package during GSoC 2015, 2016 and will be a mentor for the project, if selected, this year.
+- [Joshua Ulrich](https://github.com/joshuaulrich) was a mentor for the project during GSoC 2016 and has agreed to mentor the project this year.
 
 ## Tests
 
