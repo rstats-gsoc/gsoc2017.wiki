@@ -5,9 +5,7 @@ A model-based co-clustering algorithm for ordinal data is presented. This algori
 ## Description 
 
 ## Related work and impact
-- Shiny Web Interface
-- Optimise execution time by refactoring code using  RcppAmardillo package
-- Create a user friendly R package.
+
 
 ## Project Milestones
 #### Phase 1
