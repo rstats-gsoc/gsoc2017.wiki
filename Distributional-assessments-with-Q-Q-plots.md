@@ -41,9 +41,9 @@ Once you have a solution to the medium or/and the hard problem, please make a li
 
 
 - Easy:  Draw a Quantile-Quantile plot of the variable `mpg` in the  `mtcars` data  and add a Q-Q line (use a package/solution of your choice). 
-At the example of this chart interpret the result in a paragraph or two. Include both the code and the explanation in a knitr/Rmarkdown document.
+Interpret the result in a paragraph or two. Include both the code and the explanation in a knitr/Rmarkdown document.
 - Medium: write a shiny app that draws a Q-Q plot using `stat_qq` of `ggplot2`. Make parameter choices for `distribution` and `dparams` available to the user. Beyond that, let your creativity show!
-- Hard: based on Hadley Wickham's introduction to [extending ```ggplot2```](http://docs.ggplot2.org/dev/vignettes/extending-ggplot2.html)  implement a rudimentary form of the Q-Q line as a geom. Document the function using Roxygen, and include it into an R package. Make the example you used above an example in your code. 
+- Hard: based on Hadley Wickham's introduction to [extending ```ggplot2```](http://docs.ggplot2.org/dev/vignettes/extending-ggplot2.html),  implement a rudimentary form of Q-Q line as a geom. Document the function using Roxygen, and create an R package. Make the example you used above an example in your code. 
 
 
 
