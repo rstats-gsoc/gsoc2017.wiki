@@ -26,6 +26,8 @@ Interfaces to scalable deep learning frameworks, that work on CPUs as well as GP
 
 Krishna Sankar ([@](mailto:ksankar42 {at} gmail {dot} com))
 
+[[Tomasz Melcer|https://github.com/liori]]
+
 Each project needs 2 mentors. One should be an expert R programmer with previous package development experience, and the other can be a domain expert in some other field or application area (optimization, bioinformatics, machine learning, data viz, etc). Ideally one of the two mentors should have previous experience with GSOC (either as a student or mentor).
 
 ** Tests
