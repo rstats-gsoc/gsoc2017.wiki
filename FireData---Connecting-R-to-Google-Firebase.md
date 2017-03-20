@@ -44,8 +44,8 @@ Knowledge of noSQL databases (Google Firebase is a noSQL database), experience w
 ##### Proof of concept / Test for the student: 
 
  - A tutorial on Shiny & Google Firebase Logins written by the student https://r.codes/ItemPreview/-KaLAwn-zqMgARFUnxpo
- - proof that student can create R packages with roxygen2 and devtools: https://github.com/Kohze/Discovr
- - proof that student can create unit tests (testhat package) https://github.com/Kohze/misc/tree/master/unitTesting
+ - proof that the student can create R packages with roxygen2 and devtools: https://github.com/Kohze/Discovr
+ - proof that the student can create unit tests (testhat package) https://github.com/Kohze/misc/tree/master/unitTesting
 
 ##### Mentors
 
