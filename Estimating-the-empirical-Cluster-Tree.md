@@ -27,7 +27,7 @@ A standalone, scalable, and extensible package that provides the basic utilities
 # Mentors
 [Michael Hahsler](http://michael.hahsler.net/)
 
-Other potential mentor pending...
+[Mikhail Belkin](http://web.cse.ohio-state.edu/~mbelkin/)
 
 # Tests
 NA 
