@@ -51,6 +51,7 @@ Students, please post a link to your test results here.
 
 - [Implementation of a Kalman filter in Rcpp](https://github.com/amandaJayanetti/KalmanRcppDemo)
 
-- [(Robin Thekkadathu Ronson) Solutions to Tests Easy and Medium, still working on the Hard Test] (https://github.com/robrons96/RcppSMC-Solutions) 
+- Robin Thekkadathu Ronson: Solutions to Tests 
+[Easy and Medium, still working on the Hard Test](https://github.com/robrons96/RcppSMC-Solutions) 
 
 - Hrushikesh Turkhade Solutions: [Easy and Medium](https://github.com/hrushikesht/RcppSMC-gsoc-tasks) [Hard](https://github.com/hrushikesht/KFilter)
