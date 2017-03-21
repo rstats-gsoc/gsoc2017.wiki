@@ -55,16 +55,13 @@ Full documentation and a vignette/user guide will also be expected for the resul
 
 ### Expected impact
 
-Mentors, please explain how this project will produce a useful package
-for the R community.
-
 The resulting product's target audience is researchers of animal movement working with telemetry datasets, but it should also appeal as well as anyone using R to work with trajectories. With a good UI and documentation, it could also be useful to a large base of users working with spatial/temporal datasets.
 
 ### Mentors
 
-David Bucklin is a geographer specialized in spatial technologies (GIS, remote sensing, and GPS), with an emphasis on their application in conservation biology and ecology; he is an expert in spatial databases and spatial data management, and develops tools and techniques for geo-processing workflows. He is a lead developer and the package maintainer for `rpostgis` and `rpostgisLT`.
-
-Mathieu Basille is an Assistant Professor at the University of Florida, with his main program dealing with animal movement and distribution. As a quantitative ecologist, he is bringing an extensive knowledge of R, in particular in the context of movement ecology. He is a lead developer for `hab`, `rpostgis` and `rpostgisLT`.
+* David Bucklin is a geographer specialized in spatial technologies (GIS, remote sensing, and GPS), with an emphasis on their application in conservation biology and ecology; he is an expert in spatial databases and spatial data management, and develops tools and techniques for geo-processing workflows. He is a lead developer and the package maintainer for `rpostgis` and `rpostgisLT`.
+* Mathieu Basille is an Assistant Professor at the University of Florida, with his main program dealing with animal movement and distribution. As a quantitative ecologist, he is bringing an extensive knowledge of R, in particular in the context of movement ecology. He is a lead developer for `hab`, `rpostgis` and `rpostgisLT`.
+* Clement Calenge is a biometrician at the intersection of three scientific domains: biology, statistics and computer science. He developed the adehabitat suite to provide adequate mathematical models and statistical methods to analyse biological data structures, such as animal location or movement data.
 
 ### Tests
 
