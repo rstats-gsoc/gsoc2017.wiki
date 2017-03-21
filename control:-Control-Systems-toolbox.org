@@ -49,7 +49,10 @@ Control systems is a very important field today with standard applications. This
 engineers and scientists to use R for control systems analysis. Control engineering is usually applied to the fields of finance management, maths, electrical, electronic, mechatronic, mechanical, aerospace, process control engineering, etc
 
 ** Mentors
-[[mailto:mkostrun@gmail.com][Marijan Kostrun]], maintainer of [[http://rlabplus.sourceforge.net][RLabPlus]]
+[[mailto:mkostrun@gmail.com][Marijan Kostrun]], maintainer of [[http://rlabplus.sourceforge.net][RLabPlus]], and
+[[mailto:hwborchers@gmail.com][Hans W Borchers]], the author of the R-package Practical Numerical Math Functions [[https://cran.r-project.org/web/packages/pracma/index.html)][Pracma]].
+
+
 
 ** Tests
 
