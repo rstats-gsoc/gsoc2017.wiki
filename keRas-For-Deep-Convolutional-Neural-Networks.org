@@ -55,7 +55,7 @@ Each project needs 2 mentors. One should be an expert R programmer with previous
 
 Students, please post a link to your test results here.
 
-Angira Sharma:[[https://github.com/sofmonk/gsoc2017/blob/master/keras_python][simple neural net and DCNN in python using keras]]      [[https://drive.google.com/file/d/0B7SfqUr5Dz63ZHRrTnNJalNteEE/view?usp=sharing][RESUME]]
+Angira Sharma:1.[[https://github.com/sofmonk/gsoc2017/blob/master/keras_python][simple neural net and DCNN in python using keras]]      2.[[https://drive.google.com/file/d/0B7SfqUr5Dz63ZHRrTnNJalNteEE/view?usp=sharing][RESUME]]
 
 Abhinav Choudhury: [[https://github.com/abhinavchdhry/G-means-clustering]]
 
