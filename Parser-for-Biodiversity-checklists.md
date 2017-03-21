@@ -43,3 +43,4 @@ Students, please post a link to your test results here.
 * Sumedh Mool (https://github.com/Sumedh04/Praser)
 * Vishwajeet shukla (https://github.com/vishwajeet993511/gsoc2017tests) 
 * Xing Xiong (https://github.com/XingXiong/gsoc2017)
+* Qingyue Xu (https://github.com/qingyuexu/Parser-for-Biodiversity-checklists)
