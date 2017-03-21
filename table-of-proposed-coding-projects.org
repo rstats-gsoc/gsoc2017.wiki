@@ -16,7 +16,7 @@ Students, please look for a project that interests you in the table below. Befor
 |  [[SPArse Modeling Sofware]]                                                   |         | Need mentors and students       |                                                | C++                         |
 |  [[Multi-task learning]]                                                       |         | Need mentors and students       |                                                | C++                         |
 |  [[Caffe deep neural networks]]                                                |         | need mentors and students       |                                                | C++                         |
-|  [[Sparse matrix automatic conversion in RcppArmadillo]]                       |         | need students                  | Qiang Kou                                      | C++                         |
+|  [[Sparse matrix automatic conversion in RcppArmadillo]]                       |         | need students                  | Qiang Kou and Dirk Eddelbuettel                | C++                         |
 |  [[bigPint: Big multivariate data plotted interactively]]                      |         | potential student                   | Dianne Cook, Roxane Legaie                     | R, Shiny                    |
 |  [[Constrained Hierarchical Agglomerative Clustering]]                         |         | potential student                  | N Villa-Vialaneix, P Neuvial                   | C++                         |
 |  [[Interactive Genome Browser in R]]                                           |         | potential student                   | Toby Dylan Hocking, Miguel Pignatelli          | Javascript                  |
