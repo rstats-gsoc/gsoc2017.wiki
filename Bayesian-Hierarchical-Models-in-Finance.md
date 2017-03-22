@@ -29,6 +29,8 @@ Reproducible research has its own value, of course.  The primary additional valu
 
 Brian Peterson (brian@braverock.com) is the primary author of PortfolioAnalytics.
 
+Michael Weylandt 
+
 # Tests
 
 - provide code to demonstrate a multivariate Bayesian Hierarchical model using R and STAN.  It does not need to be on of the target papers for the project, and can be a different model flavor, but must demonstrate skill in R, STAN, and rmarkdown or LaTeX.
