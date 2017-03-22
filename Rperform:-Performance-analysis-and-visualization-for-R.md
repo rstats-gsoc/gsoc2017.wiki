@@ -7,8 +7,29 @@ From its README,
 
 ## Related work
 
-What other R packages with similar functionality already exist? Why
-aren't they good enough?
+_Note_: [Kirill Müller](https://github.com/krlmlr) has done some handy work for [benchmarking dplyr](https://github.com/krlmlr/dplyr.benchmark) from which inspiration can be taken.
+
+Tools employing visualization and version control:
+* [airspeedvelocity (asv)](https://github.com/spacetelescope/asv): A tool for benchmarking Python packages over their lifetime. The results are displayed in an interactive web frontend that requires only a basic static webserver to host.
+* [vbench](https://github.com/pydata/vbench): A lightweight Python library to catch performance regressions. It integrates with git to run performance benchmarks for every revision of source repository, persisting the results in SQLite and generating graphs with matplotlib.
+* [codespeed](https://github.com/tobami/codespeed/)
+
+Tools employing visualization:
+* [snakeviz](https://jiffyclub.github.io/snakeviz/): A browser based graphical viewer for the output of Python’s cProfile module.
+* [dotTrace (_Not open source_)](http://www.jetbrains.com/profiler/index.html): Performance profiler for .NET apps. Returns a very detailed analysis.
+* [Prophiler](https://github.com/fabfuel/prophiler): A PHP profiler & developer toolbar built for phalcon web framework. Good UI.
+
+Other examples: [stats.js](https://github.com/mrdoob/stats.js/), [benchmark](https://github.com/google/benchmark) by Google
+
+
+Rperform is a first-of-its-kind package for detailed performance analysis of R packages.
+
+Various tools are available for profiling R code such as _lineprof_, _Rprof_, _proftools_, _summaryRprof_, etc. These tools have limitations which make them unsuitable for performing relatively large-scale code performance analysis, which is required by package developers.
+
+Tools such as Rprof, R's sampling/statistical profiler, stops the execution of code at regular intervals (typically few milliseconds or seconds). It then records which function or line of code is currently being executed. In this manner, a memory/time profile is built. 
+summaryRprof and proftools are examples of packages which help summarize the output from Rprof. [profvis](https://github.com/rstudio/profvis) is an interesting tool currently in development for visualizing code profiling data as well.
+
+But such profiling methods make profiling a time-consuming and strenuous task for package developers when faced with multiple files across directories. Moreover, there's no simple way to compare across different versions of a package's git repository. **Rperform** overcomes these limitations and provides additional functionalities such as visualization and integration with Travis-CI builds. It builds on top of the [testthat](https://github.com/hadley/testthat) framework allowing developers to use testthat unit tests for performance analysis in addition to correctness testing if they want.
 
 ## Details of your coding project
 
