@@ -47,6 +47,8 @@ Associated issue: https://github.com/analyticalmonk/Rperform/issues/33
 
 Associated issue: https://github.com/analyticalmonk/Rperform/issues/16
 
+* _Run Rperform on popular packages_: Run Rperform on lots of real packages, so we can show the R community the benefits of using our code.
+
 ## Expected impact
 
 Mentors, please explain how this project will produce a useful package
