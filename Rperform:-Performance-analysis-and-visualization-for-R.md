@@ -77,12 +77,14 @@ for the R community.
 
 ## Mentors
 
-- [Akash Tandon](http://github.com/analyticalmonk) <akashtndn.acm@gmail.com> had worked on the package during GSoC 2015, 2016 and will be a mentor for the project, if selected, this year.
-- [Joshua Ulrich](https://github.com/joshuaulrich) <josh.m.ulrich@gmail.com> was a mentor for the project during GSoC 2016 and has agreed to mentor the project this year.
+- [Akash Tandon](http://github.com/analyticalmonk) (<akashtndn.acm@gmail.com>) had worked on the package during GSoC 2015, 2016 and will be a mentor for the project, if selected, this year.
+- [Joshua Ulrich](https://github.com/joshuaulrich) (<josh.m.ulrich@gmail.com>) was a mentor for the project during GSoC 2016 and has agreed to mentor the project this year.
 
 ## Tests
 
 - Easy: Install Rperform package and recreate this [example](https://github.com/analyticalmonk/Rperform/wiki/Plotting-package-metrics-with-Rperform#commits-on-a-single-branch) from [Rperform's wiki page](https://github.com/analyticalmonk/Rperform/wiki/Plotting-package-metrics-with-Rperform) for a fresh fork of the [stringr](https://github.com/tidyverse/stringr) package.
+
+- Medium: Brownie points if you can or have made an R package which can pass R CMD check. Even a package containing just one function will count.
 
 ## Solutions of tests
 
