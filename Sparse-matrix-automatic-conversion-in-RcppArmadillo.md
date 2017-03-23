@@ -69,5 +69,5 @@ Students, please post a link to your test results here.
 * [Test Solution 7] (https://github.com/irexyc/SpMat-test)
 * [Test Solution 8] (https://github.com/Pill-GZ/Sparse-matrix-conversion-test)
 * [Test Solution 9] (https://github.com/Tianyang-Yang/GSoC2017SparseMatrixConversion)
-* [Test Solution 10] (https://github.com/abhinavb05/GSOC2K17SparseMat)
+* [Test Solution 10] (https://github.com/abhinavb05/GSOCSparse)
 * [Test Solution 11] (https://github.com/Sumedh04/Sparse-Matrix)
