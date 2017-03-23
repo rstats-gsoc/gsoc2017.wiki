@@ -266,6 +266,6 @@ Regularization Selection (StARS) for High Dimensional Graphical
 Models" in /Advances in Neural Information Processing Systems (NIPS)
 2010/. [[https://papers.nips.cc/paper/3966-stability-approach-to-regularization-selection-stars-for-high-dimensional-graphical-models]]
 
-[20] https://CRAN.R-projet.org/package=foreach
+[20] [[https://CRAN.R-projet.org/package=foreach]]
 
 [21] See, /e.g./ Stephen Boyd, Neal Parikh, Eric Chu, Borja Peleato, Jonathan Eckstein. "Distributed Optimization and Statistical Learning via the Alternating Direction Method of Multipliers." Foundations and Trends in Machine Learning *3(1)* (2010), 1-122. [[http://stanford.edu/~boyd/admm.html]]
