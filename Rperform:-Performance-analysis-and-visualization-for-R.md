@@ -33,7 +33,7 @@ But such profiling methods make profiling a time-consuming and strenuous task fo
 
 ## Details of your coding project
 
-There are several focus areas which will be worked upon on this project. They include:
+There are several focus areas which must ideally be worked upon on this project. Your proposal and timeline must take the following into consideration:
 
 * Allow for efficient and easier performance testing of standalone files and commits; make performance testing of package more intuitive and easier.
 
