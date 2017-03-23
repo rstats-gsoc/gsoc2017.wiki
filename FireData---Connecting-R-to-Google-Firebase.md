@@ -14,7 +14,7 @@ The R universe offers with the ```httr``` package to apply PUT/POST commands to 
 
 Google Firebase on the contrary is more sophisticated than simple PUT/POST requests and allows JWT tokenizations, registrations & logins and even file uploads. Firebase brings all functionality and ease to be the to-go Database for R IoT or Shiny related projects. 
 
-Looking at other API implementations R seems to be the only major language (C++ & JS are supported natively) that does not yet has a Firebase API implementation (here the official Google Firebase API list):
+Looking at other API implementations, R seems to be the only major language (C++ & JS are supported natively) that does not yet has a Firebase API implementation (here the official Google Firebase API list):
 
 ![](https://firebasestorage.googleapis.com/v0/b/rscriptmarket-66f49.appspot.com/o/Screenshot_29.jpg?alt=media&token=108defff-942a-417b-ad94-b989f32c7bb2)
 
