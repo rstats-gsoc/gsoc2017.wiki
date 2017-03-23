@@ -212,7 +212,7 @@ Graphical Models." Statistical Science *27(4)* (2012),
 
 [4] Jason D. Lee and Trevor J. Hastie. "Leaning the Structure of Mixed
 Graphical Models." Journal of Computational and Graphical Statistics
-*24* (2015), 230-253. [[http://dx.doi.org10.108010618600.2014.900500]]
+*24* (2015), 230-253. [[http://amstat.tandfonline.com/doi/abs/10.1080/10618600.2014.900500]]
 
 [5] Jie Cheng, Tianxi Li, Elizaveta Levina, and Ji
 Zhu. "High-Dimensional Mixed Graphical Models." To appear in Journal
@@ -264,7 +264,7 @@ Methodology *72(4)* (2010),
 [19] Han Liu, Kathryn Roeder, Larry Wasserman. "Stability Approach to
 Regularization Selection (StARS) for High Dimensional Graphical
 Models" in /Advances in Neural Information Processing Systems (NIPS)
-2010/. [[https://papers.nips.cc/paper/3966-stability-approachto-regularization-selection-stars-for-high-dimensional-graphical-models]]
+2010/. [[https://papers.nips.cc/paper/3966-stability-approach-to-regularization-selection-stars-for-high-dimensional-graphical-models]]
 
 [20] https://CRAN.R-projet.org/package=foreach
 
