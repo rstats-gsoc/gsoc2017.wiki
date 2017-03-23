@@ -84,7 +84,9 @@ for the R community.
 
 - Easy: Install Rperform package and recreate this [example](https://github.com/analyticalmonk/Rperform/wiki/Plotting-package-metrics-with-Rperform#commits-on-a-single-branch) from [Rperform's wiki page](https://github.com/analyticalmonk/Rperform/wiki/Plotting-package-metrics-with-Rperform) for a fresh fork of the [stringr](https://github.com/tidyverse/stringr) package.
 
-*Brownie points if you can or have made an R package which can pass R CMD check. Even a package containing just one function will count.*
+- Medium: Fork the Github repo of an R package of your choice which uses Travis-CI for testing. Although fork of a popular package would be preferred, you may create a dummy package of your own. Integrate it's Travis testing mechanism with Rperform using information from these two wiki entries: [Integrating Rperform with Travis-CI](https://github.com/analyticalmonk/Rperform/wiki/Integrating-Rperform-with-Travis-CI) and [Tutorial: Using Rperform with Travis CI].
+
+*Brownie points if you can or have made an R package which can pass R CMD check.*
 
 ## Solutions of tests
 
