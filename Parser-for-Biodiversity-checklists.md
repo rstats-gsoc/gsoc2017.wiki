@@ -23,7 +23,7 @@ There is an increase in Biodiversity research community using R in their data an
 
 + [[http://vijaybarve.net/][Vijay Barve]] <vijay.barve@gmail.com> 
 + Rohit George <rohitmg@gmail.com> 
-+ Thomas V  <thomas.vee@gmail.com>
++ Thomas Vattakaven  <thomas.vee@gmail.com>
 + Narayani Barve <narayani.ku@gmail.com>
 
 Please contact Vijay Barve <vijay.barve@gmail.com> after solving at least one of the tests below.
