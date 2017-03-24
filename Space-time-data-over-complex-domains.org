@@ -37,7 +37,7 @@ The new and enhanced fdaPDE package, that will include the functions for space-t
 
 ** Mentors
 
-The mentors for this project will be Laura M. Sangalli (laura.sangalli@polimi.it, [[http://www1.mate.polimi.it/~sangalli][http://www1.mate.polimi.it/~sangalli]]) and Luca Formaggia (luca.formaggia@polimi.it, [[http://www1.mate.polimi.it/~forma/][http://www1.mate.polimi.it/~forma/]]), MOX - Laboratory for Modeling and Scientific Computing, Department of Mathematics, Politecnico di Milano.
+The mentors for this project will be Laura M. Sangalli (laura.sangalli@polimi.it, [[http://www1.mate.polimi.it/~sangalli][http://www1.mate.polimi.it/~sangalli]]), Luca Formaggia (luca.formaggia@polimi.it, [[http://www1.mate.polimi.it/~forma/][http://www1.mate.polimi.it/~forma/]]), MOX - Laboratory for Modeling and Scientific Computing, Department of Mathematics, Politecnico di Milano, and Eardi Lila (e.lila@maths.cam.ac.uk), Cambridge Centre For Analysis, University Of Cambridge.
 
 ** Tests
 
