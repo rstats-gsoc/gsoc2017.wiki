@@ -20,7 +20,7 @@ within R.
 
 1. Build a low level interface using Rcpp and the [[https://github.com/symengine/symengine/blob/master/symengine/cwrapper.h][C-wrapper of symengine]].
 2. Provide friendly user-interfacing functions and methods (e.g. the groupGenerics for math functions and binary operators).
-3. Write documentation and vignettes.
+3. Write documentation, vignettes and unit tests.
 4. (Optional) Interactive formular editor using shiny.
 
 ** Expected impact
