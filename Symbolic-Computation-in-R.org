@@ -17,8 +17,6 @@ within R.
 
 ** Details of your coding project
 
-What exactly do you want your student to code in the 3-month deadline? What
-functions? What do they do? Docs? Tests? Vignettes?
 
 1. Build a low level interface using Rcpp and the [[https://github.com/symengine/symengine/blob/master/symengine/cwrapper.h][C-wrapper of symengine]].
 2. Provide friendly user-interfacing functions and methods (e.g. the groupGenerics for math functions and binary operators).
