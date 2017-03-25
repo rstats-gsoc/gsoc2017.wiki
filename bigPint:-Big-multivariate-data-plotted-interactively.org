@@ -70,7 +70,17 @@ Applicants should have:
 
 ** Project milestones
 
+*Phase 1*
 
+Develop and improve upon replicate line plots. Create faster and more informative versions these plots.
+
+*Phase 2*
+
+Develop and improve upon linking between scatterplot matrices, parallel coordinate plots, and replicate line plots. Create faster methods of linking between these various types of plots and better ways to visualize links between many plots effectively in an application. 
+
+*Phase 3*
+
+Test the newest versions of developed plots (and linked plots) with RNA-sequencing data and other large multivariate data from other fields. Begin working on package vignette
 
 ** Tests
 
