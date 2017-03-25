@@ -39,8 +39,13 @@ Secondary Mentor: Xingguo Li, Ph.D. Student, University of Minnesota
 **References**
 
 [1] Ning, Yang, Tianqi Zhao, and Han Liu. "A likelihood ratio framework for high dimensional semiparametric regression." arXiv preprint arXiv:1412.2295 (2014).
+
 [2] Yang, Yi, et al. "Package ‘gcdnet’." (2012).
+
 [3] Mairal, J., et al. "Spams: Sparse modeling software." WILLOW, INRIA 2 (2011).
+
 [4] Friedman, Jerome, Trevor Hastie, and Rob Tibshirani. "glmnet: Lasso and elastic-net regularized generalized linear models." R package version 2.0-5 (2016).
+
 [5] Augugliaro, Luigi, Angelo M. Mineo, and Ernst C. Wit. "dglars: An R Package to Estimate Sparse Generalized Linear Models." Journal of Statistical Software 59.1 (2014): 1-40.
+
 [6] Hsieh, Cho-Jui, et al. "BIG & QUIC: Sparse inverse covariance estimation for a million variables." Advances in Neural Information Processing Systems. 2013.
