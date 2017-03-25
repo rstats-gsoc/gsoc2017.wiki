@@ -56,9 +56,21 @@ This package will be useful for the R community because it would fill a current 
 
 ** Mentors
 
-Dr. Dianne Cook
+Dr. Dianne Cook (dicook@monash.edu)
+Roxane Legaie (roxane.legaie@monash.edu)
 
-Roxane Legaie
+** Skills required
+
+Applicants should have:
+
+- Proficiency with JavaScript, Shiny, and R.  
+- Familiarity with the R packages htmlwidgets and ggplot2.  
+- Familiarity with R package development tools such as GitHub, Roxygen2, and devtools.  
+- Graduate education in statistics or a related field.  
+
+** Project milestones
+
+
 
 ** Tests
 
