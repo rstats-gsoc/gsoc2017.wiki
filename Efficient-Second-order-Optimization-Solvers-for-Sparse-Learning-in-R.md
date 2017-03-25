@@ -31,9 +31,13 @@ The student developer is supposed to complete the following tests:
 Easy.  Benchmark L1-regularized logistic regression on two existing solvers with any simulated dataset with respect to their CPU Time.
 Medium. Add pairwise correlation between columns in the dataset and check how the existing solvers perform with highly correlated feature columns.
 Hard. Download and preprocess a real dataset for binary classification. Remove missing values and constant columns. Report the benchmarking results for L1-regularized logistic regression on two existing solvers in terms of CPU time.
-Student and Mentors
+
+**Student and Mentors**
+
 Prospective Student Developer: Jason Ge, Ph.D. Student, Princeton University
+
 Primary Mentor: Tuo Zhao, Assistant Professor, Georgia Tech
+
 Secondary Mentor: Xingguo Li, Ph.D. Student, University of Minnesota
 
 **References**
