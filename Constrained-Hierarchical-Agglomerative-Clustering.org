@@ -90,7 +90,7 @@ Several tests that potential students can do to demonstrate their capabilities f
 
 Students, please post a link to your test results here.
 
-Yasheel Vyas (<https://github.com/yasheel-vyas/HAC-Clustering-GSOC>)
+Yasheel Vyas (<https://github.com/yasheel-vyas/HAC-Clustering-GSoC-2017>)
 
 Parismita Das (<https://github.com/parismita/gsoc-2017>)
 
