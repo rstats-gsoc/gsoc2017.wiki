@@ -37,7 +37,7 @@ The resulting package is expected to provide a solid base of symbolic computatio
 
 ** Tests
 
-You'll have store a pointer to SymEngine objects. For the test assume a SymEngine object is like below,
+You'll have to store a pointer to SymEngine objects. For the test assume a SymEngine object is like below,
 
 #+BEGIN_SRC C
 typedef struct {
