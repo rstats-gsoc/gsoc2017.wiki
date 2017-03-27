@@ -42,6 +42,8 @@ One of the most prominent and helpful feature of Rperform are the visualization 
 
 ![Rperform plot](https://github.com/analyticalmonk/Rperform/wiki/images/stringr_plottime.jpeg) 
 
+TODO: maybe add an image from http://rovervan.com/post/gsoc/iregnet (speed improvements in the optimize branch of iregnet) which is a more convincing example of the effectiveness of performance testing plots.
+
 Details about the same can be found on the [Rperform Wiki](https://github.com/analyticalmonk/Rperform/wiki/Plotting-package-metrics-with-Rperform). The visualization functions need to be improved upon and made interactive using packages such as [animint](https://github.com/tdhock/animint). The direction this aspect of the project takes will heavily depend on how the UI implementation is done (see below).
 
 Associated issue: https://github.com/analyticalmonk/Rperform/issues/15
