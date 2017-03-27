@@ -28,7 +28,7 @@ Optimise execution time by refactoring code using RcppAmardillo package. For thi
 #### Phase 2 (June 30 to July 28)
 Compile the code in order to create a R package. The package should be easy of use for non specialists, fast, and provide useful output and graphical representations of the results.
 - API documentation
-- Example documentation
+- Write Examples
 - Create a user friendly R package
 
 #### Final (July 28 to August 21)
