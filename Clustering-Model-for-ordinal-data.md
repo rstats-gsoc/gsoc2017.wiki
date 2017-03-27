@@ -33,7 +33,6 @@ The results should be presented through a Shiny interface, in which the user can
 ## Mentors
 
 Please get in touch with [Julien JACQUES](https://eric.univ-lyon2.fr/~jjacques/) and [Christophe BIERNACKI](http://math.univ-lille1.fr/~biernack/) for this project.
-## Tests
 
 ## References
 [1] C. Biernacki and J. Jacques (2016), Model-based clustering of multivariate ordinal data relying on a stochastic binary search algorithm, Statistics and Computing, 26 [5], 929-943
