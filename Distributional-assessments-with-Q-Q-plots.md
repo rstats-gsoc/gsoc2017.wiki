@@ -53,5 +53,4 @@ Students, please post a link to your test results here.
 
 [https://github.com/sauravkaushik8/GSoc-2017-QQ_Plots](https://github.com/sauravkaushik8/GSoc-2017-QQ_Plots)
 [http://almeidaxan.dyndns.org/shiny/gsoc2017/](http://almeidaxan.dyndns.org/shiny/gsoc2017/)
-
-
+[https://github.com/fkrawiec/GSoC2017]
