@@ -89,7 +89,7 @@ A successful applicant will:
 
 - *Easy:* Briefly discuss the proposed package functionality.
 - *Medium:* Using the R diamonds dataset, create a scatterplot matrix and parallel coordinate plot.
-- *Hard:* Using the R diamonds dataset and the htmlwidgets package, create an image of a boxplot with a parallel coordinate plot superimposed. The boxplot should be fixed background, but the parallel coordinate plot can be redrawn if the user interacts in some manner.
+- *Hard:* Using the htmlwidgets package, create an image of a boxplot with a parallel coordinate plot superimposed. The boxplot should be fixed background, but the parallel coordinate plot can be redrawn if the user interacts in some manner.
 
 ** Solutions of tests
 
