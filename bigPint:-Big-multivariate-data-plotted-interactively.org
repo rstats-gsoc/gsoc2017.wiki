@@ -64,7 +64,7 @@ Roxane Legaie (roxane.legaie@monash.edu)
 
 Applicants should have:
 
-- Proficiency with JavaScript, Shiny, and R.  
+- Proficiency with JavaScript, Shiny, R, and Plotly.  
 - Familiarity with the R packages htmlwidgets and ggplot2.  
 - Familiarity with R package development tools such as GitHub, Roxygen2, and devtools.  
 - Graduate education in statistics or a related field.  
