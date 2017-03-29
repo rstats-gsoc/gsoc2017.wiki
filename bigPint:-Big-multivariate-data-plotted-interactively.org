@@ -52,7 +52,7 @@ We have been using [[plotly|https://plot.ly/r/]] to incorporate interactivity wi
 
 ** Expected impact
 
-This package will be useful for the R community because it would fill a current lack of available visualization methods that can be used to effectively analyze large multivariate datasets.
+This package will be useful for the R community because it would fill a current lack of available visualization methods that can be used to effectively analyze large multivariate datasets. This could be helpful for people analyzing RNA-sequencing data, as well as for people performing factor analysis, discriminant analysis, and principal component analysis.
 
 ** Mentors
 
