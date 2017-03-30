@@ -18,6 +18,11 @@ At the end of this project, we will have
 
 A model-based co-clustering algorithm for ordinal data is presented. This algorithm relies on the latent block model embedding a probability distribution specific to ordinal data (the so-called BOS or Binary Ordinal Search distribution). Model inference relies on a Stochastic EM algorithm coupled with a Gibbs sampler, and the ICL-BIC criterion is used for selecting the number of co-clusters (or blocks). The main advantage of this ordinal dedicated co-clustering model is its parsimony, the interpretability of the co-cluster parameters (mode, precision) and the possibility to take into account missing data. Numerical experiments on simulated data show the efficiency of the inference strategy, and real data analyses illustrate the interest of the proposed procedure. (https://hal.inria.fr/hal-01448299)
 
+## Implementation
+
+The implementation language will be R. Core parts of the work will be done in R. We will also use libraries shiny and RcppAmardillo.
+Benchmark analysis will be done using different datasets. Documentation and examples will be added to the user guide and the API. 
+
 ## Project Milestones
 #### Phase 1 (May 10 to June 30)
 Optimise execution time by refactoring code using RcppAmardillo package. For this, a preliminary phase of tests should find the most computationally heavy part of the inference algorithm.
