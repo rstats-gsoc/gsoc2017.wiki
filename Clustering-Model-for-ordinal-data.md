@@ -20,7 +20,7 @@ A model-based co-clustering algorithm for ordinal data is presented. This algori
 
 ## Implementation
 
-The implementation language will be R. Core parts of the work will be done in R. We will also use libraries shiny and RcppAmardillo.
+The implementation language will be R. Core parts of the work will be done in R (including RcppAmardillo and Shiny).
 Benchmark analysis will be done using different datasets. Documentation and examples will be added to the user guide and the API. 
 
 ## Project Milestones
