@@ -53,4 +53,12 @@ Please get in touch with [Julien JACQUES](https://eric.univ-lyon2.fr/~jjacques/)
 ## References
 [[1](https://hal.inria.fr/hal-01052447/en)] C. Biernacki and J. Jacques (2016), Model-based clustering of multivariate ordinal data relying on a stochastic binary search algorithm, Statistics and Computing, 26 [5], 929-943
 
+## About Me
+Hello, I am a second year Master student studying Masters (Data Mining and Knowledge Management) from University Lyon 2, France. 
 
+Currently I am doing research internship at University Laval Quebec, Canada on training "Mixture of Experts using Neural Networks". I have made opens source contributions in projects like [Spark](https://github.com/apache/spark/pulls?q=is%3Apr+author%3Akrishnakalyan3+is%3Aclosed) and [Scikit-Learn](https://github.com/scikit-learn/scikit-learn/pulls?q=is%3Apr+author%3Akrishnakalyan3+is%3Aclosed).
+
+I would also like to you assure that I will give minimum 40 hours per week for my work. The only obligation I have currently is my Master Thesis and do not have any coursework pending.
+
+### Organizational Abilities
+I am quite organised with work and have weekly calendar with clear deadlines. Incase of difficulties in meeting the deadline, I will make sure that I inform my mentors / supervisor ahead of time.
