@@ -42,6 +42,6 @@ The results should be presented through a Shiny interface, in which the user can
 Please get in touch with [Julien JACQUES](https://eric.univ-lyon2.fr/~jjacques/) and [Christophe BIERNACKI](http://math.univ-lille1.fr/~biernack/) for this project.
 
 ## References
-[1] C. Biernacki and J. Jacques (2016), Model-based clustering of multivariate ordinal data relying on a stochastic binary search algorithm, Statistics and Computing, 26 [5], 929-943
-[[2](https://hal.inria.fr/hal-01448299/document)] J.Jacques and C.Biernacki (2017), Model-based co-clustering for ordinal data, Preprint HAL n°01448299
+[[1](https://hal.inria.fr/hal-01052447/en)] C. Biernacki and J. Jacques (2016), Model-based clustering of multivariate ordinal data relying on a stochastic binary search algorithm, Statistics and Computing, 26 [5], 929-943
+
 
