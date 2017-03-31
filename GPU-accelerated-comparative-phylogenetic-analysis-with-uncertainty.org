@@ -12,7 +12,7 @@ Our implementation is a parallel version of a software called SUNPLIN, thus the 
 
 Two of the three main functionalities the package shall provide are already developed at the CUDA-application side. They are:
 
-+ Given a newick phylogenetic tree and another file containing a list of PUTs (Phylogenetic Uncertainty Taxa) and their MDCCs (Most Derived Consensus Clade), generate many version of the original tree inserting the taxa from the list randomicaly within each replica of original tree. More details  [[https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-14-324][here]].
++ Given a newick phylogenetic tree and another file containing a list of PUTs (Phylogenetic Uncertainty Taxa) and their MDCCs (Most Derived Consensus Clade), generate many versions of the original tree by inserting the taxa from the list randomicaly within each replica of original tree. More details  [[https://bmcbioinformatics.biomedcentral.com/articles/10.1186/1471-2105-14-324][here]].
 
 + Given a set of phylogenetic trees, calculate the phylogenetic (pairwise) distance between all pair of species of the trees storing the distances into matrixes.
 
