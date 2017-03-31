@@ -22,7 +22,7 @@ CUDA kernels for both the above operations are already implemented and properly 
 
 + The third main function is the calculation of Moran’s autocorrelation coefficient (I-Moran) to quantify whether the distribution of a trait among a set of species is affected or not by their phylogenetic relationships. To perform this operation the function have to receive as input a vector of pairwise distance matrices and a list of traits. The output could be the vector holding all the trees' I-Moran or the mean of all of it. 
 
-This extremaly useful operation haven't been yet developed to run on GPUs. Therefore, not only the R-side wrappers but the CUDA kernel to perform this operation need both to be developed and extensively tested.
+This extremaly useful operation haven't been yet developed to run on GPUs. Therefore, not only the R-side wrappers but the CUDA kernel to perform this operation needs both to be developed and extensively tested.
 
 As one could guess, as a second sugestion, another R-side wrapper can be made to accomplish the entire process, from the trees' expansion to the calculation of Moran’s autocorrelation coefficients, one linked to another.
 
