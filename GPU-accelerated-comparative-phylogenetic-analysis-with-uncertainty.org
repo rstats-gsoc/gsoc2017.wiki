@@ -36,4 +36,4 @@ Given the wide adoption of the R package by the biology community, our implement
 
 ** Mentors
 
-- Erin Hodgess <erinm.hodgess@gmail.com> works with R, Fortran and OpenACC. She is the author of R package [[https://cran.r-project.org/web/packages/RcmdrPlugin.qual/][RcmdrPlugin.qual]]
+- Erin Hodgess<erinm.hodgess@gmail.com> is the author of R packages RcmdrPlugin_epack and RcmdrPlugin_doex.  Her current areas of research are geostatistics, and high performance computing, using R, Fortran, MPI, and OpenACC.
