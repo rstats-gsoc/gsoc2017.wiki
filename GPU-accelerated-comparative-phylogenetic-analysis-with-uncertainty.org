@@ -20,7 +20,7 @@ Observation: one can note that in order to perform the whole simulation, the out
 
 CUDA kernels for both the above operations are already implemented and properly running within NVIDIA graphic cards whereas the R-side code must be developed to wrap those calls to GPU through dynamic loading of shared objects. Thus, beside the R-side code, some programming effort has to be done in order to make these functionalities of SUNPLIN be able to run inside shared objects.
 
-3. The third main function is the calculation of Moran’s autocorrelation coefficient (I-Moran) to quantify whether the distribution of a trait among a set of species is affected or not by their phylogenetic relationships. To perform this operation the function have to receive as input a vector of pairwise distance matrices and a list of traits. The output could be the vector holding all the trees' I-Moran or the mean of all of it. 
+The third main function is the calculation of Moran’s autocorrelation coefficient (I-Moran) to quantify whether the distribution of a trait among a set of species is affected or not by their phylogenetic relationships. To perform this operation the function have to receive as input a vector of pairwise distance matrices and a list of traits. The output could be the vector holding all the trees' I-Moran or the mean of all of it. 
 
 This extremely useful operation haven't been yet developed to run on GPUs. Therefore, not only the R-side wrappers but the CUDA kernel to perform this operation needs both to be developed and extensively tested.
 
