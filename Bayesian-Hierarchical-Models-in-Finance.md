@@ -38,3 +38,5 @@ Michael Weylandt
 # Solutions of tests
 
 Students, please post a link to your test results here.
+
+- Abhinav Gupta: [Test Solution](https://github.com/agrocks23/Bayesian-Hierarchical-Models-in-Finance/tree/master/Tests)
