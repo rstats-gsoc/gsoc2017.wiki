@@ -53,4 +53,4 @@ Since will be the first R package to do a LSR we expect an important impact in t
 
 ** Solutions of tests
 
-NA
+([[https://github.com/natydasilva/metawRite][Natalia da Silva solution]]). 
