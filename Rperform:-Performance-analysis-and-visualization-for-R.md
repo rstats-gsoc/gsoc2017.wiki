@@ -93,5 +93,5 @@ for the R community.
 *Brownie points if you can or have made an R package which can pass R CMD check.*
 
 ## Solutions of tests
-
+Test solution medium 1: https://github.com/abhinavb05/forecast (R package used here is forecast)
 Students, please post a link to your test results here.
