@@ -73,7 +73,7 @@ Applicants should have:
 
 *Phase 1*
 
-Develop and improve upon replicate line plots. Create faster and more informative versions these plots.
+Develop and improve upon scatterplot matrices, parallel coordinate plots, and replicate line plots. Create faster and more informative versions these plots.
 
 *Phase 2*
 
