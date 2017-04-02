@@ -57,3 +57,5 @@ Students, please post a link to your test results here.
 - Hrushikesh Turkhade Solutions: [Easy and Medium](https://github.com/hrushikesht/RcppSMC-gsoc-tasks) [Hard](https://github.com/hrushikesht/KFilter)
 
 - Rongpeng's Solutions: [Easy, Medium, Hard by March 22nd](https://github.com/Rongpeng/rstats-gsoc-2017-smc)
+
+- [Leah Price's Solutions](https://github.com/LeahPrice/RcppTests)
