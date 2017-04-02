@@ -1,13 +1,3 @@
-## Personal Information
-- Name: Sai Krishna Kalyan
-- Email: krishnakalyan3@gmail.com
-- Telephone: +1-581-681-3826
-- Github: [krishnakalyan3](https://github.com/krishnakalyan3)
-- University: [Lumière University Lyon 2](http://www.univ-lyon2.fr/www0-home-157320.kjsp?RF=WWW_EN)
-- Course: Masters in Data Mining and Knowledge Management
-- Expected Graduation date: June 2017
-- Time Zone: EDT (GMT -04:00)
-
 ## Deliverables
 At the end of this project, we will have
 - Faster execution time of this code
@@ -15,7 +5,7 @@ At the end of this project, we will have
 - Shiny Interface
 
 ## Summary
-I would be working on the authors (who are also my professors) on their implementation of clustering model for categorical data. Summary of their work presented below.
+I would be working on the authors the implementation of clustering model for categorical data. Summary of their work presented below.
 
 This algorithm relies on the latent block model embedding a probability distribution specific to ordinal data (the so-called BOS or Binary Ordinal Search distribution). Model inference relies on a Stochastic EM algorithm coupled with a Gibbs sampler, and the ICL-BIC criterion is used for selecting the number of co-clusters (or blocks). The main advantage of this ordinal dedicated co-clustering model is its parsimony, the interpretability of the co-cluster parameters (mode, precision) and the possibility to take into account missing data. Numerical experiments on simulated data show the efficiency of the inference strategy, and real data analyses illustrate the interest of the proposed procedure.
 
@@ -44,8 +34,6 @@ The results should be presented through a Shiny interface, in which the user can
 - Deploy Application to server
 - Buffer time
 
-I am completely available during the summer for 40 hours/week work.
-
 ## Mentors
 
 Please get in touch with [Julien JACQUES](https://eric.univ-lyon2.fr/~jjacques/) and [Christophe BIERNACKI](http://math.univ-lille1.fr/~biernack/) for this project.
@@ -53,8 +41,18 @@ Please get in touch with [Julien JACQUES](https://eric.univ-lyon2.fr/~jjacques/)
 ## References
 [[1](https://hal.inria.fr/hal-01052447/en)] C. Biernacki and J. Jacques (2016), Model-based clustering of multivariate ordinal data relying on a stochastic binary search algorithm, Statistics and Computing, 26 [5], 929-943
 
-## About Me
-Hello, I am a second year Master student studying Masters (Data Mining and Knowledge Management) from University Lyon 2, France. 
+## Student who has passed tests:
+
+## Personal Information
+- Name: Sai Krishna Kalyan
+- Email: krishnakalyan3@gmail.com
+- Github: [krishnakalyan3](https://github.com/krishnakalyan3)
+- University: [Lumière University Lyon 2](http://www.univ-lyon2.fr/www0-home-157320.kjsp?RF=WWW_EN)
+- Course: Masters in Data Mining and Knowledge Management
+- Expected Graduation date: June 2017
+- Time Zone: EDT (GMT -04:00)
+
+Hello, I am a second year Master student studying Masters (Data Mining and Knowledge Management) from University Lyon 2, France. I am completely available during the summer for 40 hours/week work.
 
 Currently I am doing research internship at University Laval Quebec, Canada on training "Mixture of Experts using Neural Networks". I have made opens source contributions in projects like [Spark](https://github.com/apache/spark/pulls?q=is%3Apr+author%3Akrishnakalyan3+is%3Aclosed) and [Scikit-Learn](https://github.com/scikit-learn/scikit-learn/pulls?q=is%3Apr+author%3Akrishnakalyan3+is%3Aclosed).
 
