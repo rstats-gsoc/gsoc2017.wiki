@@ -109,3 +109,5 @@ BONUS = Add the average elevation values to the pgtraj `infolocs` table (see `as
 ### Solutions of tests
 
 Students, please post a link to your test results here.
+
+Balázs Dukai: https://github.com/balazsdukai/rpostgisLT_test/blob/master/test2017.Rmd
