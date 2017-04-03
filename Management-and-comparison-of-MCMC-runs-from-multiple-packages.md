@@ -60,3 +60,5 @@ Here is a series of steps of increasing degree of challenge.
 Matt Piekenbrock: https://github.com/peekxc/Reference-Class-Testing
 
 Anant Gowadiya: https://github.com/AnantGowadiya/Management-and-comparison-of-MCMC-runs-from-multiple-packages
+
+Helen HAN: https://github.com/myloveecho/Gsoc2017
