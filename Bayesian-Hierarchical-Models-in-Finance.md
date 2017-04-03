@@ -40,3 +40,4 @@ Michael Weylandt
 Students, please post a link to your test results here.
 
 - Abhinav Gupta: [Test Solution](https://github.com/agrocks23/Bayesian-Hierarchical-Models-in-Finance/tree/master/Tests)
+- Yun Yan: Solution webpage (see [here](https://puriney.github.io/gsoc-r-2017-bayes-finance/index.html)) | Source Codes at repo (see [here](https://github.com/Puriney/gsoc-r-2017-bayes-finance/tree/99b1845ac17af181bcc614e42618e80ce7bb52ab))
