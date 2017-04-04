@@ -17,7 +17,9 @@ In this project, the goal is to adopt the stochastic variational inference [17] 
 **Designs and Implementations**
 
 The package will contain the following major modules:
-(i) Solvers: The main solver will be based on stochastic optimization based on coordinate ascent and natural gradient methods. We will allow the user to specify the step size or let the program override. The following is an example of the main function of S3 class for model estimation:						
+
+(i) Solvers: The main solver will be based on stochastic optimization based on coordinate ascent and natural gradient methods. We will allow the user to specify the step size or let the program override. The following is an example of the main function of S3 class for model estimation:	
+					
 svi <- function (X, # data matrix
                  model = c(”lda”, ”hmm”, “gmm”), # model choices	
                  step = NULL # step size
@@ -32,11 +34,16 @@ If the optional models cannot be implemented within the timeline of GSOC, we wil
 
 **Timeline**
 
-05/30/2017 – 06/12/2017 : Implement the framework and initial documentation 
+05/30/2017 – 06/12/2017 : Implement the framework and initial documentation
+
 06/13/2017 – 06/26/2017 : Implement LDA model;
+
 06/27/2017 – 07/10/2017 : Implement HMM model;	
+
 07/11/2017 – 07/24/2017 : Implement BGMM model and optional  models;
-07/25/2017 – 08/07/2017 : Implement visualization module;		
+
+07/25/2017 – 08/07/2017 : Implement visualization module;
+
 08/08/2017 – 08/21/2017 : Optimize the implementation of the whole package for further efficiencies in both R and C;
 08/22/2017 – 08/28/2017 : Test the package and finalize the documents.
 
@@ -50,7 +57,7 @@ Secondary Mentor: Xingguo Li, Ph.D. Student, University of Minnesota
 
 **Reference** 
 
-[1] M. Wainwright and M. Jordan. Graphical Models, Exponential Families, and Variational Inference. Foundations and Trends in Machine Learning, Vol. 1, Nos. 1–2, 1–305, 2008. 						
+[1] M. Wainwright and M. Jordan. Graphical Models, Exponential Families, and Variational Inference. Foundations and Trends in Machine Learning, Vol. 1, Nos. 1–2, 1–305, 2008. \\
 [2] D. Blei, A. Ng, and M. Jordan. Latent Dirichlet allocation. Journal of Machine Learning Research, 3:993–1022, January 2003.				
 [3] L. Rabiner. A tutorial on hidden Markov models and selected applications in speech recognition. Proceedings of the IEEE, 77:257–286, 1989.
 [4] S. Fine, Y. Singer, and N. Tishby. The hierarchical hidden Markov model: Analysis and applications. Machine Learning, 32:41–62, 1998.			
