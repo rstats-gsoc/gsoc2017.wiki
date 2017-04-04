@@ -21,7 +21,7 @@ The package will contain the following major modules:
 (i) Solvers: The main solver will be based on stochastic optimization based on coordinate ascent and natural gradient methods. We will allow the user to specify the step size or let the program override. The following is an example of the main function of S3 class for model estimation:	
 					
 svi <- function (X, # data matrix
-                 model = c(”lda”, ”hmm”, “gmm”), # model choices	
+                 model = c(”lda”, ”hmm”, “bmm”), # model choices	
                  step = NULL # step size
                  max.ite = NULL, # maximum number of iteration
                  precision = NULL, # precision for stopping criterion
@@ -45,6 +45,7 @@ If the optional models cannot be implemented within the timeline of GSOC, we wil
 07/25/2017 – 08/07/2017 : Implement visualization module;
 
 08/08/2017 – 08/21/2017 : Optimize the implementation of the whole package for further efficiencies in both R and C;
+
 08/22/2017 – 08/28/2017 : Test the package and finalize the documents.
 
 **Student and Mentors**
@@ -57,21 +58,38 @@ Secondary Mentor: Xingguo Li, Ph.D. Student, University of Minnesota
 
 **Reference** 
 
-[1] M. Wainwright and M. Jordan. Graphical Models, Exponential Families, and Variational Inference. Foundations and Trends in Machine Learning, Vol. 1, Nos. 1–2, 1–305, 2008. \\
-[2] D. Blei, A. Ng, and M. Jordan. Latent Dirichlet allocation. Journal of Machine Learning Research, 3:993–1022, January 2003.				
+[1] M. Wainwright and M. Jordan. Graphical Models, Exponential Families, and Variational Inference. Foundations and Trends in Machine Learning, Vol. 1, Nos. 1–2, 1–305, 2008.
+
+[2] D. Blei, A. Ng, and M. Jordan. Latent Dirichlet allocation. Journal of Machine Learning Research, 3:993–1022, January 2003.
+
 [3] L. Rabiner. A tutorial on hidden Markov models and selected applications in speech recognition. Proceedings of the IEEE, 77:257–286, 1989.
-[4] S. Fine, Y. Singer, and N. Tishby. The hierarchical hidden Markov model: Analysis and applications. Machine Learning, 32:41–62, 1998.			
-[5] E. Fox, E. Sudderth, M. Jordan, and A. Willsky. A sticky HDP-HMM with application to speaker diarization. Annals of Applied Statistics, 5(2A):1020–1056, 2011.						
-[6] H. Attias. A variational Bayesian framework for graphical models. In Neural Information Processing Systems, 2000.						
-[7] R. Kalman. A new approach to linear ltering and prediction problems a new approach to linear ltering and prediction problems,”. Transaction of the AMSE: Journal of Basic Engineering, 82:35–45, 1960.	
-[8] Z. Ghahramani and M. Jordan. Factorial hidden Markov models. Machine Learning, 31(1), 1997.						
-[9] A. Gelman and J. Hill. Data Analysis Using Regression and Multilevel/Hierarchical Models. Cambridge University Press, 2007.		
+
+[4] S. Fine, Y. Singer, and N. Tishby. The hierarchical hidden Markov model: Analysis and applications. Machine Learning, 32:41–62, 1998.
+
+[5] E. Fox, E. Sudderth, M. Jordan, and A. Willsky. A sticky HDP-HMM with application to speaker diarization. Annals of Applied Statistics, 5(2A):1020–1056, 2011.
+
+[6] H. Attias. A variational Bayesian framework for graphical models. In Neural Information Processing Systems, 2000.
+
+[7] R. Kalman. A new approach to linear ltering and prediction problems a new approach to linear ltering and prediction problems,”. Transaction of the AMSE: Journal of Basic Engineering, 82:35–45, 1960.
+
+[8] Z. Ghahramani and M. Jordan. Factorial hidden Markov models. Machine Learning, 31(1), 1997.
+
+[9] A. Gelman and J. Hill. Data Analysis Using Regression and Multilevel/Hierarchical Models. Cambridge University Press, 2007.
+
 [10] M. Girolami and S. Rogers. Variational Bayesian multinomial probit regression with Gaussian process priors. Neural Computation, 18(8), 2006.
-[11] M. Tipping and C. Bishop. Probabilistic principal component analysis. Journal of the Royal Statistical Society: Series B (Statistical Methodology), 61(3):611–622, 1999.			
-[12] M. Hoffman, D. Blei, and P. Cook. Bayesian nonparametric matrix factorization for recorded music. In International Conference on Machine Learning, 2010.					
-[13] C. Bishop. Pattern Recognition and Machine Learning. Springer New York., 2006.
-[14] S. Amari. Natural gradient works efficiently in learning. Neural computation, 10(2):251–276, 1998.					
+
+[11] M. Tipping and C. Bishop. Probabilistic principal component analysis. Journal of the Royal Statistical Society: Series B (Statistical Methodology), 61(3):611–622, 1999.
+
+[12] M. Hoffman, D. Blei, and P. Cook. Bayesian nonparametric matrix factorization for recorded music. In International Conference on Machine Learning, 2010.
+
+[13] C. Bishop. Pattern Recognition and Machine Learning. Springer New York, 2006.
+
+[14] S. Amari. Natural gradient works efficiently in learning. Neural computation, 10(2):251–276, 1998.
+
 [15] A. Dempster, N. Laird, and D. Rubin. Maximum likelihood from incomplete data via the EM algorithm. Journal of the Royal Statistical Society, Series B, 39:1–38, 1977.			
+
 [16] H. Robbins and S. Monro. A stochastic approximation method. The Annals of Mathematical Statistics, 22(3):400–407, 1951.			
+
 [17] M. Hoffman, D. Blei, C. Wang, and J. Paisley. Stochastic variational inference. Journal of Machine Learning Research, 14(1):1303–1347, May 2013.						
+
 [18] M. Johnson and A. Willsky. Stochastic variational inference for Bayesian time series models. In Proceedings of the International Conference on Machine Learning, 1854–1862, 2014. 	
