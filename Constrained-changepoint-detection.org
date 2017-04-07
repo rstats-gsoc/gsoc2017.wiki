@@ -116,10 +116,13 @@ should be converted into a format that can be passed to C++ code,
 along with a data set and penalty e.g.
 
 #+BEGIN_SRC C
-class Change {
+class Change {//represents an edge in the constraint graph
   int from;
   int to;
-  int constraint;
+  //EITHER (easy to implement based on current code)
+  int constraint;//1=non-decreasing 2=non-decreasing 3=unconstrained
+  //OR (harder to implement, more general)
+  double a,b,c;//a*m_t + b*m_{t+1} + c \leq 0.
   double penalty;
 };
 void GFPOP(
@@ -127,18 +130,21 @@ void GFPOP(
   double *data_vec,   //array[n_data]
   double *weight_vec, //array[n_data]
   double penalty, 
-  int loss,  
-  int n_states, 
-  int n_changes, 
+  int loss,  //1=Normal 2=Poisson 3=Binomial, etc
+  int n_states, //number of vertices in constraint graph
+  int n_changes, //number of edges in constraint graph
   Change *change_vec, //array[n_changes]
-  int n_starts,
-  int start_vec,      //array[n_starts]
-  int n_ends,
-  int end_vec,        //array[n_ends]
+  int n_starts,              //number of states possible at first data point
+  int *start_state_vec,      //array[n_starts] possible states at first data point
+  int n_ends,                //number of states possible at last data point
+  int *end_state_vec,        //array[n_ends] possible states at last data point
   //output below:
-  int optimal_state_vec,
-  int optimal_change_vec,
-  double optimal_mean_vec
+  int *optimal_state_vec,     //vector of optimal state/vertex for each segment
+  int *optimal_change_vec,    //vector of optimal changes/edges
+  double *optimal_mean_vec,     //vector of optimal segment means
+  double *optimal_cost_vec,     //maybe just the last point?
+  int *optimal_segment_end_vec, //last data point of each segment
+  int *intervals_mat //number of intervals or cost function pieces
 );
 #+END_SRC
 
