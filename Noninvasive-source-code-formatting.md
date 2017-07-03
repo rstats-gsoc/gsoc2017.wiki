@@ -17,7 +17,7 @@ The general idea is to use the information in the parse tree (obtained from [`ut
 
 ## Related work
 
-- [formatR](https://yihui.name/formatr/): Currently powers pretty-printing in knitr. Parses code and uses R's deparsing mechanism to emit formatted source code. Applys base R's notion of source code formatting. Has problems with certain edge cases, and cannot reliably restrict the width of the formatted output.
+- [formatR](https://yihui.name/formatr/): Currently powers pretty-printing in knitr. Parses code and uses R's deparsing mechanism to emit formatted source code. Applies base R's notion of source code formatting. Has problems with certain edge cases, and cannot reliably restrict the width of the formatted output.
 - Google's [R formatter](https://github.com/google/rfmt): Aims at producing "aesthetically appealing" formatting by using an optimization approach ([technical report](https://research.google.com/pubs/pub44667.html)), requires Python.
 - "Reformat code" command in RStudio: Cannot be easily automated, implemented in Java. Applied style is just slightly different from the tidyverse style guide.
 - [lintr](https://github.com/jimhester/lintr): Only detects style violations, cannot currently fix them.
