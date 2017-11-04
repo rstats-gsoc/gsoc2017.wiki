@@ -17,16 +17,17 @@ The package provides a unique framework to compute the many types of sentiment m
 Create the R package Sentometrics which has four types of functionality.
 
 First, it can produce attributes to the texts included in the corpus of text provided by the user. The attributes consist of:
-1. content in terms of keywords used in the text, 
-2. data and time of publication, 
-3. structure of the text, and 
+1. content in terms of keywords used in the text; 
+2. data and time of publication; 
+3. structure of the text; and 
 4. the sentiment attached to each word in the text based on various word lists. 
 
 Second, it has functionalities to aggregate:
 1. the words into a sentiment per text;
 2. the sentiment across texts based on the text attributes (sentiment value, topic, ...);
-3. the various sentiment measures obtained using different methodology for the same text;
-4. the sentiment at different times (exponentially weighted, almon weights, ...). 
+3. the various sentiment measures obtained using different methodology for the same text; and
+4. the sentiment at different times (exponentially weighted, almon weights, ...).
+
 The aggregation functionality can be user set (e.g. specify equal or exponentially weighted) and/or optimized to achieve the highest forecasting performance. 
 
 Third, it needs to have functionalities to evaluate the aggregation in terms of forecasting accuracy, as well as clear output in terms of estimated model and validation.
