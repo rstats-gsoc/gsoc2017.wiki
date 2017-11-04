@@ -4,7 +4,7 @@ Forecasting economic and financial variables based on the sentiment expressed in
 
 There is a voluminous literature on methods of sentiment qualification, sentiment aggregation and the use of sentiment to forecast. Researchers present their contribution often by focusing on only one component, while the practical use of text-based forecasting by deciphering the sentiment in the text that is informative of the variable to forecast requires an integrated approach that can handle with the large dimensionality of the possible sentiment values that can be constructed. 
 
-Ardia, Boudt and Bluteau have built a first version of the code to achieve this. The objective of the Sentometrics GSOC project is to transform this code into a user-friendly package called “Sentometrics”.   
+Ardia, Boudt and Bluteau have built a first version of the code to achieve this. The objective of the Sentometrics GSoC project is to transform this code into a user-friendly package called “Sentometrics”.   
 
 The Sentometrics package should provide an integrated framework for textual sentiment-based forecasting using various types of weighting approaches (across libraries, across words in a text, across time) and sparse regression approaches to map the large number of possible sentiment values that can be obtained into an optimal forecast based a variety of objective functions that can be chosen. 
 
@@ -39,7 +39,7 @@ The package Sentometrics has the ambition to become the go-to package for text-b
 
 ## Mentors
 
-[Kris Boudt](https://github.com/kboudt), [David Ardia](https://github.com/ArdiaD) and [Keven Bluteau](https://github.com/keblu)
+[Kris Boudt](https://github.com/kboudt), [David Ardia](https://github.com/ArdiaD) and [Keven Bluteau](https://github.com/keblu).
 
 ## Tests
 
