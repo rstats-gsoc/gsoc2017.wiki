@@ -1,3 +1,6 @@
+
+This page has moved to [[https://github.com/rstats-gsoc/gsoc2018/wiki/SymEngine.R:-Symbolic-Computation-in-R]]
+
 ** Background
 
 [[https://github.com/symengine/symengine][SymEngine]] is a standalone fast C++ symbolic manipulation library, which provides a fast
@@ -21,7 +24,6 @@ within R.
 1. Build a low level interface using Rcpp and the [[https://github.com/symengine/symengine/blob/master/symengine/cwrapper.h][C-wrapper of symengine]].
 2. Provide friendly user-interfacing functions and methods (e.g. the groupGenerics for math functions and binary operators).
 3. Write documentation, vignettes and unit tests.
-4. (Optional) Interactive formular editor using shiny.
 
 ** Expected impact
 
@@ -32,8 +34,6 @@ The resulting package is expected to provide a solid base of symbolic computatio
 - Isuru Fernando <isuruf@gmail.com> is willing to mentor on symengine side.
 
 - Need another R mentor who may be familiar with Rcpp.
-
-
 
 ** Tests
 
@@ -52,4 +52,7 @@ Come up with a solution to create a struct, update the struct, delete the struct
 ** Solutions of tests
 
 Students, please post a link to your test results here.
+
+
+
 
